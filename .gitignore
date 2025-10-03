@@ -3,27 +3,43 @@
 # ========================
 
 # Cache and compiled files
-**/__pycache__/
-**/*.py[cod]
-**/*.pyo
-**/*.pyd
+backend/digibull_rag/app/__pycache__/
+backend/digibull_rag/src/__pycache__/
+backend/digibull_rag/src/loaders/__pycache__/
+backend/she_health_assistant/src/__pycache__/
+backend/**/*.py[cod]
+backend/**/*.pyo
+backend/**/*.pyd
 
 # Virtual environment
-digibull_rag/venv/
+backend/digibull_rag/venv/
 
 # Logs
-*.log
+backend/*.log
+backend/**/*.log
 
 # Databases
-*.db
-*.sqlite3
+backend/*.db
+backend/**/*.db
+backend/*.sqlite3
+backend/**/*.sqlite3
+backend/she_health_assistant/data/chroma_db/
+backend/digibull_rag/data/chroma_db/
 
 # Coverage / testing
-.coverage
-.tox/
-.mypy_cache/
-pytest_cache/
-htmlcov/
+backend/.coverage
+backend/.tox/
+backend/.mypy_cache/
+backend/pytest_cache/
+backend/htmlcov/
+
+# Editor / OS
+backend/.vscode/
+backend/.idea/
+backend/*.swp
+backend/*.swo
+backend/.DS_Store
+backend/Thumbs.db
 
 # ========================
 # Frontend (Vite + Tailwind)
