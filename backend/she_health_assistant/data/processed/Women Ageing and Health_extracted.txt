@@ -1,0 +1,3397 @@
+SOURCE: Women Ageing and Health.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Women, Ageing and Health:
+A Framework for Action
+Focus on gender
+ |  | 
+Women, Ageing And HeAltH: A FrAmeWork For Action |  | 
+Women, Ageing and Health:
+A Framework for Action
+Focus on gender |  | 
+WWoommeenn,, AAggeeiinngg AAnndd HHeeAAllttHH:: AA FFrrAAmmeeWWoorrkk FFoorr AAccttiioonn
+Women, Ageing and Health:
+A Framework for Action
+Focus on gender
+PAge 57
+ | WWoommeenn,, AAggeeiinngg AAnndd HHeeAAllttHH:: AA FFrrAAmmeeWWoorrkk FFoorr AAccttiioo | nn
+WHo library cataloguing-in-Publication data
+Women, ageing and health : a framework for action : focus on gender.
+1.Ageing. 2.Women's health. 3.longevity. 4.Women. 5.gender identity. i.World Health organiza-
+tion. ii.United nations Population Fund.
+iSBn 978 92 4 156352 9 (nlm classification: WA 309)
+© World Health organization 2007
+All rights reserved. Publications of the World Health organization can be obtained from WHo
+Press, World Health organization, 20 Avenue Appia, 1211 geneva 27, Switzerland (tel.: +41
+22 791 3264; fax: +41 22 791 4857; e-mail: bookorders@who.int). requests for permission to
+reproduce or translate WHo publications – whether for sale or for noncommercial distribution –
+should be addressed to WHo Press, at the above address (fax: +41 22 791 4806; e-mail: permis-
+sions@who.int).
+the designations employed and the presentation of the material in this publication do not imply
+the expression of any opinion whatsoever on the part of the World Health organization concern-
+ing the legal status of any country, territory, city or area or of its authorities, or concerning the
+delimitation of its frontiers or boundaries. dotted lines on maps represent approximate border
+lines for which there may not yet be full agreement.
+the mention of specific companies or of certain manufacturers’ products does not imply that
+they are endorsed or recommended by the World Health organization in preference to others of
+a similar nature that are not mentioned. errors and omissions excepted, the names of propri-
+etary products are distinguished by initial capital letters.
+All reasonable precautions have been taken by the World Health organization to verify the
+information contained in this publication. However, the published material is being distributed
+without warranty of any kind, either expressed or implied. the responsibility for the interpreta-
+tion and use of the material lies with the reader. in no event shall the World Health organiza-
+tion be liable for damages arising from its use.
+Printed in France
+design: langfeldesigns.com marilyn langfeld/Art director, Adina murch/design,
+© Ann Feild/didyk illustration
+PAge 2
+
+WHo library cataloguing-in-Publication data
+Women, ageing and health : a framework for action : focus on gender.
+1.Ageing. 2.Women's health. 3.longevity. 4.Women. 5.gender identity. i.World Health organiza-
+tion. ii.United nations Population Fund.
+iSBn 978 92 4 156352 9 (nlm classification: WA 309)
+© World Health organization 2007
+All rights reserved. Publications of the World Health organization can be obtained from WHo
+Press, World Health organization, 20 Avenue Appia, 1211 geneva 27, Switzerland (tel.: +41
+22 791 3264; fax: +41 22 791 4857; e-mail: bookorders@who.int). requests for permission to
+reproduce or translate WHo publications – whether for sale or for noncommercial distribution –
+should be addressed to WHo Press, at the above address (fax: +41 22 791 4806; e-mail: permis-
+sions@who.int).
+the designations employed and the presentation of the material in this publication do not imply
+the expression of any opinion whatsoever on the part of the World Health organization concern-
+ing the legal status of any country, territory, city or area or of its authorities, or concerning the
+delimitation of its frontiers or boundaries. dotted lines on maps represent approximate border
+lines for which there may not yet be full agreement.
+the mention of specific companies or of certain manufacturers’ products does not imply that
+they are endorsed or recommended by the World Health organization in preference to others of
+a similar nature that are not mentioned. errors and omissions excepted, the names of propri-
+etary products are distinguished by initial capital letters.
+All reasonable precautions have been taken by the World Health organization to verify the
+information contained in this publication. However, the published material is being distributed
+without warranty of any kind, either expressed or implied. the responsibility for the interpreta-
+tion and use of the material lies with the reader. in no event shall the World Health organiza-
+tion be liable for damages arising from its use.
+Printed in France
+design: langfeldesigns.com marilyn langfeld/Art director, Adina murch/design,
+© Ann Feild/didyk illustration
+PAge 2
+Women, Ageing And HeAltH: A FrAmeWork For Action
+contents
+1. Introduction 1
+About this report 1
+Key concepts and terms in this report 2
+A global profile of ageing women 3
+The knowledge gap 3
+2. A framework for action 4
+A life-course approach 4
+Determinants-of-health approach 6
+Three pillars for action 7
+A gender- and age-responsive lens 7
+3. The health status of older women 11
+Key points 11
+Implications for policy, practice and research 15
+4. Health and social services 18
+Key points 18
+Implications for policy, practice and research 20
+5. Personal determinants 23
+Biology and genetics 23
+Key points 23
+Implications for policy, practice and research 24
+Psychological and spiritual factors 26
+6. Behavioural determinants 27
+Key points 27
+Implications for policy, practice and research 30
+7. Economic determinants 32
+Key Points 32
+Implications for policy, practice and research 34
+8. Social determinants 36
+Key points 36
+Implications for policy, practice and research 37
+9. The physical environment 40
+Key points 40
+Implications for policy, practice and research 42
+10. Moving ahead 44
+Taking action 44
+Active ageing pillar 1: health and health care 46
+Active ageing pillar 2: participation 47
+Active ageing pillar 3: security 47
+Building a research agenda 47
+References 50
+PAge i
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Acknowledgements
+this report summarizes the evidence about women, ageing and health from a
+gender perspective and provides a framework for developing action plans to
+improve the health and well-being of ageing women.
+this publication was developed by the department of Ageing and life course
+(Alc) under the direction of dr Alexandre kalache and irene Hoskins. Alc re-
+ceived support from Francois Farah and Ann Pawliczko from the Population and
+development Branch of the United nations Population Fund (UnFPA) and collabo-
+ration from dr 'Peju olukoya from the department of gender, Women and Health
+(gWH) of the World Health organization (WHo).
+the input and contribution of the following experts – who represented all WHo
+regions and provided background material – are gratefully acknowledged: dr
+isabella Aboderin (nigeria), Prof. nana Araba Apt (ghana), dr narimah Awin
+(malaysia), dr denise eldemire-Shearer (Jamaica), dr randah r. Hamadeh
+(Bahrain) dr Anita liberalesso neri (Brazil), dr indira Jai Prakash (india), dr mary
+Ann tsao (Singapore), dr Barbro Westerholm (Sweden) and mahmoud Fathalla
+(egypt). in addition, contribution from colleagues from international non-gov-
+ernmental organizations was gratefully received: dr Jane Barratt (iFA), dr gloria
+gutman (iAgg), mark gorman (HelpAge international)
+the report was prepared based on a literature review available at: http://www.
+who.int/en/ageing/en compiled by Peggy edwards, a health promotion consultant
+from ottawa, canada who, under the direction of the Alc department, produced
+a draft of the report.
+taking action for older women and men
+As they age, women and men share the basic needs and concerns related to the
+enjoyment of human rights such as shelter, food, access to health services, dignity,
+independence and freedom from abuse. the evidence shows however, that when
+judged in terms of the likelihood of being poor, vulnerable and lacking in access
+to affordable health care, older women merit special attention. While this publica-
+tion focuses on the vulnerabilities and strengths of women at older ages, it is
+often difficult and sometimes undesirable to formulate recommendations that ap-
+ply exclusively to women. clearly many of the suggestions for action in this report
+apply to older men as well.
+PAge ii
+Women, Ageing And HeAltH: A FrAmeWork For Action
+1. introduction
+This report endeavors to provide informa-
+“Gender is a ‘lens’ through which to consider
+tion on ageing women in both developing
+the appropriateness of various policy options
+and how they will affect the well-being of and developed countries; however, data are
+both women and men.” often scant in many areas of the developing
+… Active Ageing: A Policy Framework1 world. Some implications and directions for
+World Health organization, 2002
+policy and practice based on the evidence
+and known best practices are included in
+This framework for action addresses the this report. These are intended to stimulate
+health status and factors that influence discussion and lead to specific recommenda-
+women’s health at midlife and older ages tions and action plans. The report provides
+with a focus on gender. It provides guid- an overall framework for taking action that
+ance on how policy-makers, practitioners, is useful in all settings (Chapter 2). Specific
+nongovernmental organizations and civil responses in policy, practice and research
+society can improve the health and well- is undoubtedly best left to policy-makers,
+being of ageing women by simultaneously experts and older people in individual coun-
+applying both a gender and an ageing lens tries and regions, since they best understand
+in their policies, programmes and prac- the political, economic and social context
+tices, as well as in research. A full review within which decisions must be made.
+of the evidence is available in a longer
+This publication and the complementary
+complementary document entitled Women,
+longer Review are designed to contribute
+Ageing and Health: A Review. Focus on
+to the global review of progress since the
+Gender. It will be available online shortly
+Fourth World Conference on Women
+at http://www.who.int/ageing/publications/
+(Beijing, 1995),2 the Madrid International
+gender/en/index.html
+Plan of Action on Ageing (2002),3 and
+About this report the implementation of the Millennium
+Development Goals.4 While some progress
+The concepts and principles in this docu-
+has been made as a result of these United
+ment build on WHO’s active ageing policy
+Nations initiatives and new policy direc-
+framework, which calls on policy-makers,
+tions have been adopted at the country
+practitioners, nongovernmental organiza-
+level, the rights and contributions of older
+tions and civil society to optimize opportu-
+women remain largely invisible in most
+nities for health, participation and secu-
+rity in order to enhance quality of life for
+people as they age.1 This requires a compre-
+hensive approach that takes into account
+the gendered nature of the life course.
+PAge 1
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+settings. This lack of visibility is especially are a normal part of the ageing process. At
+problematic for ageing women who face the same time, socioeconomic factors such
+multiple sources of disadvantage, including as living arrangements, income and access
+those who are poor, divorced or widowed; to health care greatly affect how individuals
+immigrants and refugees; and members of and populations experience ageing.
+ethnic minorities.
+Ageing may also constitute a continuum
+Key concepts and terms in this of independence, dependence and inter-
+report dependence that ranges from older women
+who are essentially independent and coping
+Sex and gender. Sex refers to biology where-
+well with daily life, to those who require
+as gender refers to the social and economic
+some assistance in their day-to-day lives,
+roles, responsibilities and opportunities
+to those who are dependent on others for
+that society and families assign to women
+support and care. These groups are hetero-
+and men. Both sex and gender influence
+geneous, reflecting diverse values, health
+health risks, health-seeking behaviour, and
+status, educational levels and socioeco-
+health outcomes for men and women, thus
+nomic status.
+influencing their access to health care sys-
+tems and the response of those systems.5
+the health of older men
+older women refers to women age 50 and
+this report does not address men’s health
+older. Ageing women refers to the same
+issues. it recognizes, however, that ageing
+chronological group but emphasizes that
+ageing is a process that occurs at very men – like ageing women – have health
+concerns based on gender. For example,
+different rates among various individuals
+the gender-related concept of “masculin-
+and groups. Privileged women may remain
+ity” can exacerbate men’s risk-taking and
+free of the health concerns that often ac-
+health problems as well as limit men’s
+company ageing until well into their 70s
+access to health care. the report also
+and 80s. Others who endure a lifetime of
+acknowledges that men of all ages can
+poverty, malnutrition and heavy labour play a critical role in supporting the health
+may be chronologically young but function- of women throughout the life course.
+ally “old” at age 40. Decision-makers need readers who want to learn more about
+to consider the contextual differences in male ageing and health are referred to the
+how the process of ageing is experienced in WHo document entitled Men, Ageing and
+their specific environment, when designing Health: Achieving Health Across the Life Span
+2001 (WHO, 2001, available online at http://
+gender-responsive policies and programmes
+whqlibdoc.who.int/hq/2001/WHo_nmH_
+for ageing women.
+nPH_01.2.pdf).
+Ageing is also both a biological and social
+construct. Physiological changes such as a
+reduction in bone density and visual acuity
+PAge 2
+the health of older men
+this report does not address men’s health
+issues. it recognizes, however, that ageing
+men – like ageing women – have health
+concerns based on gender. For example,
+the gender-related concept of “masculin-
+ity” can exacerbate men’s risk-taking and
+health problems as well as limit men’s
+access to health care. the report also
+acknowledges that men of all ages can
+play a critical role in supporting the health
+of women throughout the life course.
+readers who want to learn more about
+male ageing and health are referred to the
+WHo document entitled Men, Ageing and
+Health: Achieving Health Across the Life Span
+2001 (WHO, 2001, available online at http://
+whqlibdoc.who.int/hq/2001/WHo_nmH_
+nPH_01.2.pdf).
+Women, Ageing And HeAltH: A FrAmeWork For Action
+A global profile of ageing women
+equity in health means addressing the
+For multiple reasons the feminization of disparities between and among differ-
+ageing has important policy implications ent groups of older women, as well as
+for all countries: those between women and men.
+•
+Ageing women make up a significant
+The knowledge gap
+proportion of the world's population
+and their numbers are growing. The
+When it comes to research and knowl-
+number of women age 60 and over will
+edge development, older women face
+increase from about 336 million in 2000
+double jeopardy — exclusion related to
+to just over 1 billion in 2050. Women
+both sexism and ageism. Current infor-
+outnumber men in older age groups
+mation concerning ways in which gender
+and this imbalance increases with age.
+and sex differences between women and
+Worldwide, there are some 123 women
+men influence health in older age is inad-
+for every 100 men aged 60 and over.6
+equate. While gender-inclusive guidelines
+• have been implemented in some countries,
+While the highest proportions of older
+there is still a tendency for clinical stud-
+women are in developed countries, the
+ies to focus on men and exclude women.
+majority live in developing countries,
+Surveillance data that include sex and
+where population ageing is occurring at
+age-disaggregated data are also limited.
+a rapid pace.
+For example, most international studies
+•
+The fastest growing group among ageing on health issues – such as violence and
+women is the oldest-old (age 80-plus). HIV/AIDS – fail to compile statistics for
+Worldwide, by age 80 and over, there people over the age of 50. Lastly, there is a
+are 189 women for every 100 men. By paucity of research on gender differences
+age 100 and over, the gap reaches 385 in the social determinants of health. A
+women for every 100 men.6 While most recent study mapping existing research and
+ageing women remain relatively healthy knowledge gaps concerning the situation
+and independent until late in life, the of older women in Europe found a lack of
+very old most often require chronic care research related to women aged 50 to 60
+and help with day-to-day activities. in particular.7 While there were numerous
+longitudinal studies on ageing, these stud-
+•
+Older women are a highly diverse
+ies had little or no gender analysis of the
+group. Life at age 60 is obviously very
+different impacts of health conditions and
+different from life at age 85. Although
+the social determinants of health on ageing
+cohorts of older women may experience
+women and men. In this report, some key
+some common situations, such as a
+issues for research and information of and
+shared political environment, exposure
+are described in each chapter.
+to war and the arrival of new technolo-
+gies, their longevity has given them
+more time to develop unique biogra-
+phies based on a lifetime of experiences.
+PAge 3
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+2. A framework for action
+This chapter describes a gender- and age- This finding implies that individuals can in-
+responsive framework for action based on fluence how they age by practising healthier
+the following components: lifestyles and by adapting to age-associated
+changes. However, some life course factors
+•
+A life-course approach
+may not be modifiable at the individual
+• A determinants of health approach level. For instance, an individual may have
+little or no control over economic disad-
+•
+Three pillars for action
+vantages and environmental threats that
+• directly affect the ageing process and often
+A gender- and age-responsive lens
+predispose him or her to disease in later
+life.
+A life-course approach
+Growing evidence supports the concept of
+Ageing is a lifelong process, which begins
+critical periods of growth and development
+before we are born and continues through-
+in utero and during early infancy and child-
+out life. The functional capacity of our
+hood when environmental insults may have
+biological systems (e.g. muscular strength,
+lasting effects on disease risk in later life.
+cardiovascular performance, respiratory
+For example, evidence suggests that poor
+capacity) increases during the first years
+growth in utero leads to a variety of chronic
+of life, reaches its peak in early adulthood
+disorders such as cardiovascular disease,
+and naturally declines thereafter. The slope
+non-insulin dependent diabetes, and hy-
+of decline is largely determined by exter- pertension.9 Exposures in later life may still
+nal factors throughout the life course. The
+influence disease risk in a simple additive
+natural decline in cardiac or respiratory
+way but it is argued that fetal exposures
+function, for example, can be accelerated by
+permanently alter anatomical structures
+factors such as smoking and air pollution, and a variety of metabolic systems.10 This
+leaving an individual with lower functional
+means that girls who are born into societ-
+capacity than would normally be expected
+ies that favour boys and deprive girls are
+at a particular age. Health in older age is
+particularly likely to experience disease and
+therefore to the largest extent a reflection of
+life.
+the living circumstances and actions of an
+individual during the entire life span.8
+PAge 4
+Women, Ageing And HeAltH: A FrAmeWork For Action
+examples of life course events that increase women’s vulnerability to poor health in older age
+• Gender discrimination against girls child leading to inequitable access to food and care
+by female and male infants and children.
+• Restrictions on education at all levels.
+• Childbirth without adequate health care and support.
+• Low incomes and inequitable access to decent work due to gender-discrimination in the
+labour force.
+• Caregiving responsibilities associated with mothering, grandmothering and looking
+after one’s spouse and older parents that prevent or restrict working for an income and
+access to an employee-based pension.
+• Domestic violence, which may begin in childhood, continue in marriage and is a com-
+mon form of elder abuse.
+• Widowhood, which commonly leads to a loss of income and may lead to social isola-
+tion.
+• Cultural traditions and attitudes that limit access to health care in older age, for ex-
+ample older women are much less likely than older men to receive cataract surgery in
+many countries.
+A life-course perspective calls on policy- careers interrupted because of childbear-
+makers and civil society to invest in the ing and caregiving make it very difficult
+various phases of life, especially at key for women to earn as much as men in their
+transition points when risks to well-being respective lifetimes. Thus, the prevention
+and windows of opportunity are greatest. and alleviation of poverty in older age calls
+These include critical periods for both bio- for a set of policies based on a new para-
+logical and social development, including in digm that provides social safety nets at key
+utero, the first six years of life, adolescence, times in the female life course, and particu-
+transition from school to the workforce, larly when women are unable to earn an
+motherhood, menopause, the onset of adequate wage in the open labour market.
+chronic illnesses and widowhood. Policies This includes policies and practices that:
+that reduce inequalities protect individuals
+•
+support reproductive health and safe
+at these critical times.11
+motherhood programmes;
+Even with multiple changes in policies
+•
+support girls’ access to education with a
+related to education and labour-market
+special effort to enable their transition
+participation, gender-specified roles and
+from primary to secondary and to post-
+secondary schooling;
+PAge 5
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+examples of life course events that increase women’s vulnerability to poor health in older age
+• Gender discrimination against girls child leading to inequitable access to food and care
+by female and male infants and children.
+• Restrictions on education at all levels.
+• Childbirth without adequate health care and support.
+• Low incomes and inequitable access to decent work due to gender-discrimination in the
+labour force.
+• Caregiving responsibilities associated with mothering, grandmothering and looking
+after one’s spouse and older parents that prevent or restrict working for an income and
+access to an employee-based pension.
+• Domestic violence, which may begin in childhood, continue in marriage and is a com-
+mon form of elder abuse.
+• Widowhood, which commonly leads to a loss of income and may lead to social isola-
+tion.
+• Cultural traditions and attitudes that limit access to health care in older age, for ex-
+ample older women are much less likely than older men to receive cataract surgery in
+many countries.
+•
+enable equitable entry to the labour mar- A determinants-of-health approach
+ket and to meaningful, protected work;
+There is now clear evidence that health care
+• provide incentives for 'family friendly' and biology are just two of the factors influ-
+policies in the workplace which support encing health. The social, political, cultural,
+pregnancy, breastfeeding, and caring for and physical conditions under which people
+children and older family members; live and grow older are equally important
+influences.12
+•
+support caregivers of family members
+who are ill or frail, and ease the financial Active ageing depends on a variety of
+burden and employment opportunity “determinants” that surround individuals,
+costs of this essential role; families and nations. These factors directly
+or indirectly affect well-being, the onset
+•
+support changes in work practice that
+and progression of disease and how people
+enable older women to remain in both
+cope with illness and disability. The deter-
+the formal and informal labour markets;
+minants of active ageing are interconnected
+• in many ways and the interplay between
+support voluntary and gradual retire-
+them is important. For example, women
+ment as well as incentives to save for
+who are poor (economic determinant) are
+retirement and long-term care needs;
+more likely to be exposed to inadequate
+•
+ensure that equal rights to the inheri- housing (physical determinant), societal
+tance of property and resources upon the violence (social determinant) and to not eat
+death of a parent or spouse are upheld; nutritious foods (behavioural determinant).
+•
+ensure the right to health and equal ac- Figure 1 shows the major determinants
+cess to health care; of active ageing. Gender and culture are
+cross-cutting factors that affect all the
+•
+ensure that all older women have an
+others. For example, gender- and culture-
+income that satisfies the basic necessities
+related customs mean that men and women
+of life, as well as equal access to required
+differ significantly when it comes to risk-
+health, social, and legal services;
+taking and health-care-seeking behaviours.
+• provide additional support to widows as Culturally driven expectations affect how
+required, to older women who live alone, women experience menopause in various
+to those who are poor or disabled, and to parts of the world. The gendered nature of
+those who require long-term care in or caregiving and employment means that
+outside of the family residence; and women are disadvantaged in the economic
+determinants of active ageing.
+•
+support compassionate end-of-life care
+and help with arrangements for a peace-
+ful death and appropriate burial re-
+quired.
+PAge 6
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Figure 4. The determinants of Active Ageing
+Gender
+Health and
+Economic social services
+determinants
+Behavioural
+Active
+determinants
+Ageing
+Social
+determinants
+Personal
+determinants
+Physical
+environment
+Culture
+Source: Active Ageing: A Policy Framework, WHo, 2002 (http://www.who.int/ageing/publications/active/en/index.html)
+Three pillars for action The priority areas for action described in
+Chapter 10 of this report are grouped under
+The ideas presented in this report build on
+the three pillars.
+the WHO active ageing framework, which
+calls on policy-makers, service providers, Active ageing is the process of optimizing
+nongovernmental organizations and civil opportunities for health, participation and
+society to take action in three areas or security in order to enhance quality of life as
+“pillars”: participation, health and secu- people age.1
+rity (see Figure 2, next page). The policy
+framework for active ageing is guided by The gender- and age-responsive lens
+the United Nations Principles for Older
+Under the active ageing framework, the
+People: independence, participation, care,
+overall goal is to improve the health
+self-fulfilment and dignity. Decisions are
+and quality of life of ageing women by
+based upon an understanding of how the
+implementing gender-responsive policies,
+social, physical, personal and economic
+programmes and practices that address
+determinants of active ageing influence the
+the rights, strengths and needs of ageing
+way that individuals and populations age.
+women throughout the life course. These
+This framework aims to reduce inequities
+efforts need to take into account the special
+in health by understanding the gendered
+situations of older women with disabilities,
+nature of the life course.
+members of minority groups, those who
+live in rural areas, and those who have low
+socioeconomic status.
+PAge 7
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Figure 4. The determinants of Active Ageing
+Gender
+Health and
+Economic social services
+determinants
+Behavioural
+Active
+determinants
+Ageing
+Social
+determinants
+Personal
+determinants
+Physical
+environment
+Culture
+Figure 2. The three pillars of a policy framework for active ageing
+Active Ageing
+Participation Health Security
+Determinants
+of
+Active
+Ageing
+United
+Nations
+Principles for
+Older
+People
+Source: Active Ageing: A Policy Framework, WHo, 2002
+•
+Fulfilling this goal means that governments enable the full and equal participa-
+at all levels, international organizations, tion of older women and men in the
+nongovernmental organizations and other development process and in all econom-
+leaders in civil society and the private sector ic, social, cultural and spiritual spheres
+need to: of community life;
+• •
+mainstream gender and age perspec- adopt a life course perspective that
+tives in all policy considerations by tak- understands ageing and cumulative
+ing into account the impact of gender disadvantage as a process that spans the
+and age-based roles and cultural ex- entire lifespan and provides supportive
+pectations concerning ageing women’s policies and activities at key transition
+health, participation and security; points in a one’s life;
+• •
+systematically eliminate inequities encourage intergenerational solidar-
+based on gender and age and their ity and respect between generations.
+interaction with other factors such as
+Gender analysis has become a common
+race, ethnicity, culture, religion, disabil-
+policy tool in many settings. This report
+ity, socioeconomic status and geograph-
+proposes that policy-makers apply a dual
+ic location;
+perspective to their decisions — a perspec-
+•
+acknowledge and address diversity tive that takes both gender and age into
+among older women and men; account (Figure 3).
+PAge 8
+Figure 2. The three pillars of a policy framework for active ageing
+Active Ageing
+Participation Health Security
+Determinants Ageing
+Active
+of
+United People
+Nations Older
+Principles for
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Figure 3. Applying a gender- and age-responsive lens to decision-making
+e
+nder Le
+n
+G s
+Participation Health Security
+Some questions to ask Outcomes
+5. In what ways does the policy/programme
+Taking gender, age and equity into
+enhance the health/participation/secu-
+account
+rity of older women and older men?
+1. Does the policy/programme address
+gender- and age-specific concerns? 6. How will the policy/programme affect
+women and men differently through-
+2. Does the policy/programme take gen-
+out the life course, and particularly in
+der-, age- and culturally-based tradi-
+older age?
+tions and roles into account?
+7. Does the policy/programme acknowl-
+3. Does the available evidence take gender
+edge the contribution and strengths of
+and age differences into account?
+older women and men and the heteroge-
+4. Does the policy/programme support neity of the older population?
+equity and ensure equal access without
+8. Does the policy/programme respect
+discrimination based upon age, gen-
+the United Nations Principles for Older
+der, class, race, ethnicity, health status,
+People: independence, participation,
+income and place of residence?
+care, self-fulfillment and dignity?
+9. Does the policy/programme support
+intergenerational solidarity for both
+women and men and encourage a 'society
+for all ages'?
+PAge 9
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Figure 3. Applying a gender- and age-responsive lens to decision-making
+nder Le
+e n
+G s
+Participation Health Security
+Development and implementation
+An example of how to combine the
+10. How have diverse groups of older wom-
+gender-sensitive/age-friendly lens with
+en and men contributed to the develop-
+the active ageing pillars and determi-
+ment of the policy or programme?
+nants is provided in the central pages of
+11. How will the policy/programme be this document. It is focused on primary
+implemented, monitored and evaluated health care services and can be used as
+in an age- and gender-responsive way? a tool to facilitate the identification of
+issues/concerns; policy/action devel-
+opment; and formulation of research
+questions.
+PAge 10
+Women, Ageing And HeAltH: A FrAmeWork For Action
+3. the health status of older women
+This chapter provides an overview of the women’s life expectancy after reaching age
+health status of older women. Some dis- 60. For example, a 60-year-old woman in
+eases and conditions are highlighted in Sierra Leone can expect to live another 14
+subsequent chapters, and it is therefore years while a woman of the same age in
+important to take all chapters into account Japan can expect to live another 27 years.
+when assessing the overall health and well- Mortality patterns also differ within coun-
+being of ageing women. tries; for example, in Australia, Canada
+and Mexico women in indigenous com-
+Key points
+munities have poorer health and signifi-
+With a few exceptions, women have longer cantly lower life expectancies than non-
+life expectancies than men in both devel- indigenous women.15-17 Life expectancy is
+oped and developing countries. The rea- closely related to income and social status
+sons relate to both female biology such as and can vary among neighbourhoods. For
+hormonal protective factors, and fatal risk example, female life expectancy between
+factors associated with male working con- women living in London varies from 84.7
+ditions, lifestyles and higher risk of injury. years in Kensington/Chelsea to 79 years
+Worldwide, women are likely to continue in Newham. The latter neighbourhood is
+to maintain this advantage over men for situated in inner London and is character-
+the foreseeable future. However, the gender ized by poor housing conditions, low levels
+gap in life expectancy is decreasing in some of education and employment, high crime
+developed countries as a result of role and rates and a higher percentage of pensioners
+lifestyle changes such as participation in living in poverty.18
+the paid work force and increased rates of
+noncommunicable diseases are the lead-
+smoking by women.13,14
+ing cause of death and disability among
+global inequities in life expectancy among women in all global regions except Africa.19
+women are immense — for example, a baby Approximately 80% of chronic disease
+girl born in France or Japan can expect to deaths occur in middle- and low-income
+live more than 40 years longer than a baby countries, where most of the world’s ageing
+girl born in a sub-Saharan African coun- women live.
+try. There are also dramatic differences in
+PAge 11
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+more older women than older men are blind, increase.23,24 Worldwide, older people have
+largely because they live longer but also be-
+a higher risk of completed suicide than any
+cause of restricted access to treatment. They other age group. The male:female ratio for
+are also at higher risk for trachoma because completed suicides among people over age
+they are more exposed to infection. Barriers 75 is 3:1 to 4:1.25
+that prevent ageing women from receiving
+the onset of depression in the later years of
+eye care include: the cost of examinations,
+life may be related to psychosocial factors
+surgery, drops and eyeglasses; inability to
+(such as socioeconomic status) and stressful
+travel to a surgical facility or clinic; little
+life events (such as bereavement and car-
+family support for treatment; and a lack of
+ing for chronically ill family members and
+access to information about services due to
+friends).26,27 Depression may also be second-
+low literacy levels.20
+ary to a medical disorder or to use of medi-
+gender is a powerful determinant of mental
+cation use. Women are approximately twice
+health that interacts with such other factors
+as likely as men to experience a depressive
+as age, culture, social support, biology, and episode within their lifetimes.23 It is esti-
+violence. For example, studies have shown mated that by the year 2020, depression
+that the elevated risk for depression in will be the second most important cause of
+women is at least partly accounted for by disability burden in the world.28
+negative attitudes towards them, lack of
+Although communicable diseases are not
+acknowledgement for their work, fewer op-
+among the most common causes of death
+portunities in education and employment,
+later in life, they account for high levels of
+and greater risk of domestic violence.21 The
+disability and morbidity — especially among
+risk of mental illness is also associated with
+older people in developing countries. The
+indicators of poverty, including low levels of
+impact of communicable diseases such as
+education and, in some studies, with poor
+malaria, tuberculosis and leprosy grows
+housing and low-income.22
+increasingly severe with time and ageing.
+While women do not experience more
+For example, an individual who experi-
+mental illness than men, they are more
+enced pulmonary tuberculosis early in life
+prone to certain types of disorders, including
+may – even if successfully treated – sustain
+depression and anxiety.21 Women and men residual ventilatory incapacity which can
+are equally likely to develop Alzheimer’s be aggravated by the ageing process in later
+disease and other dementias in old age; years. In all countries, older people are at
+however, the prevalence is higher among high risk for contracting influenza and its
+women because they live longer.23 The complications, including death.
+emotional, social and financial costs of
+Alzheimer disease to families and societ-
+ies are already massive and will continue to
+PAge 12
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Ageing women remain at risk for HiV/AidS the HiV/AidS epidemic has had devastating
+and other sexually transmitted infections economic, social, health and psychologi-
+(Stis). Like ageing men, women can remain cal impacts on older women especially in
+sexually active until the end of life, but they sub-Saharan Africa. Older women care for
+may have fewer opportunities because most those who are ill with HIV/AIDS and then
+outlive their partners. Many STIs are physi- for their orphaned children, and are them-
+cally transmitted more efficiently at all ages selves at risk of infection. Studies show that
+from males to females than from females older caregivers are under severe financial,
+to males. The risk is increased by customs physical and emotional stress — including
+such as older men engaging in extramarital arising from financial hardships leading
+relationships, widow cleansing, polygamy to inability to pay for food, clothing, es-
+and wife inheritance, as well as by older sential drugs and basic health care; a lack
+women’s roles as caregivers. Once infected, of information about self-protection while
+women face a disproportionate burden of providing care to their infected children
+sequelae from STIs, including AIDS result- and grandchildren; stigmatization of people
+ing from HIV infection and cervical cancer with the disease; negative attitudes of
+as a result of the transmission of the hu- health workers towards them as older per-
+man papilloma virus (HPV). sons, as well as towards people living with
+HIV/AIDS; and physical and emotional
+stress resulting from increasing levels of
+violence and abuse.29,30
+PAge 13
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+older women and chronic diseases
+Heart disease and stroke are significant causes of death and disability in women in both
+developed and developing countries19 and especially among women who are poor.31
+Hormone replacement therapy, which was widely used in high-income countries has
+been shown not to prevent heart disease after menopause as was originally thought, but
+rather is associated with an increased risk of stroke and heart disease among some ageing
+women.32,33 Women with heart disease tend to present with different symptoms than
+men and are less likely to seek or to be provided with medical help and to be properly
+diagnosed until late in the disease process. While improvements have been made, women
+are less likely to have access to appropriate investigations and treatment, and are more
+likely to be underrepresented in research on heart disease.34
+the lifetime risk for breast cancer among women in most developed countries is about
+one in ten. this risk increases with age – especially after age 50 – and only declines after
+the age of 80. lower fertility rates, increasing age of pregnancy and a decrease in the
+number of years of breastfeeding all contribute to a predicted rise in breast cancer in
+developing countries.
+cervical cancer, which kills an estimated 239,000 women every year is – after cancers of
+the stomach and breast – the third most common cancer in women in developing coun-
+tries. Providing girls with a new vaccine to prevent infection from the human papilloma
+virus (HPV), which causes cervical cancer, offers the possibility of eliminating the inci-
+dence of cervical cancer in the future. meanwhile, it is critical to provide existing cohorts
+of ageing women with pap smear screening or other low-cost prevention and screening
+technologies.35 Use of these techniques can dramatically reduce mortality due to cervical
+cancer.
+osteoarthritis and osteoporosis are associated with chronic pain, limited quality of life
+and disability. Between the ages of 60 and 90 years, the incidence of osteoarthritis rises
+20-fold in women as compared to 10-fold in men.36 osteoporosis is three times more
+common in women than in men, partly because women have a lower peak bone mass
+and partly because of the hormonal changes that occur at menopause and the effect
+of pregnancy which can alter calcium composition in a woman’s body in the absence of
+appropriate diet and/or administration of calcium supplements. While these diseases and
+consequent fractures, spontaneous or caused by falls, place an enormous burden on the
+health care system and society, often they do not get the attention they deserve because
+they are incorrectly seen as an inevitable part of ageing or less serious than such condi-
+tions as heart disease or cancer.
+NOTE: Lung cancer, diabetes and osteoporosis are discussed in subsequent chapters.
+PAge 14
+older women and chronic diseases
+Heart disease and stroke are significant causes of death and disability in women in both
+developed and developing countries19 and especially among women who are poor.31
+Hormone replacement therapy, which was widely used in high-income countries has
+been shown not to prevent heart disease after menopause as was originally thought, but
+rather is associated with an increased risk of stroke and heart disease among some ageing
+women.32,33 Women with heart disease tend to present with different symptoms than
+men and are less likely to seek or to be provided with medical help and to be properly
+diagnosed until late in the disease process. While improvements have been made, women
+are less likely to have access to appropriate investigations and treatment, and are more
+likely to be underrepresented in research on heart disease.34
+the lifetime risk for breast cancer among women in most developed countries is about
+one in ten. this risk increases with age – especially after age 50 – and only declines after
+the age of 80. lower fertility rates, increasing age of pregnancy and a decrease in the
+number of years of breastfeeding all contribute to a predicted rise in breast cancer in
+developing countries.
+cervical cancer, which kills an estimated 239,000 women every year is – after cancers of
+the stomach and breast – the third most common cancer in women in developing coun-
+tries. Providing girls with a new vaccine to prevent infection from the human papilloma
+virus (HPV), which causes cervical cancer, offers the possibility of eliminating the inci-
+dence of cervical cancer in the future. meanwhile, it is critical to provide existing cohorts
+of ageing women with pap smear screening or other low-cost prevention and screening
+technologies.35 Use of these techniques can dramatically reduce mortality due to cervical
+cancer.
+osteoarthritis and osteoporosis are associated with chronic pain, limited quality of life
+and disability. Between the ages of 60 and 90 years, the incidence of osteoarthritis rises
+20-fold in women as compared to 10-fold in men.36 osteoporosis is three times more
+common in women than in men, partly because women have a lower peak bone mass
+and partly because of the hormonal changes that occur at menopause and the effect
+of pregnancy which can alter calcium composition in a woman’s body in the absence of
+appropriate diet and/or administration of calcium supplements. While these diseases and
+consequent fractures, spontaneous or caused by falls, place an enormous burden on the
+health care system and society, often they do not get the attention they deserve because
+they are incorrectly seen as an inevitable part of ageing or less serious than such condi-
+tions as heart disease or cancer.
+NOTE: Lung cancer, diabetes and osteoporosis are discussed in subsequent chapters.
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Implications for policy, practice and In light of the high burden of breast
+research cancer, and predictions that the incidence
+will increase worldwide, there remains an
+life expectancy. While life expectancy is
+urgent need for a better understanding of
+a crude measure of health, it does provide
+its root causes, increased availability of
+the ultimate yardstick. Efforts to overcome
+effective and affordable screening tools for
+dramatic inequities in life expectancies
+use with older women, the expansion of ef-
+among older women between countries,
+fective treatment regimes, and support for
+and among various socioeconomic popu-
+breast cancer survivors.
+lation sub-groups within a given country
+or region, must become an international Use of the new vaccine to prevent HPV
+priority. infection must be made widely available
+immediately in low-income countries
+Preventing noncommunicable diseases.
+where cervical cancer is a major cause
+While the progression from mortality
+of death. For older women, the use of pap
+caused by infectious diseases to that caused
+smears and other cost-effective prevention
+by chronic diseases is a positive sign of im-
+and treatment technologies must be made
+provements in public health, the increase in
+universally available.
+chronic diseases due to population ageing
+has substantial implications for human Health care priorities need to redress the
+suffering and health care costs. The ulti- imbalance in attention given to musculosk-
+mate goal is to prevent and manage chronic eletal disorders and joint diseases such as
+diseases, thus postponing disability and osteoporosis and arthritis.
+death and enabling ageing women and men
+Another inequity that needs to be ad-
+to maintain their positive contributions to
+society. If this achievement is to be shared
+dressed involves blindness. Local initia-
+tives and the political will to eliminate
+equally by women and men, policies and
+gender inequities in eye care services are
+programmes must take both gender and
+critical steps in achieving the goals of
+age into account.
+Vision 2020, a global initiative to combat
+Addressing inequities in diseases that affect
+avoidable blindness.
+older women. Tackling inequities in coro-
+nary heart disease requires the education
+and training of health professionals about
+sex and gender differences in the clinical
+manifestations and progress of the disease,
+the full inclusion of older women in cardiac
+studies, earlier and more aggressive control
+of risk factors, and appropriate access to
+diagnosis and treatment.34
+PAge 15
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+A gender-sensitive approach to improving HiV/AidS and other Stis. It is essential to
+mental health. Understanding that mental dispel the myth that older women are not
+health and mental illness are the results sexually active. Sexual health care, educa-
+of complex interactions among biological, tion and knowledge about STIs and HIV/
+psychological, and sociocultural factors AIDS are important not only for women
+is important for those considering ageing of reproductive age but also for girls and
+women. Such understanding places mental women in all stages of life. This concept
+health and illness within the social context needs to be considered when allocating
+of women’s life experiences and implies resources and planning future research and
+that equality and social justice are impor- programming. Programmes and preven-
+tant goals for improving mental well-being tion messages must be sex- and age-specific
+among women of all ages. Developing and should target not only individual
+gender-sensitive national policies, with behaviours but also the social and cultural
+budgets dedicated to mental health and context in which these behaviours occur.
+mental illness, needs to become a prior-
+The participation and representation of
+ity in all countries. Evidence suggests that
+older people – and older women in par-
+practices and programmes encouraging
+ticular – in HIV/AIDS programme plan-
+socialization and physical activity can help
+ning at local, district and national levels
+ease depression, 37,38 and that most mental
+will improve the response to HIV/AIDS.
+health problems in later life can be dealt
+This response will require support to older
+with in age-friendly primary health care
+people and their organizations. Health care
+services, and through community services
+staff should be appropriately trained to
+and interventions that support families and
+support older people who are infected and
+caregivers.39,40
+appropriate drugs should be made available
+communicable diseases. Older women will as recommended by the WHO universal
+be major beneficiaries of efforts to control access approach.
+and eliminate infectious diseases in set-
+dissemination of research and information.
+tings where communicable diseases are
+There are few controlled studies on depres-
+common. WHO urges all Member States
+sion in older women.28 Similarly, gender-
+to implement a national influenza vaccina-
+specific research into the causes and
+tion policy and to implement strategies to
+management of dementia becomes increas-
+increase vaccination coverage of all people
+ingly critical as life expectancies increase.
+at high risk, with the goal of attaining cov-
+Because of the stigma attached to suicide in
+erage of the older population of at least 50%
+many cultures, it is likely that the number
+by 2006 and 75% by 2010.41
+of suicides among older men and women
+are undercounted. Many questions about
+suicide in later life remain unanswered.
+PAge 16
+Women, Ageing And HeAltH: A FrAmeWork For Action
+table 1. life expectancy at birth and at age 60, women, selected countries, 2006
+At At At At At At
+birth age 60 birth age 60 birth age 60
+AFro eUro SeAro
+mozambique 46 16 Bulgaria 76 20 india 63 18
+Senegal 57 17 russian 72 19 indonesia 69 18
+Federation
+Sierra leone 40 14 Sri lanka 77 21
+Switzerland 83 26
+Amro WPro
+emro
+Brazil 74 22 china 74 20
+Bahrain 75 20
+canada 83 25 Japan 86 27
+egypt 70 18
+Haiti 56 17 Papua new 61 14
+Pakistan 63 17 guinea
+Source: World Health Report, 2006.
+Further studies are needed on the sex and There is a critical need for improved sur-
+gender-linked factors that contribute to veillance and for the collection of sex- and
+lung cancer, breast cancer, heart disease age-specific data after age 50. Also needed
+and obesity. are controlled trials on the epidemiology,
+pathogenesis, and therapeutic and clinical
+Currently, older people are largely invisible
+outcomes of older HIV-infected patients.
+in international data on HIV/AIDS infec-
+tion rates because data collection does not
+routinely include the over-50 age group.
+PAge 17
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+table 1. life expectancy at birth and at age 60, women, selected countries, 2006 |  |  |  |  |  |  |  | 
+ | At
+birth | At
+age 60 |  | At
+birth | At
+age 60 |  | At
+birth | At
+age 60
+AFro
+mozambique
+Senegal
+Sierra leone
+Amro
+Brazil
+canada
+Haiti | 46
+57
+40
+74
+83
+56 | 16
+17
+14
+22
+25
+17 | eUro
+Bulgaria
+russian
+Federation
+Switzerland
+emro
+Bahrain
+egypt
+Pakistan | 76
+72
+83
+75
+70
+63 | 20
+19
+26
+20
+18
+17 | SeAro
+india
+indonesia
+Sri lanka
+WPro
+china
+Japan
+Papua new
+guinea | 63
+69
+77
+74
+86
+61 | 18
+18
+21
+20
+27
+14
+4. Health and social services
+From a global perspective, the use of medi-
+In order to be comprehensive, health
+systems should provide a continuum of cations can be a double-edged sword. In
+gender-responsive care from promotion and most countries, older women who have low
+prevention to acute and palliative care, as incomes and no access to benefits covering
+well as access to essential medications. the costs of medications either go with-
+out or spend a large part of their meager
+Key points
+incomes on drugs. In contrast, medications
+in many settings, ageing women do not are sometimes overprescribed to older
+have the same access to health care as do women who have insurance or the means to
+men or younger women. For example, in pay for medications. Older women may be
+many countries, older women are less likely more likely than men to experience adverse
+than men to receive cataract surgery and drug reactions because of smaller body size,
+eye care due to the cost of examinations, altered body metabolism and diminished
+eyeglasses, drops and surgery, as well as ability to compensate for drug-induced
+gender- and age-discrimination, and a changes in normal homeostasis.47
+lack of support for and information about
+the barriers to primary health care faced by
+treatment.20 Men may gain quicker access
+older people are often worse for older wom-
+to selective operations42,43 and a life-saving
+en. These barriers include lack of trans-
+procedure following a heart attack.44,45, 46
+portation, low literacy levels and a lack of
+These inequities may be a result of direct
+money to pay for services and medications.
+or indirect gender- and age-based dis-
+Invariably, gender and age interact with so-
+crimination, older women’s lower financial
+cioeconomic status, race and ethnicity. For
+status and limited access to health secu-
+example, older women who are homeless or
+rity schemes, and a focus on reproductive
+do not speak the dominant language may
+health that excludes older women.
+have even less access to health care and be
+more likely to encounter discrimination in
+treatment.
+PAge 18
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Personal expenses related to health care Palliative end-of-life care in the home or
+gradually take up a greater share of a wom- in small hospices will become increasingly
+an’s resources as she grows older, even in important to health systems as the number
+highly industrialized countries. For example, of very old women and men continues to
+studies in the United States of America increase. Services include pain relief, and
+(USA) show that health security is out medical, spiritual and psychological sup-
+of reach for many women over the age of port to the dying person and her family, as
+50, and that out-of-pocket expenses for well as respite care for burdened caregivers.
+medications and long-term care are major
+Home caregivers (who are mostly middle-
+factors contributing to higher poverty rates
+aged and older women) of people who are ill
+among older women.48 Because women
+must be supported and nurtured to enable
+most often work at home or in the informal
+them to maximize the care they deliver, to
+sector or part-time, they have limited or no
+manage the considerable stress that can
+access to health insurance schemes that are
+accompany caregiving, and to be able to
+tied to employment.
+sustain a caregiving role over a long period
+Because women live longer than men and of time — often many years. Poor families
+are more likely to be alone in old age, policy-
+are in particularly precarious positions and
+makers and practitioners must pay special
+– as more and more women work outside
+attention to the gender implications of long-
+the home – a better balance in the shar-
+term care policies and programmes, whether ing of caregiving between women and men
+they be in the community or in residential becomes increasingly important.49
+facilities. Most long-term care for older
+in both developed and developing coun-
+people who cannot live independently is
+tries, a range of health care reforms has had
+provided by informal support systems such
+a negative effect on women, particularly
+as family members and neighbours. But as
+in middle- and older age.50 User fees and
+the number of very old women continues to
+private provider schemes limit access to
+increase and the pool of available caregivers
+services for older women.51,52 The closing
+continues to decrease, families and policy
+of acute-care beds, and early release from
+makers will increasingly need to look for
+hospital without a corresponding increase
+other options. Part of the answer may lie in
+in support in the community, leaves age-
+increased home and community support
+ing women with an increased and unrec-
+services, but it is likely that the number of
+ognized burden of caring for partners and
+very old women who spend their last years
+other family members who are ill or frail.
+in institutional settings will also increase.
+PAge 19
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Implications for policy, practice and of care. Caregivers also need a forum to
+research express their experiences and recommen-
+dations for system change and for sensitiz-
+Health professionals. Professionals need
+ing service providers. Most importantly,
+to understand and recognize sex and age
+caregivers need “respite”—time off from
+differences — especially when prescribing
+their caregiving role.
+medications, treating mental health prob-
+lems such as depression, and dealing with Some of the options for financially support-
+health problems related to domestic abuse. ing caregivers include leave from work (paid
+A gender perspective means going beyond and unpaid), tax policies and payments for
+physical symptoms to explore the socio- caregiving services. In developing countries
+cultural as well as the biological factors it is especially important to foster intergen-
+underlying these problems. erational relationships and co-residency by
+providing subsidies for those who care for
+medications. The goal is to ensure equity in
+older relatives, housing designs that enable
+the provision of essential, and high-quality
+multigenerational living, and community
+drugs among all age groups and between
+centres that can be used by older people as
+women and men. At the same time, physi-
+meeting places and clubs.53
+cians and pharmacists need to take into
+account the risks of overprescribing medi- Health care reform. Cost-cutting measures
+cations based upon gender stereotyping, must not expect to transfer formal care to
+and of the adverse effects of multiple drug the unremunerated care provided by ageing
+use among older women. women without providing compensation
+for lost wages and community support ser-
+Supporting informal care. The needs of care-
+vices. Priority setting in health care servic-
+givers are confounded by culture, income,
+es should be based on evidence that is free
+living arrangements and the extent of
+from systematic gender- and age- biases.
+support from others. Caregivers of people
+who are ill or frail need information about Health security. The goal is to provide equal
+specific conditions, treatment, medications, access to essential health services and
+warning symptoms and necessary lifestyle medications, regardless of ability to pay.
+modifications. They need training in home Because older women have fewer financial
+health skills and how to work in partner- resources to pay for services and private
+ship with health care providers. Equally insurance premiums, taxes and social in-
+important are skills to help them identify surance schemes that are not based on time
+available resources, navigate the system and spent in formal employment provide the
+become effective advocates for recipients most equitable basis for health financing.
+Health insurance schemes should ensure
+that vulnerable and marginalized groups,
+including older women are adequately
+covered.
+PAge 20
+Women, Ageing And HeAltH: A FrAmeWork For Action
+mental health services. Policies and prac- research and information dissemination.
+tices that benefit older women and men Priority areas for developing and sharing
+should: knowledge include:
+• •
+support and improve the care provided ways to increase access to primary
+by their families (e.g. respite care, train- health-care and participation in health
+ing); promotion and disease prevention ac-
+tivities particularly among older women
+•
+incorporate mental health assessment
+in minority groups, who have low socio-
+and management of depression as well
+economic status and who live in rural
+as other mental health problems into
+and isolated areas;
+primary health care;
+•
+cost-effective ways to help older women
+•
+pay special attention to women who
+remain in their homes in the commu-
+have experienced elder abuse or other
+nity;
+forms of violence ;
+•
+gender perspectives, expectations and
+•
+help to remove the stigma associated
+experiences of long-term care options;
+with mental illness; and
+•
+effective policy options and legal guide-
+•
+include legislation to protect the human
+lines for providing dignified long-term
+rights of institutionalized people with
+and end-of-life care to older women and
+severe mental disorders.
+men;
+Cataract surgical coverage •
+more detailed evidence on the differen-
+tial use of medications by older women
+Cataract is the leading cause of visual
+and men and whether gender is system-
+impairment in all regions of the world,
+atically associated with inappropriate
+except in the most developed countries.54
+use;
+In many countries, older women with
+cataracts are much less likely to have •
+best practices related to receiving and
+surgery than men — a classic example
+giving care (i.e. filial, state and personal
+of how gender bias impacts on access to
+responsibilities); and
+health services.20
+•
+the impact of health care reform on
+gender equity.
+PAge 21
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Figure 4. Comparison of cataract surgery coverage between men and women
+in five countries
+Percentage Male
+Female
+80
+60
+40
+20
+0
+China* India* Nepal Saudi South
+Arabia Africa
+* T wo sets of data displayed
+Source: Lewallen S. and Courtright P. British Columbia Centre for Epidemiologic and International
+Ophthalmology. Gender and use of cataract surgical services in developing countries. Vancouver: University of
+British Columbia, 2000 (unpublished paper).
+PAge 22
+Figure 4. Comparison of cataract surgery coverage between men and women
+in five countries
+Percentage Male
+Female
+80
+60
+40
+20
+0
+China* India* Nepal Saudi South
+Arabia Africa
+* T wo sets of data displayed
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+Women, Ageing And HeAltH: A FrAmeWork For Action
+5. Personal determinants
+Biology and genetics by socioeconomic conditions, and gender-
+based discrimination. For example, women
+Although biology and genetics are key de-
+may have had inadequate access to nutri-
+terminants of women’s health, the evidence
+tious food in early life. As another example,
+suggests that most of the time other factors
+in some cultures restrictions on movement
+related to gender-influenced roles and sta-
+outside the home are placed upon widows.
+tus are more important in determining the
+health and well-being of women at midlife normal ageing includes some natural de-
+and older ages. However, as is the case with clines and physiological changes that lead
+all the determinants of active ageing, sex and to a loss of functional capacity and reserve.
+gender are likely to interact in synergistic These include reductions in hearing and
+ways. vision capacities, a decrease in taste, smell
+and thirst sensations, and declines in
+Key points
+basal metabolic rate and immunological
+it has been estimated that only 20-25% of response. There is also a significant reduc-
+variability in the age at death is explained by tion in bone density and muscle mass, both
+genetic factors.55 The influence of genetic of which are more pronounced in women
+factors on the development of chronic than in men.59,60 However, individuals may
+conditions varies significantly. For example, experience these declines at very differ-
+some women have a genetic predisposition ent rates. Physiological declines associated
+to breast and ovarian cancer; even when with ageing will likely be exaggerated for a
+this risk is known, however, it is not a fore- woman who has lived a life of poverty with
+gone conclusion that they will develop the poor nutrition and has had little, if any, ac-
+disease in their lifetime. cess to education and health care.
+While women are more likely to survive into For ageing women, menopause is a signifi-
+older age, they have more disability than cant transition from both a biological and
+men in every age group after age 60, as well social perspective. Hormonal changes occur-
+as more co-morbidities.56-58 Biological fac- ring during the menopausal period are relat-
+tors may be a critical reason for this. For ed – either directly or indirectly – to adverse
+example, lower levels of muscle strength effects on quality of life, body composition
+and bone density in women increase the and cardiovascular risk. Women’s advantage
+likelihood of disabling conditions such as over men in terms of cardiovascular disease
+frailty and osteoporosis, and difficulty with gradually disappears with the significant
+tasks requiring optimal threshold levels declines in estrogen levels after menopause.
+of strength. However, the incidence and The loss of bone density at menopause is a
+prevalence of disability is also influenced significant reason why women have much
+higher rates of osteoporosis than men.61
+PAge 23
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+there are indications of intergenerational
+Menopause is directly associated with
+factors in obesity, such as parental obesity,
+physical symptoms including increases in
+maternal gestational diabetes, and maternal
+vasomotor symptoms, vaginal dryness,
+pain during sexual intercourse, and central birth weight. Interactions between early
+abdominal fat, as well as decreases in breast and later factors throughout the life course
+tenderness, bone mineral density and can be particularly harmful in later years.
+sexual functioning. Mood, self-rated condi- For example, low birth weight followed by
+tion of health, and life satisfaction are not adult obesity has been shown to result in a
+directly related to the menopause transi- significantly higher risk for cardiovascular
+tion. There is no evidence that memory loss disease.65
+or dementia is linked to menopause.62
+reduced muscle mass (sarcopenia) in older
+age can have significant consequences for day-
+Hormone replacement therapy (HRT) has
+not been found to be effective in prevent- to-day living. For example, the Framingham
+ing heart disease but rather is associated study showed that 40% of women aged 55
+with an increased risk of heart disease, to 64 and 65% of women aged 75 to 84 were
+stroke, and breast cancer. Generally, the use unable to lift 4.5 kilograms.66
+of HRT is now only recommended in low
+Biological factors that relate to reproduction
+doses for short periods of time to deal with
+have traditionally been the major focus of
+severe symptoms such as vaginal atrophy
+policies and programmes related to women’s
+and hot flashes that prevent sleeping. This
+health. Research and health care practices
+therapy may be especially important for
+that focus almost exclusively on women’s
+women who undergo an early and dramatic
+reproductive biology fail to address chronic
+menopause due to surgical interventions.63
+diseases and the broad social determinants
+Women’s experience of living through the of active ageing that lead to health or illness
+menopausal period is dramatically affected as women grow older.
+by sociocultural factors. The most relevant
+Implications for policy, practice and
+factors influencing a woman’s quality of life
+research: biology and genetics
+during the menopause transition appear
+to be her previous emotional and physical Health Services. While high-quality, acces-
+health, her social situation, her experience sible reproductive health services remain
+of stressful life events, and the beliefs about critical to women’s well-being, health
+menopause and female ageing in her cul- services need to expand beyond a focus on
+ture.64 For all women, leaving the reproduc- reproductive biology and adjust to today’s
+tive years marks both an important change realities of an ageing population. This must
+and a window for growth. Regardless of include age- and gender-sensitive services
+differences in how it is experienced, the geared to the prevention and management
+menopausal transition can provide an of chronic diseases such as heart disease,
+important focus, a time that can be used to diabetes, arthritis, and Alzheimer disease.
+reassess one’s health, lifestyle and goals.
+PAge 24
+Women, Ageing And HeAltH: A FrAmeWork For Action
+disability. A focus on healthy, active ageing research and information dissemination. The
+and improved health services can lead to burden of disability in older women has
+the compression of morbidity and dis- wide-ranging and profound effects on older
+abilities until very late in life. At the same women themselves, their families, and the
+time, the dramatic increase in the number health care system. Gender-sensitive trials
+of older women in both developed and aimed at prevention of disability in older
+developing countries will inevitably lead to age should be considered a priority in the
+an overall increase in the number of older allocation of resources for health and social
+women with disabilities. To improve older care research. This work needs to take a
+women’s quality of life and to keep health life course perspective that underscores the
+care costs down, more attention needs to gender-related factors in the physical, social
+be paid to preventing and managing dis- and economic environments that are asso-
+abilities. ciated with women’s disabilities in later life.
+Preventing problems associated with biologi-
+More cross-cultural knowledge about
+cal ageing. Regular physical activity, healthy menopause is needed. Other knowledge
+eating and not smoking can prevent and al- needs relate to the perimenopausal period
+leviate problems associated with age-related — especially among women who experi-
+loss of muscle strength and bone density ence severe symptoms during this time or
+and of increases in fat mass. Governments as a result of either an early but natural or
+and civil society need to overcome ageist surgery-induced menopause. Other priori-
+attitudes that suggest these healthy lifestyle ties include gathering evidence about al-
+behaviours are not important or appropri- ternative therapies and lifestyle changes to
+ate for older women. deal with the concerns of menopause, and
+the relationship between hormonal changes
+dispelling misconceptions about menopause.
+after menopause and chronic diseases such
+Policies and programmes need to dispel
+as heart disease.
+misconceptions about the menopausal
+period and encourage ageing women to
+adopt healthy lifestyle behaviours (such as
+healthy eating and regular physical activity)
+that will help them cope with the physical
+symptoms of menopause.
+PAge 25
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Psychological and spiritual factors prayer and faith as a way to cope with losses
+associated with ageing.69For many older
+Psychological capacities that are acquired
+people, spirituality and/or religion provides
+across the life course greatly influence the
+much of this meaning.
+way in which people age. Self-efficacy (the
+belief people have in their capacity to exert Besides offering hope in the face of death,
+control over their lives), optimism, and a faith can provide consolation and strength
+sense of coherence are linked to mental and during difficult times, and a guide for daily
+social well-being as one ages. Coping styles living. Being a valued member of a congre-
+determine how well people adapt to the gation of believers also is a source of social
+transitions (such as retirement) and nega- support and of self-esteem.70 Pastoral care
+tive life events associated with ageing (such and counseling may be particularly impor-
+as bereavement and the onset of illness).67 tant to older women at the end of life who
+There is some evidence in developing coun- are alone and unable to leave their homes
+tries that ageing women are more resilient due to severe disabilities.
+than men when it comes to later life transi-
+tions and coping with crises.68 In addition to supporting an older woman
+in her search for spiritual answers, faith
+Active ageing also depends on a person’s institutions and religious groups can be an
+ability to maintain meaning in life despite important source of social support, valida-
+personal losses, physical decline and age- tion, hope and reassurance that her life and
+ism. While worldwide studies on gender death have meaning. However, negative
+differences are lacking, North American practices such as harmful mourning rites
+studies show that current cohorts of older for widows that are associated with reli-
+women, and particularly those in minor- gious rituals in some cultures are damaging
+ity races and ethnic groups rely heavily on to older women’s health.
+PAge 26
+Women, Ageing And HeAltH: A FrAmeWork For Action
+6. Behavioural determinants
+increases in smoking among women, and
+Much of the physical decline that occurs
+gender-related roles in the household have
+with ageing is related to health behaviours
+led to a fourfold increase in the incidence of
+including poor nutrition, physical inactiv-
+lung cancer among women over the last 30
+ity, smoking, and a failure to use preventive
+services. years. The increase in lung cancer in the
+USA and several other countries has led to
+Key points
+it overtaking breast cancer as the leading
+Young girls are now smoking at least as much cause of cancer death in women. Most of
+– if not more – than young boys.71 Moreover, this is due to increased smoking by women.
+while tobacco use has declined in some However, women’s risk for lung cancer is
+high-income countries, it is increasing in also elevated by gender-related roles and
+some low- and middle-income countries positions in the household. Many women
+— especially among young people and who do not smoke but live with husbands
+women. This trend is predicted to increase, who do are exposed to second-hand tobac-
+at least partly because of changing norms co smoke. In their role of preparing food,
+towards women’s roles combined with per- many women in poor countries are exposed
+vasive, gender-specific advertising by the to fumes and smoke from solid cooking
+tobacco industry.72 The tobacco industry fuels, which also exacerbate their vulner-
+targets girls and young women using false ability to lung cancer.74-77
+images of vitality, slimness, sophistication,
+generally, as people age, their activity levels
+sexual allure, and autonomy.71
+tend to decrease; older women are less active
+While tobacco causes similar health problems than older men, at least in terms of deliber-
+for men and women, it poses some addition- ate exercise (they may be more active than
+al threats in ageing women. These threats men in everyday chores).78,79 Barriers to
+include an increased risk of cardiovascular activity for ageing women include cost and
+disease and bone fractures due to reduced access, lack of time due to work and fam-
+bone mass.71 There is conclusive evidence ily responsibilities, disparities in income
+that the effects of smoking on women in- and education, cultural restrictions, a lack
+clude pre-cancerous changes of the cervix, of social support (including inadequate
+and cervical cancer, which is the lead- counselling by physicians) and low self-
+ing cause of cancer in women worldwide. efficacy (for example, feeling less physically
+Some studies have shown that women who
+competent).80
+smoke are more likely to experience certain
+menopausal symptoms such as hot flashes,
+night sweats and insomnia as well as early
+menopause.73
+PAge 27
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+compelling evidence links physical activity developed countries, rates of obesity are
+with healthy ageing, such as improvements climbing quickly in developing countries as
+in physical and mental health, as well as the availability of foods that are affordable
+disease prevention and control, enhanced and high in fat and sugar increases world-
+emotional and social well-being, improved wide and people adopt more sedentary
+mobility and balance, and increased au- lifestyles. The number of older people who
+tonomy and independence. Older women are overweight (those whose body mass
+who are active are at lower risk of osteopo- index is 25 or above) and obese (body mass
+rosis, cardiovascular disease, obesity, back index above 30) has increased dramati-
+pain, and falls.78 Physical activity may also cally in recent years. For example, among
+be an antidote to the unpleasant side effects adults aged 60-69 in selected cities in
+of menopause experienced by some women Latin America and the Caribbean, 61% are
+and can help prevent or reduce the weight overweight and among these about half are
+gain and the increases in abdominal fat that obese.85 This trend is projected to continue
+often accompany middle-age.81 unless dramatic steps are taken. The largest
+increase is projected to be among women
+Healthy eating enhances resistance to dis-
+from upper middle-income countries.86
+eases such as cancer, promotes optimal brain
+functioning, and helps prevent osteoporosis Among ageing women, obesity increases sus-
+and other chronic health problems. There ceptibility to a number of diseases and chron-
+is some evidence that the incidence rate of ic conditions such as endometrial cancer
+atherosclerotic disease is significantly less and gallbladder disease, and may encumber
+in women who eat 5-10 servings of fruit and mobility by exacerbating conditions such
+vegetables per day compared with those as osteoarthritis, which is more common in
+who eat 2-5 servings.82 Because of increased women than in men. Obesity puts women
+risk for low bone density after menopause, at greater risk of developing diabetes than
+older women need increased calcium in- men. Often, low socioeconomic status is
+take and regular weight-bearing activity.83 linked to a higher risk of obesity and to
+Vitamin D is also essential for both bone developing diabetes.
+and muscle strength. Serious deficiency of
+type 2 diabetes, which is closely associated
+vitamin D is common among those who are
+with obesity, can be prevented by weight
+housebound or in nursing homes and long
+control and physical activity. Studies in
+stay wards, and has been identified as an
+China, Finland, and the USA have shown
+important public health problem.84
+that even a moderate reduction in weight
+once considered as solely as a problem for
+and only half an hour of walking each day
+reduced the incidence of diabetes by more
+than one half.87
+PAge 28
+Women, Ageing And HeAltH: A FrAmeWork For Action
+obesity and a lack of exercise are major Available evidence clearly indicates that
+contributors to urinary incontinence, which healthy lifestyle practices such as nutritious
+is two to three times higher among older eating, regular physical activity, not smoking
+women than among older men. In old age, and moderate or no alcohol use as proactive,
+incontinence is a predictor of the loss of non-prescription approaches are effective in
+independence and a key factor in institu- dealing with the symptoms of menopause.
+tionalization. Other causes of incontinence, Many women also use a variety of supple-
+especially in developing countries include ments and alternative medicines made from
+frequent childbirth, poor repair of birth plants, although the efficacy and safety of
+injuries, and untreated urinary tract infec- these are still inconclusive.
+tions. In these situations, improved repro-
+ductive health in younger women is the
+best way to prevent incontinence problems
+in old age.
+diabetes
+Approximately 176 million people have diabetes mellitus worldwide and this number may
+well double by the year 2025.87 differences in prevalence vary between women and men,
+and between countries and regions. For example, in latin America and the caribbean,
+the female prevalence of diabetes and obesity is approximately 15 to 20% higher than that
+for males.85 overall in canada, men have higher rates of diabetes than women, although
+the sub-population with the highest rates is Aboriginal women.88 Women who developed
+impaired glucose tolerance during pregnancy (gestational diabetes) are at greater risk of
+developing diabetes later in life if they become overweight. diabetes greatly accelerates
+atherosclerosis, more in women than in men.89 in the early stages of type 2 diabetes, the
+disease is mostly asymptomatic which is one reason why so many cases remain undiag-
+nosed. in later stages, it can lead to diabetic ulcers and gangrene requiring amputation
+and kidney failure.
+PAge 29
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+diabetes
+Approximately 176 million people have diabetes mellitus worldwide and this number may
+well double by the year 2025.87 differences in prevalence vary between women and men,
+and between countries and regions. For example, in latin America and the caribbean,
+the female prevalence of diabetes and obesity is approximately 15 to 20% higher than that
+for males.85 overall in canada, men have higher rates of diabetes than women, although
+the sub-population with the highest rates is Aboriginal women.88 Women who developed
+impaired glucose tolerance during pregnancy (gestational diabetes) are at greater risk of
+developing diabetes later in life if they become overweight. diabetes greatly accelerates
+atherosclerosis, more in women than in men.89 in the early stages of type 2 diabetes, the
+disease is mostly asymptomatic which is one reason why so many cases remain undiag-
+nosed. in later stages, it can lead to diabetic ulcers and gangrene requiring amputation
+and kidney failure.
+making the healthy choices the easy choices.
+Implications for policy, practice and
+research Policies related to income, dental care,
+education, housing and other social factors
+increased attention to health promotion.
+affect personal health behaviours. Age- and
+Women are never too old to benefit from
+gender-specific interventions that address
+health promotion and self-care initiatives
+underlying cultural values, practices and
+that encourage them to remain socially
+opportunities in the physical environment
+active, engage in regular physical activity,
+are needed to make the healthy choices the
+maintain a healthy weight, and refrain from
+easy choices. For example, older women
+behaviours that could have a detrimental
+who are confined by cultural traditions, or
+effect on their health, such as smoking,
+who are housebound looking after an ailing
+excessive drinking and overeating. Those
+spouse, have few or no opportunities to en-
+approaches that promote self-empower-
+gage in physical activity. Older women who
+ment and peer-leadership are most likely to
+do not readily have accessible transporta-
+be effective.
+tion may be unable to purchase fruits and
+While health promotion and prevention ef- vegetables and calcium-rich foods unless a
+forts should start early in life, programmes market or shop is nearby.
+should also be available to older women and
+men. Physicians, nurses and other health- Heading off the tobacco-related disease
+and social-service workers need to learn epidemic among ageing women. In most
+how to advise older people to quit smok-
+countries, some form of government action
+ing, drink alcohol in moderation or not at
+(including taxes and legislation) has been
+all, eat in a healthy way and stay physically
+enacted to control tobacco consumption
+active. Social marketing campaigns can
+and mitigate exposure to second-hand
+help dispel erroneous beliefs about eating,
+smoke. Countries that have adopted com-
+smoking, and exercising in older age.
+prehensive tobacco control strategies and
+guidelines and education. Culturally ap- policies that address prevention, protection,
+and cessation have seen considerable suc-
+propriate, and gender-responsive guidelines
+cess.90 These efforts must address gender-
+for healthy eating and physical activity, and
+and age-specific risks.
+which are specific to older people should
+be developed and taught in the community.
+These guidelines should include gender-
+specific needs such as increased calcium
+and vitamin D for women during and after
+menopause.
+PAge 30
+Women, Ageing And HeAltH: A FrAmeWork For Action
+research and information dissemination.
+controversy over optimal weights for older
+Policy and programme research is needed women and whether body mass index
+to determine how best to stop the spread of (BMI) measurements are appropriate for
+cigarette smoking to women in countries older adults given that weight is distributed
+where their smoking rates are still fairly differently (i.e. less muscle, more fat) as we
+low. Another important question is how age. This area requires further sex- and age-
+best to remove barriers, and to enable older specific exploration.
+women in all countries and varied cultures
+As this graph shows, the incidence of lung
+to become and stay more physically active.
+cancer mortality has increased in women
+Other priority areas for developing and
+over the past thirty years in most developed
+sharing knowledge include how to over-
+countries. At the same time, the death rate
+come cultural barriers to healthy living
+for men has declined in countries such as
+faced by older women, and the role of exer-
+Australia and the United Kingdom where
+cise, smoking cessation and healthy eating
+men took up smoking earlier than women
+(including alternative and complementary
+and have quit smoking in greater numbers
+supplements) in ameliorating hot flashes
+over the last 20 years.
+and other conditions associated with the
+menopausal period. There is significant
+Figure 5. Percentage change in lung cancer mortality rates in selected countries
+1968-1998
+Percentage changes
+Male
+300 Female
+250
+200
+150
+100
+50
+0
+-50
+Australia Canada Denmark France Hungary the United USA
+Kingdom
+Source: Parkin D. M. et al. Globoscan (2000). Cancer incidence, mortality and prevalence worldwide. Version
+1.01. 2001.
+PAge 31
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Figure 5. Percentage change in lung cancer mortality rates in selected countries
+1968-1998
+Percentage changes
+Male
+300 Female
+250
+200
+150
+100
+50
+0
+-50
+Australia Canada Denmark France Hungary the United USA
+Kingdom
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+7. economic determinants
+Key points Even in high-income countries, relative
+poverty and income inequities have a
+Ageing women make an important contribu-
+detrimental effect on well-being, function-
+tion to the socioeconomic well-being of their
+ing and personal health behaviours.12 In
+families, communities and nations. Much
+some developed countries, recent increases
+of this is unpaid and unrecognized work
+in the gap between rich and poor have hit
+in caregiving, child-rearing, domestic and
+older women hard. In the United Kingdom
+volunteer occupations. A Swiss study cal-
+for example, the 2003 Labour Force Survey
+culated the economic value of family care
+showed that one in four single women pen-
+work to be between 10 and 12 billion Swiss
+sioners lived in poverty and twice as many
+francs, exceeding the cumulative spending
+women as men relied on means-tested
+on both home-care services and residential
+benefits in retirement.94
+care homes.91 In Africa and other areas
+hard hit by the HIV/AIDS pandemic and discrimination in wages, employment,
+the migration of men and young women in and pension policies hurts older women.
+a search of jobs, older women are increas- Those women, who make up a large pool
+ingly serving as the financial and emotional of workers in the informal economy (e.g.
+heads of households.92 agriculture and petty trading), work until
+very old age in precarious jobs that have
+the greatest threat to ageing women’s health is
+no social security schemes or health care
+poverty. Poverty compromises older women’s
+benefits. Older women are increasingly
+access to food, shelter, health care, social
+employed in the formal workforce, mostly
+inclusion and dignity. Women of all ages
+in low paying and part-time jobs. All over
+make up 70% of the world’s 1.3 billion very
+the world, women have lower labour force
+poor — those who live on the equivalent of
+participation rates, higher unemployment
+less than US$1 per day93 and poverty is often
+and significant pay differences. Women
+worsened in old age. The vast majority live
+earn less than men, even when they have
+in the developing world where rapid ageing
+comparable education and training.93 Most
+has not been accompanied by the increase in
+significantly, women’s earning power is
+wealth experienced by industrialized coun-
+interrupted by pregnancy, childrearing
+tries. In all countries, some groups of women
+and (in mid- and later life) caregiving
+are especially vulnerable to poverty: older
+responsibilities. This means that even the
+women who are widowed or divorced, women
+small proportion of older women who are
+with disabilities, those who are looking after
+eligible for pensions because they were
+AIDS orphans, grandchildren and other fam-
+employed in the formal sector, receive
+ily members, refugees and immigrants, and
+lower benefits than men.
+women in visible minority and indigenous
+groups.
+PAge 32
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Undernutrition and older women
+Undernutrition is closely related to household food security — the ability to produce or
+buy adequate, safe and good quality food to meet the dietary requirements of all fam-
+ily members at all times. While most undernutrition occurs in poor countries, it can also
+occur among older women in privileged societies, in pockets of poverty, social isolation
+or neglect. the loss of teeth and a lack of access to dental care exacerbates eating and
+nutrition problems among older people. Undernutrition can result in decreased muscular
+strength, lowered resistance to infection, and inadequate body weight for height, which
+in turn, can lead to reduced bone mass and fractures, reduced autonomy and higher
+mortality rates. Accumulating evidence also suggests an important relationship between
+the incidence of age-related cataracts and nutritional status.83
+older women are often excluded from income security benefits and accessible, af-
+development programmes, including credit fordable health services are the bedrock of
+schemes, help for small businesses, farm- protecting the well-being of older people. It
+ing, and community development projects.
+has been demonstrated that it is feasible to
+This is unfortunate since studies show that provide older people with a small, universal
+collectives of ageing women can be highly old-age pension and that whole families
+successful in development projects and in benefit from this policy. For example, in
+repaying loans, and that older women rely Brazil and South Africa, the social pension
+upon a diverse range of activities to sustain programmes reach a large number of older
+themselves and their families.95 people at relatively low cost and attract a
+large measure of political and public sup-
+Women are more likely than men to be
+port. 98 Family support and access to health
+widowed. Widows invariably experience a
+care are also recognized as important
+reduction in income and are highly vul-
+pillars to old age security and improved
+nerable to poverty.96, 97 In some countries,
+health.99
+inheritance laws still discriminate against
+women; in others, it is common practice for
+male relatives to take possession of a wid-
+ow’s property and possessions, even when
+the laws demand otherwise. Ageing women
+who divorce may be even more vulnerable
+to poverty than widows.
+PAge 33
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Undernutrition and older women
+Undernutrition is closely related to household food security — the ability to produce or
+buy adequate, safe and good quality food to meet the dietary requirements of all fam-
+ily members at all times. While most undernutrition occurs in poor countries, it can also
+occur among older women in privileged societies, in pockets of poverty, social isolation
+or neglect. the loss of teeth and a lack of access to dental care exacerbates eating and
+nutrition problems among older people. Undernutrition can result in decreased muscular
+strength, lowered resistance to infection, and inadequate body weight for height, which
+in turn, can lead to reduced bone mass and fractures, reduced autonomy and higher
+mortality rates. Accumulating evidence also suggests an important relationship between
+the incidence of age-related cataracts and nutritional status.83
+Implications for policy, practice and Governments, employers and civil soci-
+research ety must ensure that widows and divorced
+women are not left destitute and excluded
+income and health security. Ultimately each
+by enacting and enforcing laws that pro-
+country must decide on the best mix of
+hibit gender discrimination in inheritance
+policies and practices in taxation, income
+practices, access to property, pensions and
+security, health care and social services that
+resources, and cultural practices that harm
+are needed to maintain the economic well-
+women whose husbands die or divorce them.
+being and health of older women.
+In very old age (80-plus) women far out-
+The most urgent need is to ensure that all
+number men in the same age category. It is
+older women have access to the basic neces-
+prudent therefore to encourage women to
+sities of life, including food, clean water,
+prepare financially for old age (and in many
+shelter, primary health care and social
+cases to live alone) and to promote a mix of
+support. Assisting older women who live
+public and private sources of income in old
+in poor rural areas and in urban slums will
+age. Financial aid and social support should
+help address some of the world’s poorest
+be provided for families who care for older
+people.
+women and men who are unable to live
+The second most important need is to independently.
+increase opportunities for older women to
+Support for the caregiving role. By approach-
+participate in development and anti-poverty
+ing caregiving through a gender lens across
+programmes, and in productive, paid and
+the life course, decision-makers, nongov-
+decent work when they are able and will-
+ernmental organizations, civil society and
+ing to do so. Providing credit, informa-
+the private sector can promote family-
+tion, services, training, social security and
+friendly solutions that address the dispro-
+health care benefits to older women would
+portionate financial burden that caregiving
+enhance their productivity and support
+imposes upon women.100 Childcare and
+their efforts to maintain themselves and
+eldercare require policies that protect care-
+their families.
+givers from losing their jobs or receiving re-
+Providing a basic old age pension that is not duced benefits, and provide employers with
+tied to work in the formal sector is one of incentives to support the care of dependent
+the best ways to improve older women’s family members.
+health and that of their families. Other
+A coordinated response to HIV/AIDS must
+policies that will reduce inequities include
+acknowledge and financially support the
+extending employer-provided pensions and
+caregiving roles and contributions of older
+benefits to part-time workers and facilitating
+people (and particularly grandmothers) in the
+access to health security and primary health
+fight against HiV/AidS. Enabling the partici-
+care through health cooperatives for ageing
+pation and representation of older people,
+women who work in the informal sector.
+and older women in particular, in HIV/
+AIDS programme planning at local, district
+PAge 34
+Women, Ageing And HeAltH: A FrAmeWork For Action
+and national levels will help to improve the to credit and resources to buy food, medi-
+lives of all who are infected and affected by cine and other essentials for not only the
+HIV/AIDS. older person but also for his/her family. 98
+changing attitudes. Many societies view research. A better economic analysis is
+older people and older women in particular needed to improve the visibility of work
+as a drain on society. In their efforts to re- involving in informal care and to assure
+duce poverty and improve the quality of life that this work is included in the national
+for older women, policy-makers and prac- and global picture of social and economic
+titioners need to envisage them not only as statistics. Other research and information
+recipients of protection and assistance, but dissemination priorities include identifying:
+also as agents of change and development
+•
+effective ways to reduce poverty and
+who can help identify solutions for the
+increase older women’s participation in
+problems affecting them.
+development activities;
+international solidarity. Despite the fact that
+•
+the long-term impact of informal care-
+poverty is usually greater in old age and
+giving in various settings, from both
+that gender is a cross-cutting issue in all the
+the perspective of the caregiver and the
+Millennium Development Goals, no specific
+care recipient — especially in relation to
+mention is made of older women and men in
+HIV/AIDS, dementia and adult children
+the prescribed goals, targets and indicators.
+with disabilities;
+This exclusion of older people may contrib-
+ute to the failure to reach the Millennium • the best 'policy and programme mix' to
+Development Goals by 2015, unless reme- support older women caregivers;
+dial action is taken. For instance, the non-
+•
+effective ways to reduce the gender gap
+contributory pension schemes that have
+in wage earnings and to encourage age-
+been adopted in Brazil and South Africa
+ing women to work longer; and
+indicate that households which comprise an
+older person are less poor than those which •
+effective ways to provide income and
+do not. The pension received by the older
+health security to ageing women who
+person is often the only regular source of in-
+work in the informal sector, or without
+come for the entire family, providing access
+wages in the home.
+grandmothers looking after their dying children and AidS orphans
+grandmothers comprise the majority of older caregivers who care for people with HiV/
+AidS and orphans with AidS. Since they have depleted their resources on medicines and
+burials and because there are few or no younger adults left to help earn an income, most
+of these families of the 'young and old' face desperate poverty, accompanied by stigma
+and isolation. it is estimated that there are over 12 million AidS orphans in Africa and that
+this number will more than double over the next decade.101,102 and yet the older caregivers
+who look after these orphans are rarely recognized or supported in current HiV/AidS poli-
+cies and interventions.
+PAge 35
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+grandmothers looking after their dying children and AidS orphans
+grandmothers comprise the majority of older caregivers who care for people with HiV/
+AidS and orphans with AidS. Since they have depleted their resources on medicines and
+burials and because there are few or no younger adults left to help earn an income, most
+of these families of the 'young and old' face desperate poverty, accompanied by stigma
+and isolation. it is estimated that there are over 12 million AidS orphans in Africa and that
+this number will more than double over the next decade.101,102 and yet the older caregivers
+who look after these orphans are rarely recognized or supported in current HiV/AidS poli-
+cies and interventions.
+8. Social determinants
+Social exclusion is often the result of discrimi-
+This chapter deals with some of the most
+nation based upon gender, age, race, ethnic-
+important social influences on active age-
+ing: education and literacy, violence and ity, ability and socioeconomic status. Older,
+abuse, ageism and social exclusion, human minority women may face triple jeopardy
+rights, social support, and leadership and and suffer poor health as a result of social
+empowerment. Family support and living exclusion based on barriers to education,
+arrangements are covered in the section on work, citizenship and health care. Older
+the physical environment. women in transitional societies such as
+those in eastern and central Europe may
+Key points
+experience a deep sense of social isolation,
+People with a low level of education have in the face of massive political and social
+shorter lives and fewer years in good health upheaval and unemployment, in addition to
+than people with a higher level of education. the early deaths of their husbands.109
+Some studies have shown that this inequal-
+Widows are particularly vulnerable to social
+ity in health expectancy is greater in women
+exclusion. In addition to the reduction in
+than men.103,104
+income that invariably follows the death
+Worldwide, women age 60 and over have of one’s spouse, widows in some cultures
+extraordinarily high levels of illiteracy, and suffer social stigma, taboos, and restric-
+the gender gap between women and men tions that are detrimental to their mental
+is predicted to persist.105 Older indigenous and physical health. For example, the
+women bear the burden of the highest rates approximately 33 million widows in India
+of illiteracy, even in countries with high are expected to lead chaste, isolated and
+literacy levels. This limits their ability to austere lives.110
+be active citizens, workers and members of
+older women are more likely than older men
+their society, and infringes on their access
+to engage in volunteer work in the com-
+to fundamental human rights.106
+munity. In Australia, the value of unpaid
+older women are vulnerable to loneliness due voluntary work outside the home by older
+to their greater longevity, and incur a high women is estimated to range from AU$670
+likelihood of being widowed, living alone, to AU$975 per woman per year.111
+and experiencing an increased number of
+years with declining health.107 At the same
+time, women are more likely than men to
+have a social support network centred on
+close relationships with family members
+and friends.108
+PAge 36
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Abuse and gender-based violence in the Ageism (negative attitudes and discrimination
+home and community affects older wom- based on age) is a concern for both women
+en.112 Many older women who are abused and men; however, it can be particularly
+or neglected were and sometimes still problematic for ageing women. The me-
+are caregivers to those who abuse them; dia and prevailing attitudes often portray
+parents who provide their adult children men as ageing with wisdom, while women
+and/or grandchildren with food, shelter, become 'invisible' in middle-age and are
+spending money and love; or partners who viewed as a burden in older age. This dis-
+are looking after spouses who have been advantage is, in part, due to a tendency to
+diagnosed with a chronic illness. In conflict equate women’s worth with beauty, youth,
+and situations where law has broken down, and reproduction.
+isolated older women are not excluded in
+elder abuse
+the widespread incidences of rape and other
+human rights violations linked to gender- elder abuse is “a single or repeated act,
+based violence.113 or lack of appropriate action, occurring
+within any relationship where there is an
+older women, like other groups in soci-
+expectation of trust, which causes harm
+ety, must have legal protection for the full
+or distress to an older person”. older
+range of internationally accepted human
+women who are abused are more likely
+rights. Despite being signatories to the to suffer from depression, anxiety and
+UN Convention on the Elimination of all physical disabilities. the effects may also
+Forms of Discrimination Against Women be fatal as a result of homicide, severe
+(CEDAW), many countries still discrimi- injury, neglect, or suicide.112
+nate against ageing women through un-
+equal rights to marry, divorce, acquire
+Implications for policy, practice and
+nationality, inherit property, seek employ-
+research
+ment, be protected from abuse and obtain
+education and literacy. Eliminating gender
+access to credit and health care.114
+disparity in primary and secondary educa-
+older women are under-represented in posi- tion (one of the Millennium Development
+tions of leadership and power at community, Goals) will help improve literacy levels in
+national, and international levels. This is generations to come. At the same time, it
+especially true for women in low-income is essential to address the literacy needs
+circumstances where the interaction be- of ageing cohorts now. Governments,
+tween poverty and social exclusion creates civil society, and employers need to make
+barriers to social, political, and economic special efforts to support the participation
+participation. of midlife and older women in literacy,
+skills and job training, and lifelong learning
+activities.
+PAge 37
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+elder abuse
+elder abuse is “a single or repeated act,
+or lack of appropriate action, occurring
+within any relationship where there is an
+expectation of trust, which causes harm
+or distress to an older person”. older
+women who are abused are more likely
+to suffer from depression, anxiety and
+physical disabilities. the effects may also
+be fatal as a result of homicide, severe
+injury, neglect, or suicide.112
+Social support and social exclusion. Policies Cruel and violent practices against wid-
+and practices that encourage social support ows and older women who are branded as
+and discourage social exclusion include witches must be stopped. Policy-makers
+those that: and law enforcement officials need to be
+aware that violent acts such as rape and
+•
+involve older women in all levels of
+slavery in lawless situations affect older – as
+planning and remove the social barriers
+well as younger – women. Action must be
+to participation;
+taken to deal with and prevent atrocities
+• increase opportunities for older people committed against older women such as
+– especially those who live alone, are rape and sexual coercion, as well as street
+disabled or are members of minority crimes and financial abuse.
+groups – to interact;
+Ageism and human rights. Policies need to
+• foster intergenerational activities and adopt a rights-based approach that allo-
+relationships; cates older women their fair share of na-
+tional and global resources, and is faithful
+•
+reach out to widows and members of
+to the United Nations Principles for Older
+indigenous populations; and
+People: independence, participation, care,
+• self-fulfilment and dignity.
+encourage and enable older women to
+make use of their productive potential
+Parents and teachers, business leaders,
+by volunteering for work.
+nongovernmental organizations and older
+elder abuse and societal violence. A com- women themselves all have key roles to play
+in changing misconceptions and nega-
+prehensive approach to the prevention and
+tive attitudes towards ageing women. It is
+amelioration of violence against women of
+particularly important to encourage the
+all ages includes strengthening the capac-
+media to make ageing women more visible
+ity of law enforcement and justice officials
+through increased attention to their contri-
+to respond to complaints. This response
+butions, needs and rights.
+should include protecting the victims and
+punishing the perpetrators, establish- leadership and empowerment. Supporting
+ing support services in the community
+the development of organizations for older
+and supporting collaborative efforts with
+people, networks, and self-help and advoca-
+nongovernmental organizations. Groups
+cy groups will help empower older women
+working in the areas of ageing and women’s
+and strengthen their capacity to represent
+rights need to advocate for these actions
+their own interests. Women’s groups need
+on behalf of older – as well as younger –
+to encourage older women to participate
+women. Grandfathers, fathers and male
+and take leadership roles, and to ensure
+leaders can assert the responsibility of men
+that advocacy and educational efforts for
+to condemn gender and age stereotyping
+and to commit to preventing crimes against
+women of all ages.
+PAge 38
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Figure 6. Male and female illiteracy rate at ages 60 or over and gender gap: 105 less Figure 6. Percentage of labour force participation by people 65 and older, by region
+developed countries, 1980-2010
+Percentage
+Percentage changes
+45
+90 Male
+40
+80
+35 1995
+70 Female
+30 2000
+60
+25 2010
+Gender
+50
+gap 20
+40
+15
+30
+10
+20
+5
+10
+0
+0
+Africa Asia LAmC NAm Oceania Europe
+1980 2000 2010
+LAmC: Latin America and the Caribbean
+NAm: North America Source: ILO, 2000
+Source: World Population Ageing 1950-2050. United Nations, Department of Economic and Social Affairs, 2005
+•
+women’s health and rights include those accurate reporting of the levels of elder
+of older women. International measures abuse, domestic violence and communi-
+of gender equity should be applied and ty violence experienced by older women
+expanded to document the ages of women and older men;
+leaders in business, politics and academia.
+•
+best practices to address elder abuse and
+research and information dissemination.
+violence against older women and older
+Areas requiring further investigation in- men in all its forms;
+clude:
+•
+the treatment and coverage of older
+•
+how best to address inequities in lit- women by the media;
+eracy and education among current
+•
+infringements upon and policies and
+cohorts of older women and to ensure
+practices related to the human rights of
+that future cohorts have better access to
+older women (e.g. rights to inheritance,
+literacy and lifelong learning opportuni-
+property, marriage, health care); and
+ties;
+•
+• participation of older women in politics
+how to best address the social exclusion
+and leadership roles.
+of widows and the infringement on their
+human rights in some cultures;
+PAge 39
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Figure 6. Male and female illiteracy rate at ages 60 or over and gender gap: 105 less
+developed countries, 1980-2010
+Percentage changes
+90 Male
+80
+70 Female
+60
+Gender
+50
+gap
+40
+30
+20
+10
+0
+1980 2000 2010
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+9. the physical environment
+Key points who live with their families are neglected,
+abused or abandoned in the face of unem-
+Gender, sex and age interact to make older
+ployment, overcrowded housing, alcohol
+women particularly vulnerable to hazards
+abuse and gender discrimination exacer-
+in the physical environment.
+bated by age and frailty.
+older women are particularly vulnerable to
+older women have become increasingly likely
+illness and death related to indoor air pollu-
+to live alone in the last several decades. This
+tion. Indoor air pollution that results from
+trend has been most noticeable in indus-
+burning coal and solid fuels to meet basic
+trialized countries although it is beginning
+energy and cooking needs is a public health
+to happen in developing countries as well.
+tragedy, resulting in nearly 500 000 deaths
+Older women who live alone and tend to
+each year among women.115
+be divorced or widowed are more likely to
+extreme weather conditions strongly affect experience greater levels of poverty and to
+older people. In 2003, when record-high be institutionalized than those who live
+temperatures in Europe claimed an esti- with family members. They are also more
+mated 35,000 lives, most of the victims likely to feel isolated and depressed, and to
+were older citizens and people with chronic require services from the state in the form
+illnesses. In very cold climates, older wom- of home help — although family members
+en are particularly vulnerable to mortality (particularly daughters who live nearby)
+in winter116 and to broken bones resulting still provide the majority of care and sup-
+from falls on icy streets and sidewalks. port. 117-119
+in developing countries most older women In developing countries, when men and
+live with family members. In situations of young women migrate in search of work,
+co-residency with family members, there older women often become heads of house-
+is most often an agreeable exchange of ser- holds. In these situations, distance and
+vices and support. Older women often sup- access to public transport become primary
+ply a significant amount of services (such as factors in terms of mutual support. When
+child care and domestic duties) that benefit adult children are unable to travel home
+younger people. But rapid social and eco- regularly, older people ultimately receive
+nomic changes combined with a reduced reduced social support and the little fi-
+pool of caregivers, have put enormous pres- nancial help that children had promised to
+sures on families and kin. Some families send home may not arrive.120
+are unable to share their small homes with
+older relatives. In some cases, older women
+PAge 40
+Women, Ageing And HeAltH: A FrAmeWork For Action
+ensuring that older women have access to Accessible public transportation is critical for
+affordable, safe, and appropriate shelter is maintaining independence, and carrying out
+central to their well-being.121 Older women everyday tasks such as shopping, getting to
+who are widowed may find that they cannot appointments and socializing. This is espe-
+afford to repair or modify their house to cially important for older women because
+meet their age-related needs. Those who they usually carry out these duties and even
+live in dwellings in poor repair are at espe- in developed countries they are less likely
+cially high risk of falls. than men to have access to a car.
+Women and girls in households without elec-
+tricity or piped water are heavily burdened the cost of falls
+with the tasks of water and fuel collection.
+the consequences of falling are more
+This can lead to musculoskeletal pain and likely to be severe among women
+disability in later life. Some 1.7 billion peo- because of lower bone density and
+ple currently lack access to safe water and the higher incidence of osteoporosis.
+Approximately 2 million hip fractures are
+this number is expected to reach 2.3 billion
+by 2025.122 Surveys in Africa and Asia show estimated to occur worldwide in 2025,
+the great majority among older women.
+that more than half of households in rural
+Hip fracture almost always leads to
+areas are without electricity.123
+hospitalization and often causes death.
+older women are especially vulnerable in convalescence is prolonged and many
+disaster situations because they lack infor- women never return to the same level
+mation, mobility and resources. Those that of functioning.61 efforts to prevent falls
+can mean large savings to the health
+survive face desperate circumstances and
+care system. For example, the Public
+barriers related to access to shelter and
+Health Agency of canada estimates that
+food. At the same time, older women make
+a reduction in falls by 20% could result in
+an important contribution during emergen-
+an estimated 7,500 fewer hospitalizations
+cies (for example, as caregivers and birth
+and approximately $138 million annually
+attendants). These capacities are seldom
+could be saved nationally.126
+acknowledged and older women are rarely
+included in decision-making and leader-
+ship roles related to disaster risk reduction,
+management and recovery.124, 125
+PAge 41
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+the cost of falls
+the consequences of falling are more
+likely to be severe among women
+because of lower bone density and
+the higher incidence of osteoporosis.
+Approximately 2 million hip fractures are
+estimated to occur worldwide in 2025,
+the great majority among older women.
+Hip fracture almost always leads to
+hospitalization and often causes death.
+convalescence is prolonged and many
+women never return to the same level
+of functioning.61 efforts to prevent falls
+can mean large savings to the health
+care system. For example, the Public
+Health Agency of canada estimates that
+a reduction in falls by 20% could result in
+an estimated 7,500 fewer hospitalizations
+and approximately $138 million annually
+could be saved nationally.126
+Figure 7. Estimates of the number of hip fractures by sex and region
+1950-2025
+HIP fractures (thousands)
+Rest of the world
+2000 North America
+Europe
+Women Men
+1500 Asia
+1000
+500
+0
+1950 1965 1980 1995 2010 2025 1950 1965 1980 1995 2010 2025
+Source: Prevention and Management of Osteoporosis. Report of a WHO Scientific Group. World Health
+Organization, 2003
+relatives, housing designs that enable multi-
+Implications for policy, practice and generational living and community centres
+research that can be used by older people as meeting
+places and clubs.127
+indoor air pollution. In the short term,
+deaths and disability caused by indoor air Ageing in place adapting to functional
+pollution from solid fuels can be reduced impairments without moving from “home”
+and prevented by better stoves and hous- is the choice of most people. Older women
+ing designs. In the longer term, the use of may require help with home repairs and
+cleaner fuels and electricity can eliminate other services. The use of new technologies
+this public health tragedy. to enable older people to remain indepen-
+dent in their homes has great potential.
+Housing and living arrangements. As the
+number of older women who live alone Age-friendly cities and communities will
+continues to increase around the world, address many of the factors in the physical
+policy-makers need to ensure that a vari- environment that help determine the state
+ety of living arrangements are available. of older women’s health, such as barrier-
+In situations where independent living is free interior and exterior spaces; public
+economically impossible or culturally inap- spaces that encourage active leisure and so-
+propriate, it is important to foster intergen- cialization; appropriate, accessible housing;
+erational relationships and co-residency
+by supporting families who care for older
+PAge 42
+Figure 7. Estimates of the number of hip fractures by sex and region
+1950-2025
+HIP fractures (thousands)
+Rest of the world
+2000 North America
+Europe
+Women Men
+1500 Asia
+1000
+500
+0
+1950 1965 1980 1995 2010 2025 1950 1965 1980 1995 2010 2025
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+Women, Ageing And HeAltH: A FrAmeWork For Action
+•
+hazard-free streets, sidewalks and build- how best to support families who pro-
+ings; safe, accessible public transportation; vide a home to older women;
+and secure, supportive neighbourhoods.
+•
+innovative housing options, especially
+Local governments are uniquely positioned for older women who are poor and
+to support age-friendly built environments alone;
+by coordinating decision-making, promot-
+•
+effective strategies for preventing falls
+ing awareness and implementing commu-
+in a variety of settings;
+nity design plans, strategies and policies
+that support age-friendly environments.128 •
+ways to reduce mortality and morbidity
+disaster and emergencies. When formulat- linked to pollution (outdoors and in-
+doors) and extreme weather conditions;
+ing disaster relief and reduction measures,
+policy-makers and nongovernmental orga- •
+application of new technologies and
+nizations need to systematically assess gen-
+designs for assisted living in the com-
+der- and age-based vulnerabilities, needs
+munity; and
+and strengths. This assessment is needed to
+•
+ensure equal access for women and men of application and evaluation of age-
+all ages to services at all stages of a relief ef- friendly principles and interventions in
+fort, and to include older women in disaster urban and rural settings.
+risk reduction, environmental management
+and recovery activities. Cash transfers to the WHo global Age-friendly cities project
+older people are a vital lifeline in the re-
+in 2006 WHo initiated the global Age-
+building process and will benefit both older
+friendly cities project with partners in
+people and their families.125
+several countries. Partners first consult
+research and information dissemination. with older persons, and then with com-
+munity leaders and experts to identify
+Priority areas for increasing our under-
+the major physical and social barriers
+standing of how to make physical envi-
+to active ageing. each partner uses this
+ronments more age-friendly and gender-
+knowledge to develop, implement and
+responsive, include:
+evaluate local action plans to make the
+• environment more age-friendly. to share
+innovative and practical ways to make
+the findings, WHo compiled the results
+transportation and buildings more
+into practical 'age-friendly city' guide-
+accessible for older people with disabili-
+lines that could be used by cities around
+ties;
+the world. 129
+•
+pros and cons of living arrangement op-
+tions for older women who live alone;
+PAge 43
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+the WHo global Age-friendly cities project
+in 2006 WHo initiated the global Age-
+friendly cities project with partners in
+several countries. Partners first consult
+with older persons, and then with com-
+munity leaders and experts to identify
+the major physical and social barriers
+to active ageing. each partner uses this
+knowledge to develop, implement and
+evaluate local action plans to make the
+environment more age-friendly. to share
+the findings, WHo compiled the results
+into practical 'age-friendly city' guide-
+lines that could be used by cities around
+the world. 129
+10. moving ahead
+This report provides a comprehensive Taking action
+framework for taking action. Decision-
+Active ageing pillar 1: health and health
+makers will need to decide how best to ad-
+care
+dress – within their own settings – the key
+Numerous international agreements affirm
+findings and implications described in this
+the right of all people to the highest possi-
+report. This should be done in consultation
+ble level of health and access to appropriate
+with ageing women themselves, nongov-
+health care services. However, older women
+ernmental organizations and civil societies,
+are often forgotten, ignored or invisible
+academics, and professionals working in
+in efforts to achieve health for all — even
+health care, economics, the labour market,
+though they are often crucial to the real-
+housing, transportation and other sectors.
+ization of this goal. Decision-makers can
+In so doing, it is critical to recognize that
+redress these inequities through policies
+improving health requires intersectoral
+that enable active ageing and address the
+action in a variety of spheres and working
+key issues described in this report. Because
+collaboratively towards a common goal of
+of the potential costs associated with living
+improved public health for all.
+for many years with illness or disability,
+No single organization, group, or sector is and the important contributions that age-
+likely to have sufficient resources to tackle ing women make to informal health care,
+the complex issues related to the gendered investing in their health is both a humani-
+dimensions of ageing. This is all the more tarian and economic necessity.
+true because the solutions needed to ensure
+Priority areas for action include:
+active ageing often fall outside the health
+sector. Partnerships and collaboration •
+reducing the dramatic inequities in life
+among organizations and sectors is essential.
+expectancy among different groups of
+women both within and among coun-
+Nongovernmental organizations concerned
+tries and regions;
+with gender, as well as with those con-
+cerned with ageing issues, have a key role to •
+establishing or strengthening pro-
+play in advocating and enabling policy and
+grammes, policies, services and research
+practice changes at local, regional, national
+efforts that address the prevention and
+and international levels. Leaders in these
+management of chronic diseases and
+two areas must work together to ensure
+conditions that significantly affect age-
+that both age and gender lenses are simul-
+ing women. Particular attention needs
+taneously applied to policy and programme
+to be paid to disabling conditions such
+development.
+as arthritis, osteoporosis and dementia;
+eliminating inequalities in vision care
+PAge 44
+Women, Ageing And HeAltH: A FrAmeWork For Action
+•
+and in the management and treatment informing ageing women about healthy
+of health problems (such as heart dis- sexuality, HIV/AIDS and other STIs, and
+ease) that have traditionally been con- providing high-quality services related to
+sidered 'male' diseases; and introduc- reproductive health throughout the life
+ing new technologies like a vaccine to course;
+prevent cervical cancer as well as widely
+•
+recognizing and supporting the essen-
+using established technologies e.g. pap
+tial role that grandmothers play as care-
+smear screening for older women in low
+givers for people with HIV/AIDS and
+and middle-income countries;
+subsequently as surrogate parents for
+•
+establishing or strengthening pro- grandchildren and other AIDS orphans;
+grammes, policies, services and re-
+•
+creating environments that enable and
+search efforts that promote mental
+encourage girls, young women and older
+health and manage mental illnesses that
+women to be physically active, to re-
+affect older people. For many women,
+frain from tobacco use, to eat nutritious
+it is especially important to increase
+foods and to maintain a healthy weight.
+awareness about and reduce the stigma
+This approach includes the adoption of
+associated with depression; to protect
+gender-responsive, comprehensive strate-
+the rights and dignity of older people
+gies in tobacco control, physical activity
+with Alzheimer disease and other forms
+and diet;
+of dementia; to reduce gender-based ste-
+reotyping related to menopause and the •
+building capacity among health and
+use of psychotropic drugs; and to sup-
+social service professionals who work
+port the mental health of older people
+with older people by providing training
+who have experienced elder abuse or
+concerning how gender and sex influ-
+other forms of violence at any stage of
+ence health;
+their lives;
+•
+recognizing and supporting the es-
+•
+improving ageing women’s access to a
+sential contribution that ageing women
+continuum of quality care that is both
+make as caregivers and major providers
+age- and gender-responsive, with an in-
+of informal health care; and
+creased emphasis on health promotion
+•
+for all age groups; reducing gender-related exposure to
+second-hand smoke and to indoor air
+•
+creating age-friendly, gender-responsive
+pollution from cooking fuels.
+primary health care services;
+•
+providing gender-responsive options in
+long-term care and palliative care in both
+community and residential settings;
+PAge 45
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Active ageing pillar 2: participation • improving opportunities for ageing women
+to engage in decent work when they want
+During the last 20-30 years, the world’s
+to or need to do so. This requires policies
+governments have affirmed their com-
+that remove employment barriers and
+mitment to promote and protect the full
+age- and gender-based discrimination;
+enjoyment of human rights and participa-
+recognize work in the informal sector of
+tion by all women throughout their life
+the economy; and support employers who
+course. CEDAW (1979), the International
+respond to the needs of ageing women
+Conference on Population Development
+facing intensive long- or short-term care-
+(Cairo, 1994), the Fourth World Conference
+giving demands;
+on Women (Beijing, 1995) and the Second
+World Assembly on Ageing ( Madrid, 2002) •
+supporting intergenerational efforts and
+were central to a major policy shift in
+cooperation to improve the economic,
+this direction. But progress has remained
+social and physical well-being of both the
+uneven and many challenges remain. One
+older and younger generations;
+of these challenges is the full inclusion of
+•
+women in general, and older women in recognizing, valuing and supporting the
+particular, who often face discrimination unpaid work that ageing women do in the
+based on both age and gender in many sec- home and community;
+tors of society.
+•
+addressing the literacy needs of ageing
+Ageing women make substantial economic women and redressing the large gender
+and social contributions to society. They gaps in literacy levels between women and
+also represent an important and growing men;
+political constituency in both developed and
+•
+providing equal access to primary, second-
+developing countries. Recognizing and sup-
+ary and tertiary education for girls and
+porting their full participation – regardless
+boys, and to lifelong learning and training
+of socioeconomic status and ethnicity – will
+opportunities for ageing women and men;
+benefit the health and well-being of individ-
+uals, families, communities and nations. • supporting the social inclusion of all ageing
+women and reaching out to isolated older
+Priority areas for action include:
+women by creating environments that en-
+• dispelling misconceptions, negative able their physical and social involvement
+attitudes and stereotypes about older in community life;
+women;
+•
+supporting organizations and groups that
+• empowering older women to take an are working to develop ageing women’s
+active role in economic growth and the empowerment and leadership capacities at
+development process; all levels; and
+•
+involving older women in decision-making
+related to political, social, spiritual and
+economic issues at all levels.
+PAge 46
+Women, Ageing And HeAltH: A FrAmeWork For Action
+•
+Active ageing pillar 3: security providing equal access to health secu-
+rity and health services for older women
+Poverty and poor health go hand-in-hand.
+and men;
+Through the first Millennium Development
+Goal, governments and international agen- •
+ensuring food security and safe, secure
+cies have committed to reducing and elimi-
+living arrangements for older women;
+nating poverty. All over the world women
+•
+are poorer than men, and in most countries, preventing, reducing and eliminating
+female poverty deepens with age. Despite elder abuse and violence against ageing
+this situation, and the fact that gender is a women in all its different forms;
+cross-cutting issue in all the Millennium
+•
+ensuring respect for widows' rights to
+Development Goals, no specific mention is
+property, dignity, freedom of movement
+made of older people in the prescribed goals,
+and self-fulfilment; and
+targets and indicators. Similarly, as aware-
+ness and action to confront violence and • ensuring that ageing women’s human
+abuse against younger women gain support rights are respected and protected —
+within the health sector and beyond, older particularly in times of emergency,
+women consistently remain outside the disaster, and conflict.
+scope of most advocacy campaigns, direct
+interventions and research. A lack of policies Building a research agenda
+and programmes that ensure the rights of
+This report highlights some of the research
+older women and enhance their economic
+and knowledge gaps that hamper our ability
+and physical security jeopardizes their
+to formulate policies and programmes that
+health and their ability to remain active
+reduce gender inequities and effectively
+contributors to their families, communities
+promote active ageing. This section sum-
+and nations.
+marizes some key priorities for knowledge
+development and sharing under each of the
+Priority areas for action include:
+three pillars of active ageing. Underlying
+•
+preventing and reducing poverty among each of these is the urgent need for in-
+older women, especially older women creased surveys, studies, and policy analy-
+who live alone and those in indigenous ses in developing countries. Developed
+and minority groups who suffer addi- countries can play a key role in improving
+tional discrimination; our understanding of the global picture of
+ageing women’s health by providing tech-
+•
+reducing income inequities between
+nical assistance and funding for research
+various groups of older women both
+efforts in less developed countries.
+within and among cities, countries and
+regions;
+•
+providing equitable access to sustain-
+able social security options for older
+women — including non-contributory
+pensions;
+PAge 47
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+Health and health care – the long-term impact of informal
+caregiving in various settings from
+Increase our understanding of health issues
+both the perspective of the caregiver
+related to ageing in women and the effec-
+and the care recipient — especially in
+tiveness of various interventions, through
+relation to HIV/AIDS, dementia and
+the following measures:
+adult children with disabilities;
+•
+Include ageing women in all medical re-
+– gender perspectives, expectations and
+search and clinical trials on diseases and
+experiences of long-term care options;
+health conditions that affect them, both
+and
+as subjects and in advisory functions.
+• – more detailed evidence on the dif-
+Ensure that all data are age- and sex-dis-
+ferential use of medications by older
+aggregated and published in that format,
+women and men and whether gender
+and extend all data gathering to include
+is systematically associated with inap-
+the oldest old (age 80-plus).
+propriate use.
+•
+Priority areas for developing and shar-
+Participation
+ing knowledge should be centred on
+strengthening primary health care and Increase our understanding of issues and
+include: solutions related to the participation of
+older women in work, development, edu-
+– ageing women’s experience with abuse
+cation, training and literacy, community
+and violence, in terms of cumulative
+activities, and leadership roles through the
+exposure and in exposure specific to
+following measures:
+older age;
+•
+Include older women at each stage of the
+– ageing women’s experience with HIV
+research, and make use of both quanti-
+and AIDS;
+tative and qualitative methods.
+– the modern experience of midlife in •
+Make use of composite indices such as
+a variety of cultures and settings, in-
+the Gender Empowerment Measure
+cluding the physical and sociocultural
+(GEM) and the Gender Development
+changes related to menopause;
+Index (GDI) which measure women’s
+– the experience of widowhood in a empowerment at all stages of the life
+variety of settings and cultures; course.
+•
+– how the social determinants of health Clarify the unpaid contribution of age-
+differentially affect disease causality ing women caregivers to the economy
+and health status (both mental and and suggest practical ways to recognize
+physical) among women and men; and reward this contribution.
+PAge 48
+Women, Ageing And HeAltH: A FrAmeWork For Action
+Security Final Remarks
+Increase our understanding of security is- Policies and practices that support health
+sues and solutions related to gender differ- and active ageing for all will benefit women
+ences and the experiences of ageing women. as well as men. However, it is also criti-
+Priorities for knowledge development and cal to understand and act on the gendered
+sharing include: dimensions of ageing. Many older women
+continue to face inequities related to health,
+•
+elder abuse and violence in the broader
+security and participation. Often, they face
+community and in times of conflict and
+stereotyping and misconceptions that por-
+disaster;
+tray them as a burden or as invisible.
+•
+the dynamic relationships between liv-
+On a daily basis and around the world,
+ing arrangements, intra-family transfers
+older women make life better for their
+and the health of older people, paying
+peers and succeeding generations, in both
+special attention to urban-rural and
+small and large ways. It is time to celebrate
+gender differences; and
+those contributions and to provide ageing
+• innovative health and social poli- women with full human rights; a positive
+cies that prevent and alleviate pov- quality of life, love, and care throughout the
+erty among women and their families life course; and an environment that sup-
+throughout the life course. ports active ageing.
+PAge 49
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+references
+1. Active ageing: a policy framework. Geneva, 12. Wilkinson R, Marmot M, eds. The solid
+World Health Organization, 2002 (available facts. Social determinants of health, 2nd ed.
+online at: www.who.int/hpr/ageing). Copenhagen, World Health Organization
+Office for Europe, 2005 (available online at:
+2. Beijing Declaration and Platform for Action.
+www.who.dk/document/e81384.pdf).
+Fourth World Conference on Women,
+Beijing, 1995. New York, United Nations, 1995 13. Centers for Disease Control (CDC). Deaths:
+(available online at: www.un.org/womenwatch/ final data for 2002. Washington, DC, United
+daw/beijing/platform/index.html). States National Vital Statistics Reports,
+2004:53(5).
+3. Madrid International Plan of Action on Ageing.
+New York, United Nations, 2002 (available 14. Des Meules M, Manuel D, Cho R. Mortality,
+online at: www.un.org/esa/socdev/ageing/4). life and health expectancy of Canadian
+women. Women’s Health Surveillance Report.
+4. Millennium Development Goals. New York,
+United Nations, 2000 (available online at: www. Ottawa, Canadian Institute for Health
+un.org/millenniumgoals). Information and Health Canada, 2003.
+15. The health and welfare of Australia’s aboriginal
+5. Gender, women and health: incorporating
+and Torres Strait islander peoples. Canberra,
+a gender perspective into the mainstream of
+Australian Bureau of Statistics and Australian
+WHO’s policies and programmes. Report by
+Institute of Health and Welfare, 1999
+the Secretariat. WHO Executive Board, 116th
+(Catalogue No. 4704.0).
+Session. Provisional agenda item 4.4. Geneva,
+World Health Organization, 2005 (EB116/13). 16. International Decade of the World’s Indigenous
+People. Report by the Secretariat. Fifty-fourth
+6. World Health Report 2006. Working together
+World Health Assembly. Geneva, World
+for health. Statistical Annex. Geneva, World
+Health Organization, 2001.
+Health Organization, 2006.
+17. Aboriginal peoples of Canada. Ottawa,
+7. Mapping existing research and identifying
+Statistics Canada (www.12.statcan.ca/english/
+knowledge gaps concerning the situation of
+census01/Products/Analytic/companion/abor/
+older women in Europe (MERI). Summary
+canada.cfm, accessed 2006).
+of the European synthesis report. Corciano,
+Italy, Older Women’s Network, Europe, 2005 18. London divided: income inequities and poverty
+(available online at: www.own-europe.org). in the capital. London, Greater London
+Authority, 2002 (available online at: www.
+8. Kalache A, Kickbusch I. A global strategy for
+london.gov.uk).
+healthy ageing. World health, 1997, 4:4–5.
+19. Preventing chronic diseases: a vital investment.
+9. Aboderin I et al. Life course perspectives on
+Geneva, World Health Organization, 2005
+coronary heart disease, stroke and diabetes: key
+(available online at: www.who.int/chp/chronic_
+issues and implications for policy and research.
+disease_report/en).
+Geneva, World Health Organization, 2002.
+20. Gender and blindness. Fact sheet. Geneva,
+10. Ben-Shlomo Y, Kuh D. A life course
+Department of Gender and Women’s Health,
+approach to chronic disease epidemiology:
+World Health Organization, 2002.
+conceptual models, empirical challenges and
+interdisciplinary perspectives. International 21. Women’s mental health: an evidence based
+Journal of Epidemiology, 2002, 31:285–293. review. Geneva, World Health Organization,
+2000 (available online at: www.who.int).
+11. Bartley M, Blane D, Montgomery S. Health
+and the life course: why safety nets matter.
+British Medical Journal, 1997, 314:1194–1196.
+PAge 50
+Women, Ageing And HeAltH: A FrAmeWork For Action
+22. Patel V, Kleinman A. Poverty and common 34. Mikhail G. Coronary heart disease is under-
+mental disorders in developing countries. diagnosed and under-treated in women
+Bulletin of the World Health Organization, [editorial]. British Medical Journal, 2005,
+2003, 81:609–615. 331:467.
+23. World Health Report 2001. Mental health: 35. Preventing cervical cancer worldwide.
+new understanding, new hope. Geneva, World Population Reference Bureau and the Alliance
+Health Organization, 2001 (available online at: for Cervical Cancer Prevention (ACCP), 2005
+www.who.int). (available at: www.alliance-cxca.org).
+24. Brookmeyer R, Gray S. Methods for projecting 36. Melton L et al. Prevalence and incidence
+the violence and prevalence of chronic of vertebral deformities. Osteoporosis
+diseases in aging populations: application to International, 1993, 3:113–119.
+Alzheimer’s disease. Statistics in Medicine,
+37. Li F et al. Enhancing the psychological
+2000, 19(11–12):1481–1493.
+well-being of elderly individuals through Tai
+25. Distribution of suicide rates by age and gender, Chi exercise: a latent growth curve analysis.
+2000. Geneva, World Health Organization, Structural Equation Modelling, 2001, 8(1):53–
+2002 (available online at: www.who.int/mental_ 83.
+health/prevention/suicide).
+38. Stevens N, Van Tilburg T. Stimulating
+26. Matthews K, Wing R, Kuller L. Influences friendships in later life: a strategy for reducing
+of natural menopause on psychological loneliness among older women. Educational
+characteristics and symptoms of middle-aged Gerontology, 2000, 26(1):15–35.
+healthy women. Journal of Consulting and
+39. Mulrow C et al. Quality of life changes and
+Clinical Psychology, 1990, 58:345–363.
+hearing impairment. A randomized trial.
+27. Sorensen S, Pinquart M, Duberstein P. How Annals of Internal Medicine, 1990, 113(3):188–
+effective are interventions with caregivers? An 194.
+updated meta-analysis. Gerontologist, 2002,
+40. Shapiro A, Taylor M. Effects of a community-
+42(3):356–372.
+based early intervention program on the
+28. Prevention of mental disorders, effective subjective well-being, institutionalization and
+interventions and policy options. Summary mortality of low-income elders. Gerontologist,
+report. Geneva, World Health Organization, 2002, 42(3):334–341.
+2004.
+41. Prevention and control of influenza pandemics
+29. Impact of AIDS on older people in Africa: and annual epidemics. WHO Executive Board,
+Zimbabwe case study. Geneva, World Health 111th Session. EB111.R6. Agenda item 5.8.
+Organization, 2002. Geneva, World Health Organization, 2003
+(EB111.R6) (available online at: wholibdoc.who.
+30. The cost of love. older people in the fight
+int/eb/2003/eB111_r6.pdf).
+against AIDS in Tanzania. London, HelpAge
+International, 2004. 42. Mahalingam K. Evaluation of cataract surgical
+service delivery to the visually impaired of
+31. Leeder S et al. Race against time: the challenge
+Chamrajnagar district, Karnataka State,
+of cardiovascular disease in developing
+India. Copenhagen, Institute of Public Health,
+countries. New York, Centre for Global Health
+University of Copenhagen (pubhealth.ku.dk/
+and Economic Development, 2004.
+mih_en/thesesAbstr/03/mahalingam, accessed
+32. Bath P, Gray L. Association between hormone
+2005).
+replacement therapy and subsequent stroke: a
+43. Melese M et al. Indirect costs associated with
+meta-analysis. British Medical Journal, 2005,
+accessing eye care services as a barrier to
+10:1136.
+service use in Ethiopia. Tropical Medicine &
+33. National Institutes of Health, National Heart,
+International Health, 2004, 9(3):426–431.
+Lung, and Blood Institute. Results of Women’s
+Health Study. Journal of the American Medical
+Association, 2002, 28(3).
+PAge 51
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+44. Britton A et al. Does access to cardiac 54. Resnikoff S et al. Global data on visual
+investigation and treatment contribute to impairment in the year 2002. Bulletin of the
+social and ethnic differences in coronary heart World Health Organization, 2004, 82(11):844–
+disease? Whitehall II prospective cohort study. 851.
+British Medical Journal, 2004, 329(7461):318.
+55. Men, ageing and health: achieving health
+45. Raine R. Does gender bias exist in the use across the life span. Geneva, World Health
+of specialist health care? Journal of Health Organization, 2002 (available online at: www.
+Services Research Policy, 2000, 5:237–249. who.int).
+46. Hippisley-Cox J et al. Sex inequalities in 56. Women, ageing and health. Fact sheet. Geneva,
+ischaemic heart disease in general practice: World Health Organization, 2000 (available
+cross sectional survey. British Medical Journal, online at: www.who.int/entity/mediacentre/
+2001, 322:832. factsheets/fs252/en).
+47. Older women’s health issues paper. Kanata, 57. Des Meules M, Turner L, Cho R. Morbidity
+ON, Canadian Association on Gerontology, experiences and disability among Canadian
+1998 (available online at: www.cagacg.ca). women. In: Women’s Health Surveillance
+Report. Ottawa, Canadian Institute Health
+48. Beyond 50: a report to the nation on trends in
+Information and Health Canada, 2003.
+health security. Washington, DC, American
+Association of Retired Persons, 2002. 58. Guralnik J et al. Health and social
+characteristics of older women with disability.
+49. Harwood R, Aihie Sayer A, Hirschfeld M.
+The Women’s Health and Aging Study.
+Current and future long-term care needs. An
+Washington, National Institute on Aging,
+analysis based on the 1990 WHO study The
+2000.
+Global Burden of Disease and the International
+Classification of Functioning, Disability and 59. Genant H et al. Interim report and
+Health. Geneva, World Health Organization, recommendations of the World Health
+2002. Organization Task-Force for Osteoporosis.
+Osteoporosis International. 1999, 10(4):259–
+50. What evidence is there about the effects
+264.
+of health care reforms on gender equity,
+particularly in health? Copenhagen, World 60. Roubenoff R, Hughes V. Sarcopenia: current
+Health Organization Regional Office for concepts. Journals of Gerontology Series A:
+Europe Health Evidence Network, 2005 Biological Sciences and Medical Sciences, 2000,
+(available online at: www.euro.who.int/Hen). 55(12):M716–724.
+51. Whitehead M, Dalgren G, Gilson L. 61. WHO Scientific Group. Prevention and
+Developing the policy response to inequities management of osteoporosis. Geneva, World
+in health: a global perspective. In: Evans T et Health Organization, 2003 (WHO Technical
+al., eds. Challenging inequities in health: from Report Series, No. 921).
+ethics to action. New York, Oxford University
+62. Guthrie J et al. The menopausal transition: a 9-
+press, 2001:35–44.
+year prospective population-based study. The
+52. Breen N. Social discrimination and health: Melbourne Women’s Midlife Health Project.
+gender, race and class in the United States. In: Climacteric, 2004, 7:375–389.
+Sen G, George A, Ostlin P, eds. Engendering
+63. North American Menopause Society.
+international health: the challenge of equity.
+Recommendations for estrogen and
+Cambridge, MA, MIT Press, 2002.
+progestogen use in peri- and postmenopausal
+53. Apt N. Rapid urbanization and living women: October 2004 position statement.
+arrangements of older persons in Africa. In: Menopause: The Journal of The North
+United Nations, Population Division. Living American Menopause Society, 2004,
+arrangements of older persons: critical issues 11(6):589–600 (available online at: www.
+and policy responses. Population Bulletin of menopause.org).
+the United Nations, 2001, Special Issues 42 and
+43:288–310.
+PAge 52
+Women, Ageing And HeAltH: A FrAmeWork For Action
+64. Statement for health professionals. 77. Kleinerman R et al. Lung cancer and indoor
+Australasian Menopause Society, 2004 exposure to coal and biomass in rural China.
+(available online at: www.menopause.org.au). Journal of Occupational and Environmental
+Health, 2002, 44:338–344.
+65. Barker D, ed. Fetal and infant origins of adult
+disease. London, BMJ Books, 1992. 78. Growing older, staying well. Ageing and
+physical activity in everyday life. Geneva,
+66. Jetté A, Branch L. The Framingham disability
+World Health Organization, 1998 (available
+study. II. Physical disability among the aging.
+online at: www.who.int).
+American Journal of Public Health, 1981,
+71(11):1211–1216. 79. Physical activity for active aging. Washington,
+DC, Pan American Health Organization,
+67. Baltes P, Baltes M. Successful aging:
+2002.
+perspectives from the behavioural sciences.
+New York, Cambridge University Press, 1990. 80. O’Brien Cousins S. Promoting active living
+and healthy eating among older Canadians.
+68. Age, gender and HIV/AIDS. London, HelpAge
+Canadian health action: building on the legacy.
+International, 2002 (HelpAge International
+Determinants of health – adults and seniors.
+Gender and Ageing Briefs) (available online at:
+www.helpage.org). Ottawa, National Forum on Health, 1998.
+81. Campbell L, Samarask K. Nutrition and
+69. Wong P. Spirituality, meaning and successful
+physical activity needs of women aged 40
+aging. In: Wong PT, Fry P, eds. The human
+and over. Medical Journal of Australia, 2000,
+quest for meaning. Mahwah, NJ, Lawrence
+173(Suppl. 6).
+Erlbaum Associates, 1998.
+82. Diet, nutrition and the prevention of chronic
+70. Mollard W. Aging and the meaning of life.
+diseases. Geneva, World Health Organization,
+Expression, 1995, 8(4) (available online at:
+http://64.26.138.100/naca_main). 2003 (WHO Technical Report Series, No. 916).
+83. World Health Organization/Tufts University.
+71. Gender, health and tobacco. Fact sheet.
+Keep fit for life. Meeting the nutritional needs
+Geneva, World Health Organization, 2003
+(available online at: www.who.int/gender/ of older persons. Geneva/Boston, World Health
+documents/en/gender_tobacco_2.pdf). Organization/Tufts University School of
+Nutrition Science and Policy, 2002.
+72. The World Health Report 2002. Reducing risks,
+84. Venning G. Recent developments in vitamin
+promoting healthy life. Geneva, World Health
+D deficiency and muscle weakness among
+Organization, 2002.
+elderly people. British Medical Journal, 2005,
+73. British Medical Association. Smoking and
+330:524–526.
+reproductive life: the impact of smoking on
+85. The state of aging and health in Latin America
+sexual, reproductive and child health. London/
+and the Caribbean. [Note: data from the
+Edinburgh, British Medical Association, Board
+Survey on health, well-being and aging in Latin
+of Science and Education/Tobacco Control
+America and the Caribbean (SABE), 1999–
+Resource Centre, 2004.
+2000]. Washington, DC, Pan American Health
+74. Kreuzer M et al. Risk factors for lung cancer
+Organization, 2004.
+among non-smoking women. International
+86. Global strategy on diet and physical activity.
+Journal of Cancer, 2002, 100:706–713.
+Facts related to chronic diseases. Geneva,
+75. Granville C et al. Mutation spectra of smoky
+World Health organization, 2005 (available
+coal combustion emissions in Salmonella online at: www.who.int/hpr/gs.fs.cvds.shtm).
+reflect the TP53 and KRAS mutations in lung
+87. Diabetes mellitus. Fact sheet 138. Geneva,
+tumors from smoky coal-exposed individuals.
+World Health Organization, 2002 (available
+Mutation Research, 2003, 525:77–83.
+online at: www.who.int).
+76. Keohavong P et al. K-ras mutations in lung
+carcinomas from non-smoking women
+exposed to unvented coal smoke in China.
+Lung Cancer, 2003, 41:21–27.
+PAge 53
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+88. Kelly C, Booth G. Diabetes in Canadian 100. Weitz T, Estes C. Adding aging and gender to
+Women. In: Women’s Health Surveillance the women’s health agenda. Journal of Women
+Report. Ottawa, Canadian Institute for Health & Aging, 2001, 3(2):3–20.
+Information, 2003.
+101. Africa’s AIDS orphans. New York, United
+89. Booth et al. Diabetes and cardiac disease. Nations Children’s Fund, 2003.
+In: Diabetes in Ontario: ICES atlas. Toronto,
+102. AIDS epidemic update. Geneva, UNAIDS,
+Institute for Clinical Evaluative Sciences, 2002. 2001/2004 (available online at: www.unaids.org).
+90. Framework Convention on Tobacco Control.
+103. Manor O et al. Educational differentials in
+Geneva, World Health Organization, 2003
+mortality from cardiovascular disease among
+(available online at: www.who.int/tobacco/
+men and women: The Israel Longitudinal
+framework).
+Mortality Study. Annals of Epidemiology, 2004,
+91. Mestheneos E, Triantafillou J. Services for 14(7):453–460.
+supporting family carers of elderly people in
+104. Bossuyt N et al. Socio-economic inequalities in
+Europe: characteristics, coverage and usage.
+health expectancy in Belgium. Public Health,
+Hamburg, Eurofamcare, 2005.
+2003, 118(1).
+92. The world’s women 2000: trends and statistics.
+105. World population ageing, 1950–2050. New
+New York, United Nations, 2000 (available
+York, United Nations Department of Economic
+online at: http://unstats.un.org/unsd/demographic/
+and Social Affairs, Population Division, 2005.
+products/indwm/wwpub.htm).
+106. Reyes Gomez L. Vejez y pobreza: el caso de los
+93. Facts on women at work. Geneva, International
+zoques de Chiapas.VI Meeting of the Mexican
+Labour Organization, 2004 (available online at:
+Society of Demography, Mexico City. In:
+www.ilo.org/gender).
+HelpAge International. State of world’s older
+94. Reday-Mulvey G. Women and the fourth people. London, HelpAge International, 2002.
+pillar. The four pillars. Geneva Association
+107. Hall M, Havens B. The effect of social isolation
+Information Newsletter, 2004, 35 (available
+and loneliness on the health of older women.
+online at: www.genevaassociation.org).
+Winnipeg, Prairie Women’s Health Centre of
+95. HelpAge International. The ageing and Excellence (www.pwhce.ca/effectSocialisolation.
+development report. Poverty, independence and htm, accessed 2005).
+the world’s older people. London, Earthscan
+108. Weber M. She stands alone: a review of the
+Publications, 1999.
+recent literature on women and social support.
+96. Giri V, Khanna M. Status of widows of Winnipeg, Prairie Women’s Health Centre
+Vrindavan and Varanasi: a comparative study. of Excellence, 1998 (available online at: www.
+New Delhi, Guild of Service, 2002 (available pwhce.ca).
+online at: http://griefandrenewal.com/widows_
+109. A generation in transition: older people’s
+study.htm).
+situation and civil society’s response in
+97. Munnell A. Why are so many older women east and central Europe. London, HelpAge
+poor? Just the facts on retirement. Chestnut International, 2002 (available online at: www.
+Hill, MA, Centre for Retirement Research at helpage.org/publications).
+Boston College, 2004 (available online at: http://
+110. Alter Chen M. Perpetual mourning:
+www.bc.edu/cit).
+widowhood in rural India. Oxford, Oxford
+98. Non-contributory pensions and poverty University Press, 2000.
+prevention. A comparative study of Brazil and
+111. de Vaus D, Gray M, Stanton S. The value of
+South Africa, London, HelpAge International,
+unpaid work of older Australians. Family
+2003.
+Matters, 2002, 66:34–39 (Australian Institute
+99. Holzmann R et al. Old-age income support of Family Studies).
+in the twenty-first century: an international
+perspective on pension systems and reform.
+Washington, DC, World Bank, 2005.
+PAge 54
+Women, Ageing And HeAltH: A FrAmeWork For Action
+112. Abuse of the elderly. Fact sheet. Geneva, World Housing improvement and health gain: a
+Health Organization, 2002 (available online at: systematic review. London, Medical Research
+www.who.int/violence_injury_prevention). Council Social and Public Health Sciences,
+2001 (Unit Occasional Paper 52) (available
+113. Violence and older people: the gendered
+online at: http://www.msoc-mrc.gla.ac.uk).
+dimension. London, HelpAge International,
+2002 (HelpAge International Gender and 122. World day for water. News release. Nairobi/
+Ageing Briefs) (available online at: www.helpage. Tokyo, United Nations Environment
+org). Programme/United Nations University, 2001
+(available online at: www.unesco.org/water/water).
+114. Gender equality: striving for justice in an
+unequal world. Geneva, United Nations 123. United Nations Statistics Division, 2000.
+Research Institute for Social Development,
+124. Environmental management and the
+2005.
+mitigation of natural disasters: a gender
+115. Rehfuess E, Corvalon C, Neira M. Indoor air perspective. New York, United Nations,
+pollution: 4000 deaths a day must no longer Division for the Advancement of Women,
+be ignored. Bulletin of the World Health 2001 (available online at: www.un.org/
+Organization, 2006, 84(7):508. womenwatch/daw).
+116. Wilkinson P et al. Vulnerability to winter 125. Tsunami: the impact on older women and men.
+mortality in elderly people in Britain: Fact Sheet. London, HelpAge International,
+population based study. British Medical 2005 (available online at: www.helpage.org).
+Journal, 2004, 329:647.
+126. Public Health Agency of Canada. Report on
+117. Grundy E. Living arrangements and the health seniors’ falls in Canada. Ottawa, Division of
+of older people in developed countries. In: Aging and Seniors, Minister of Public Works
+United Nations, Population Division. Living and Government Services, 2005.
+arrangements of older persons: critical issues
+127. Situations and voices. The older poor and
+and policy responses. Population Bulletin of
+excluded in South Africa and India. New
+the United Nations, 2001, Special Issues 42 and
+York, United Nations Population Fund, 2002
+43:311–329.
+(Population and Development Strategies
+118. Breeze E, Sloggett A, Fletcher A. Series, No. 2.
+Socioeconomic and demographic predictors
+128. Age-friendly built environments: opportunities
+of mortality and institutional residence among
+for local government. Perth, Australian Local
+middle aged and older people: results from the
+Government Association, 2004.
+Longitudinal Study. Journal of Epidemiological
+Community Health, 1999, 53:765–774.
+119. Pendry E, Barrett G, Victor C. Changes in
+household composition among the over sixties:
+a longitudinal analysis of the Health and
+Lifestyles Surveys. Health and Social Care in
+the Community, 1999, 7:109–119.
+120. Apt N. Rapid urbanization and living
+arrangements of older persons in Africa. In:
+United Nations, Population Division. Living
+arrangements of older persons: critical issues
+and policy responses. Population Bulletin of
+the United Nations, 2001, Special Issues 42 and
+43:288–310.
+121. Thomson H, Petticrew M, Morrison D.
+PAge 55
+Women, Ageing And HeAltH: A FrAmeWork For Action | 
+g
+department of Ageing and life course (Alc)
+http://www.who.int/ageing Fax: +41-22-791 4839
+e-mail: activeageing@who.int
+department of gender, Women and Health (gWH)
+http://www.who.int/en/gender
+e-mail: genderandhealth@who.int
+Family and community Health (FcH) ISBN 978 92 4 156352 9
+20 Avenue Appia, cH 1211 geneva 27, Switzerland
+United nations Population Fund (UnFPA)
+Population and development Branch
+PAge 56
+
+
+department of Ageing and life course (Alc)
+http://www.who.int/ageing Fax: +41-22-791 4839
+e-mail: activeageing@who.int
+department of gender, Women and Health (gWH)
+http://www.who.int/en/gender
+e-mail: genderandhealth@who.int
+Family and community Health (FcH) ISBN 978 92 4 156352 9
+20 Avenue Appia, cH 1211 geneva 27, Switzerland
+United nations Population Fund (UnFPA)
+Population and development Branch
+PAge 56

@@ -1,0 +1,1100 @@
+SOURCE: Sexual Assault of Young.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+U.S. Department of Justice
+Office of Justice Programs
+Bureau of Justice Statistics
+Sexual Assault of Young
+Children as Reported to Law
+Enforcement: Victim, Incident,
+and Offender Characteristics
+A NIBRS Statistical Report
+ | 
+ | 
+ | Bureau of Justice Statistics
+Sexual Assault of
+Young Children as
+Reported to Law
+Enforcement:
+Victim, Incident,
+and Offender
+Characteristics
+by Howard N. Snyder, Ph.D.
+National Center for Juvenile Justice
+July 2000, NCJ 182990
+A Statistical Report
+using data from the National
+Incident-Based Reporting System
+This work was supported in part by a grant from
+the American Statistical Association with funds
+provided by the U.S. Department of Justice,
+Bureau of Justice Statistics.
+Acknowledgments Contents
+I would like to acknowledge the technical Introduction .......................................................................1
+support given to this effort by the Crimi-
+nal Justice Information Services Division The data ..........................................................................1
+of the Federal Bureau of Investigation
+and the financial support provided by a Findings ............................................................................2
+grant from the American Statistical
+Age of the victims of sexual assault ...................2
+Association.
+Gender of sexual assault victims .........................4
+Other offenses in sexual assault incidents .........5
+Other victims in sexual assault incidents ............5
+Location of sexual assault ..................................6
+Weapons in sexual assault .................................6
+Time of day of sexual assault .............................7
+Gender and age of offenders in sexual assault ..8
+Victim-offender relationships in sexual assault ..10
+Offender profiling ..............................................10
+Probability of arrest and clearance ...................11
+Correlates of the probability of arrest ...............12
+Summary and conclusions ............................................12
+NIBRS definitions of forcible sex offenses .....................13
+Appendix A ....................................................................14
+Bibliography ...................................................................14
+ii Sexual Assault of Young Children as Reported to Law Enforcement
+Introduction ethnicity; and the victim-offender relationships. NIBRS also
+collects information on all offenses involved in the incident;
+To law enforcement and the public, sexual assaults, and the types of weapons used; the locations of the incident, the
+especially the sexual assaults of young children, are a major dates and times of the incident; the demographics of
+social concern. Caretakers worry about such attacks when arrestees (if any); and the methods of clearance, such as
+their children are out of sight. Law enforcement, child arrest or victim refusal to cooperate with the investigation.
+protective services, and legislatures work to reduce the To some, the value of the NIBRS data is limited by the small
+incidence of these crimes. However, while a few highly and non-scientific sample of contributing law enforcement
+publicized incidents are engraved in the public’s agencies. From 1991 through 1996 the sample of reporting
+consciousness, there is little empirically-based information agencies increased; however, even the reporting agencies
+on these crimes. Until recently, law enforcement and in the 1996 sample were responsible for less than 10% of
+policymakers had few hard facts on which to base their the U.S. population. While there is no way to assess the
+response to these crimes, their victims, and their offenders. national representativeness of the sample, the number of
+sexual assault victimizations in the NIBRS sample is very
+The only existing national data collection effort that explored large. Therefore, accepting the inherent qualifications
+the incidence of sexual assault ignored crimes against associated with any analysis of NIBRS data, the sheer
+young victims. The National Crime Victimization Survey number of reports and the detailed information available on
+(NCVS) estimated there were 197,000 incidents of forcible each crime provides researchers and policymakers with a
+rape and 110,000 incidents of other sexual assault in the unique opportunity to study the sexual assaults of young
+United States in 1996 involving victims ages 12 or above children.
+(Ringel, 1997). Victims reported that a third (31%) of these
+sexual assaults (or 94,000 victimizations) were reported to The data
+law enforcement agencies. However, for 1996, the Uniform
+Crime Reporting Program (UCR) estimated that there were The 1991 through 1996 NIBRS master files contain reports
+96,000 forcible rapes alone reported to law enforcement from law enforcement agencies in 12 States: Alabama,
+agencies (FBI, 1997). The UCR does not capture reported Colorado, Idaho, Illinois, Iowa, Massachusetts, Michigan,
+crime information on other sexual assaults such as forcible North Dakota, South Carolina, Utah, Vermont, and Virginia.
+sodomy, sexual assault with an object, and forcible fondling. These reports were scanned to identify incidents of sexual
+However, it can be assumed from their relative volume in the assault. The FBI’s offense coding structure classifies sexual
+NCVS that tens of thousands of sexual assaults other than assault into four separate offense categories. From most to
+forcible rape came to the attention of law enforcement in least serious, these crimes are forcible rape, forcible
+1996. The large difference between the NCVS and the UCR sodomy, sexual assault with an object, and forcible fondling.
+estimates may reflect differences in the two data collection If more than one of these offenses occurred, the most
+methods; or, if both estimates are valid, they indicate that severe sexual charge was used to classify the sexual
+many victims of sexual assault are youth under age 12. assault in the incident.
+Beyond their volume, little is known about the victims, To study the sexual assault of young children, two research
+their offenders, and other characteristics of these crimes. bases (differing by unit of count) were extracted from the
+However, the UCR’s relatively new National Incident-Based 1991 through 1996 NIBRS master files. One base summa-
+Reporting System (NIBRS) has the potential to yield detailed rized the information for each of the 60,991 victims of sexual
+descriptions of sexual assaults reported by participating law assault, the incident characteristics, and (where available)
+enforcement agencies. NIBRS captures a wide range of information on their offender(s). The second base compiled
+information on each incident of sexual assault reported to information for each of the 57,762 victim-identified offenders
+law enforcement. This information includes demographic in sexual assault incidents, their victims, and related incident
+information on all victims; the levels of victim injury; victims’ characteristics.
+perceptions of offenders’ ages, gender, race, and Hispanic
+Victim, Incident, and Offender Characteristics 1
+Table 1. Age profile of the victims of sexual assault Age distribution of victims of sexual assault
+All sexual Forcible Forcible Sexual assault Forcible Rate per 1,000 victims
+Victim age assault rape sodomy with object fondling 70
+Total 100.0% 100.0% 100.0% 100.0% 100.0%
+60
+0 to 5 14.0% 4.3% 24.0% 26.5% 20.2%
+6 to 11 20.1 8.0 30.8 23.2 29.3 50
+12 to 17 32.8 33.5 24.0 25.5 34.3
+40
+18 to 24 14.2 22.6 8.7 9.7 7.7
+25 to 34 11.5 19.6 7.5 8.3 5.0
+30
+Above 34 7.4 12.0 5.1 6.8 3.5
+20
+Findings
+10
+Age of the victims of sexual assault
+0
+5 10 15 20 25 30 35 40 45 50 55 60
+The most serious sexual assault charge was forcible
+Age of victim
+fondling in 45% of all sexual assaults reported to law
+enforcement in the 1991 through 1996 NIBRS master files.
+Figure 1
+Incidents of forcible rape were nearly as common (42%),
+while incidents of forcible sodomy (8%) and sexual assault 17 (any adult age group), and more victims age 2 than in
+with an object (4%) were far less frequent. One percent of any age group above age 40. For victims under age 12,
+victims of these crimes was age 54 or older. Seven percent 4-year-olds were at greatest risk of being the victim of a
+of victims were over age 34 (table 1). Another 12% were sexual assault.
+ages 25 through 34, and 14% were between ages 18 and
+24. The remainder, over two-thirds (67%) of all victims of The victim age distribution differed with the nature of the
+sexual assault reported to law enforcement agencies, were offense (figure 2). The risk of being the victim of forcible
+juveniles (under the age of 18 at the time of the crime). rape increased dramatically from age 10 to age 14, where it
+More than half of all juvenile victims were under age 12. peaked. By age 20, the risk had dropped to less than half
+That is, 33% of all victims of sexual assault reported to law the peak 14-year-old rate, and dropped to a 10th of the
+enforcement were ages 12 through 17 and 34% were under 14-year-old peak by age 40. For the other types of sexual
+age 12.1 Most disturbing is that one of every seven victims assault, the victim age curves had two peaks, one (as in
+of sexual assault (or 14% of all victims) reported to law forcible rape) around age 13 or 14 and the other around age
+enforcement agencies were under age 6. 4. The risk of being the victim of forcible sodomy peaked at
+age 4. By age 11 the risk of forcible sodomy dropped to half
+The age profile of sexual assault victims varied with the the peak rate, then increased for a couple of years through
+nature of the crime. Juveniles were the large majority of the age 13, before falling to a 10th of the peak rate by the early
+victims of forcible fondling (84%), forcible sodomy (79%), 20s. The risk of being the victim of sexual assault with an
+and sexual assault with an object (75%). In contrast, object peaked at ages 3 and 4, then fell to less than half the
+juveniles were the victims in less than half (46%) of forcible peak rate by age 8. After age 8 the risk of sexual assault
+rapes. In each sexual assault category except forcible rape, with an object increased through age 14 to almost
+children below the age of 12 were about half of all victims. three-fourths the 3- and 4-year-old peak, and then dropped
+to a 10th of the peak rate by the mid-20s. The risk of
+The detailed age distribution of the victims of sexual assault forcible fondling, the other high volume sex assault offense
+emphasizes the high proportion of juvenile victims. The along with forcible rape, first peaked at age 4, dropped
+single age with the greatest proportion of sexual assault marginally through the pre-teen years, and then increased to
+victims reported to law enforcement was age 14 (figure 1). its absolute peak for victims age 13. After age 13, the risk of
+There were more victims in each individual age group forcible fondling dropped precipitously, so that by age 24 the
+between 3 and 17 than in any individual age group over age risk was a 10th of that of 13-year-olds.
+1This finding that a third of sexual assault victims reported to law
+enforcement were under age 12 largely accounts for the discrepancy
+between the NCVS and the UCR estimates of the number of sexual
+assaults reported to law enforcement.
+2 Sexual Assault of Young Children as Reported to Law Enforcement
+Age distribution of victims of sexual assault
+Rate per 1,000 victims
+70
+60
+50
+40
+30
+20
+10
+0
+5 10 15 20 25 30 35 40 45 50 55 60
+Age of victim
+Figure 1
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+Age profiles of sexual assault victims, by offense catagory
+Forcible rape Forcible sodomy
+Rate per 1,000 victims Rate per 1,000 victims
+80 90
+70 80
+70
+60
+60
+50
+50
+40
+40
+30
+30
+20
+20
+10 10
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of victim Age of victim
+Sexual assault with an object Forcible fondling
+Rate per 1,000 victims Rate per 1,000 victims
+90 80
+80 70
+70
+60
+60
+50
+50
+40
+40
+30
+30
+20
+20
+10 10
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of victim Age of victim
+Figure 2
+Victim, Incident, and Offender Characteristics 3
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+Gender of sexual assault victims
+Table 2. Female proportion of sexual assault victims
+All sexual Forcible Forcible Sexual assault Forcible
+Females were more than six times as likely as males to be
+Victim age assaults rape sodomy with object fondling
+the victims of sexual assaults known to law enforcement
+All ages 86.2% 98.7% 45.5% 87.4% 81.8%
+agencies. More specifically, 86% of all victims of sexual
+0 to 5 69.4 93.7 36.7 80.0 70.3
+assault were female. The relative proportion of female
+6 to 11 74.9 97.1 36.1 83.2 76.0
+victims generally increased with age. Sixty-nine percent of 12 to 17 90.9 98.5 51.1 92.3 88.8
+victims under age 6 were female, compared with 73% of
+18 to 24 95.4 99.5 55.5 97.1 91.7
+victims under age 12, and 82% of all juvenile (under age 18)
+25 to 34 96.1 99.4 67.5 94.7 91.9
+victims. The female proportion of sexual assault victims Above 34 95.3 99.3 68.4 89.5 90.5
+reached 90% at age 13 and 95% at age 19 (figure 3).
+Based on the NIBRS data, the year in a male’s life when he
+is most likely to be the victim of a sexual assault is age 4
+Female proportion of all sexual assault victims (figure 4). By age 17 his risk of victimization has been cut
+Percent of sexual assault victims by a factor of 5. A female’s year of greatest risk is age 14.
+100%
+Her risk drops to half the peak level by age 17 and to a fifth
+of the peak level by age 27. At his peak victimization age of
+80% Female 4, a male’s risk of sexual assault victimization is just half that
+of females of the same age. In the later juvenile years (ages
+60% 14 to 17), the female victimization rates are at least 10 times
+greater than the male rates for similar age groups.
+40%
+Age distribution of sexual assault victims, by gender
+20%
+Rate per 1,000 victims
+70
+0%
+5 10 15 20 25 30 60 Female
+Age of victim
+50
+Figure 3 40
+Nearly all forcible rapes (99%) involved a female victim 30
+(table 2).2 Females were the large majority of victims in
+20
+incidents of sexual assault with an object (87%) and forcible
+fondling (82%). In contrast, the majority of victims of forcible 10 Male
+sodomy (54%) were males. In general, across all specific
+0
+offense categories, the proportion of female victims 5 10 15 20 25 30
+increased with the age of the victim. A greater percentage Age of victim
+of juvenile sexual assault victims were male (18%) than
+were adult sexual assault victims (4%). Males were 15% of Figure 4
+the juvenile victims of sexual assault with an object, 20% of
+the juvenile victims of forcible fondling, and 59% of the
+juvenile victims of forcible sodomy. For victims under age
+12, the male proportions were even greater: sexual assault
+with an object (19%), forcible fondling (26%), and forcible
+sodomy (64%).
+2Males can be victims of a forcible rape when the perpetrator is a female.
+4 Sexual Assault of Young Children as Reported to Law Enforcement
+ |  |  |  |  |  | 
+ |  |  |  |  |  | 
+ |  | Fe | Fe | male |  | 
+ |  |  |  |  |  | 
+ |  |  |  |  |  | 
+ |  |  |  |  |  | 
+Age distribution of sexual assault victims, by gender
+Rate per 1,000 victims
+70
+60 Female
+50
+40
+30
+20
+10 Male
+0
+5 10 15 20 25 30
+Age of victim
+Figure 4
+ |  |  |  |  |  |  | 
+ |  |  |  |  |  |  | 
+ |  |  |  | Female | Female |  | 
+ |  |  |  |  |  |  | 
+ |  |  |  |  |  |  | 
+ |  |  |  |  |  |  | 
+ |  |  | Male |  |  |  | 
+ |  |  | Male |  |  |  | 
+ |  |  |  |  |  |  | 
+Other offenses in sexual assault incidents
+Table 3. Proportion of sexual assault victims
+victimized alone
+In 92% of sexual assault victimizations, a single sexual
+All sexual Forcible Forcible Sexual assault Forcible
+assault was the only crime against the victim recorded for Victim age assaults rape sodomy with object fondling
+the offender. Crimes against adults were more likely to
+All ages 85.8% 94.5% 81.1% 85.3% 78.6%
+involve multiple charges than were crimes against juveniles. 0 to 5 79.0 86.7 77.9 84.8 77.0
+That is, law enforcement recorded that 16% of all adult 6 to 11 72.2 81.0 72.5 72.8 69.9
+sexual assault victims also experienced another offense in 12 to 17 86.9 93.7 83.6 87.9 81.0
+the incident, compared with 5% of juvenile victims. Overall, 18 to 24 95.1 97.1 93.9 94.6 89.8
+female victims of sexual assault were more likely to 25 to 34 96.8 97.9 93.7 97.1 93.6
+experience multiple offenses than were male victims (10% Above 34 95.1 97.9 96.8 93.0 90.4
+versus 4%). This gender difference was far less for juvenile
+compared with 79% of forcible fondling, 81% of forcible
+victims; 5% of female juvenile victims experienced multiple
+sodomy, and 85% of victimizations of sexual assault with an
+offenses compare with 3% of male juvenile victims. When
+object (table 3). Within each type of sexual assault, juvenile
+juvenile victims experienced multiple offenses, the most
+victims were more likely to be victimized with others than
+serious other charge in 47% of the incidents was another
+were adults. Regardless of the nature of the sexual assault,
+sex offense, 21% involved a non-sexual assault, 17% a
+juveniles under age 12 were more likely than older juveniles
+kidnaping, and in 8% a burglary. When adult victims
+to be victimized with others. But, as in the overall pattern,
+experienced multiple offenses, in 13% of the incidents the
+within each detailed offense category, youth ages 6 through
+most serious other charge was another sex offense, in 20%
+11 were more likely to be victimized with others than were
+a non-sexual assault, in 30% a kidnaping, in 10% a robbery,
+the youngest victims, under age 6.
+and in 21% a burglary.
+Females were more likely to be victimized alone than were
+Other victims in sexual assault incidents
+males. In 96% of adult female sexual assault victimizations,
+the female was the only victim, compared with 88% of adult
+When adults were sexually assaulted, the adult was the only
+male victimizations. This discrepancy held for juvenile
+victim in the incident in the vast majority of victimizations
+victims; in 83% of juvenile female sexual assault victimiza-
+(96%). Juvenile victimizations were far more likely to
+tions, the female was the only victim, compared with 71% of
+include other victims. In 19% of juvenile sexual assault
+male victimizations. This discrepancy also held for victims
+victimizations, the juvenile was victimized along with another
+under age 12; females under age 12 were the lone victims in
+individual. Thirteen percent of juvenile victimizations
+77% of their sexual assaults compared with 69% of young
+involved a second victim; the remaining 6% involved three or
+males. Similar gender differences were found in each
+more victims (not necessarily victims of sexual assault).
+specific sexual assault offense category.
+Younger juvenile victims were more likely than older juvenile
+When there was more than one victim in the incident, the
+victims to be sexually assaulted with other victims. The
+victims were likely to be of similar ages. This relationship
+proportion of youth victimized with others was greater for
+was stronger for juvenile victims than adult victims. In adult
+juvenile victims under age 12 (25%) than for older juveniles
+victimizations involving more than one victim, 71% percent
+(13%). However, within the younger juvenile group, this
+of the victimizations involved another adult and 35%
+age-related pattern was reversed; that is, youth ages 6
+involved a juvenile victim, with 6% involving both another
+through 11 were more likely to be victimized with others than
+adult and a juvenile victim. However, in juvenile
+were youth under age 6. Twenty-one percent of victims
+victimizations with more than one victim, 96% percent of the
+under age 6 were victimized with others compared to 28% of
+victimizations involved another juvenile and 6% involved an
+victims ages 6 through 11.
+adult victim, with 2% involving both another juvenile and an
+adult victim. For victims under age 12 who were victimized
+Forcible rapes were more likely to involve a single victim
+with others, 90% of victimizations involved another youth
+than any other sexual assault. In 94% of forcible rape
+under age 12, 15% involved older juveniles, and 4%
+victimizations, there were no other victims involved,
+involved adult victims.
+Victim, Incident, and Offender Characteristics 5
+Location of sexual assault roadways, fields/woods, hotels/motels, parking lots, and
+commercial/office buildings.
+Most (70%) of the sexual assaults reported to law
+enforcement occurred in the residence of the victim, the When a juvenile female was the victim of a sexual assault,
+offender, or the residence of another individual. Less than the incident was almost as likely to occur in a residence as
+two-thirds of forcible rapes (64%) occur in a residence when a juvenile male was the victim. Seventy-six percent of
+compared with three-quarters of other sexual assaults: juvenile female victims of sexual assault were victimized in
+forcible sodomy (74%), sexual assault with an object (76%), their home or in another residence compared with 80% of
+and forcible fondling (74%). Sexual assaults against juvenile male victims. The proportion of victimizations that
+females were less likely to occur in a residence than were occurred in residences was also similar for female and male
+those against male victims (69% versus 77%). victims under age 12 (85% versus 83%) and for female and
+male victims ages 12 through 17 (69% versus 72%).
+Young victims were generally more likely to be victimized in
+a residence than were older victims (table 4). The age of Weapons in sexual assault
+the victim was strongly related to where the assault
+occurred. Seventy-seven percent of sexual assaults with In 93% of sexual assault victimizations the NIBRS data
+juvenile victims occurred in a residence compared with 55% provided information on the most serious weapon used in
+of adult victimizations. Older juveniles were more likely than the incident. In 77% of sexual assaults where the weapon
+younger juveniles to be victimized in a location other than a information was available, the only weapon involved was
+residence. While just 16% of the sexual assaults of youth what the FBI label as a personal weapon such as hands,
+below the age of 12 occurred in a place other than a feet, or fists. A firearm was used or brandished in just 2% of
+residence, 31% of the victimizations of youth ages 12 sexual assault victimizations. Other non-personal weapons
+through 17 occurred in such locations. The most common such as a knife or club, were used or brandished in another
+non-resident locations for sexual assaults of juveniles were 6% of sexual assaults. In 14% of victimizations the records
+roadways, fields/woods, schools, and hotels/motels. For indicate that no weapon was involved.
+adults the most likely locations after a residence included
+The use of a weapon other than a personal weapon
+increased with the age of the victim. Rarely did the sexual
+Table 4. Percent of sexual assault occurring
+assaults of youth under age 12 involve a firearm. A firearm
+within a residence
+was involved in just 1% of the sexual assaults of youth ages
+All sexual Forcible Forcible Sexual assault Forcible
+12 through 17. Other non-personal weapons were more
+Victim age assaults rape sodomy with object fondling
+common in these crimes, being involved in 4% of crimes
+All victims 69.8% 64.2% 74.0% 76.2% 73.7%
+against both juveniles under age 12 and victims between
+0 to 5 86.7 86.4 84.9 86.1 87.2 ages 12 and 17. For adult victims, firearms were a slightly
+6 to 11 82.6 83.3 81.5 84.5 82.4
+more common attribute of sexual assault, being used in 5%
+12 to 17 69.2 68.7 72.7 75.3 68.8
+of victimizations. Other non-personal weapons were more
+18 to 24 55.1 56.9 52.9 57.4 50.4
+25 to 34 53.0 53.4 50.4 58.7 51.0 common in adult, rather than in juvenile assaults, being used
+Above 34 59.8 62.1 54.2 61.4 53.7 in 11% of the sexual assaults of persons ages 18 and over.
+Females 68.7% 64.0% 74.2% 76.6% 72.7%
+0 to 5 87.5 86.5 86.1 87.3 88.0
+6 to 11 83.3 83.4 85.9 86.0 82.8
+12 to 17 69.0 68.5 76.4 75.6 68.5
+18 to 24 55.5 57.0 56.8 58.8 50.5
+25 to 34 53.0 53.4 48.6 59.2 51.3
+Above 34 60.2 62.1 59.8 63.4 52.8
+Males 76.8% 76.6% 74.0% 76.8% 78.4%
+0 to 5 85.0 *** 84.2 83.3 85.5
+6 to 11 80.5 *** 79.0 *** 81.2
+12 to 17 71.6 81.6 69.0 *** 71.5
+18 to 24 48.5 *** 48.1 *** 50.0
+25 to 34 52.4 *** 53.8 *** 46.8
+Above 34 54.3 *** *** *** ***
+*** indicates fewer than 100 victimizations
+6 Sexual Assault of Young Children as Reported to Law Enforcement
+Time of day of sexual assault hour. This is also the hour other research has found to be
+the period when juveniles are most likely to be the victims of
+The time of day when sexual assaults occurred was related violent crime in general (Snyder and Sickmund, 1999). This
+primarily to the age of the victim (figure 5). For adult victims, primary temporal pattern shows a consistent increase in the
+sexual assaults were most common between midnight and 2 frequency of sexual assaults of very young victims before 3
+a.m. From morning through 7 p.m. the number of adult p.m. and a consistent decline in the hours after 3 p.m. The
+sexual assaults committed in each 1-hour period was secondary temporal pattern for the sexual assaults of very
+essentially constant. The number of adult assaults began to young children shows the hours of 8 a.m., noon, and 6 p.m.
+increase in the 8 p.m. hour and increased consistently until (traditional meal times) to be periods when the number of
+the peak in the 2 a.m. hour.3 sexual assaults of very young victims spike. The temporal
+patterns of sexual assault of youth ages 6 through 11, and
+The temporal pattern for the sexual assaults of very young juveniles ages 12 through 17, appear to be a combination of
+victims, children under age 6, was quite different. For these the patterns of the very young, and the adult victims. These
+young victims, the temporal distribution appears to be a temporal distributions combine the after-school and
+combination of two separate distributions. The primary mealtime hour patterns of very young victims and the
+temporal pattern for these crimes has a peak in the 3 p.m. temporal patterns of sexual assault for adults.
+3The time of incident information in NIBRS is truncated to the hour, so that
+a crime that occurred at 2:45 a.m. is coded as a 2 a.m. crime.
+Temporal distribution of sexual assault within victim age categories
+Victims under age 6 Victims ages 6 through 11
+Percent of all victimizations Percent of all victimizations
+9% 9%
+8% 8%
+7% 7%
+6% 6%
+5% 5%
+4% 4%
+3% 3%
+2% 2%
+1% 1%
+0% 0%
+6 a.m.9 a.m. noon 3 p.m.6 p.m.9 p.m.12 a.m.3 a.m.6 a.m. 6 a.m.9 a.m. noon 3 p.m. 6 p.m.9 p.m.12 a.m.3 a.m.6 a.m.
+Time of incident Time of incident
+Victims ages 12 through 17 Victims ages 18 and over
+Percent of all victimizations Percent of all victimizations
+7% 9%
+8%
+6%
+7%
+5%
+6%
+4% 5%
+3% 4%
+3%
+2%
+2%
+1%
+1%
+0% 0%
+6 a.m.9 a.m. noon 3 p.m.6 p.m.9 p.m.12 a.m.3 a.m.6 a.m. 6 a.m. 9 a.m. noon 3 p.m. 6 p.m.9 p.m.12 a.m.3 a.m.6 a.m.
+Time of incident Time of incident
+Figure 5
+Victim, Incident, and Offender Characteristics 7
+Temporal distribution of sexual assault within victim age categories
+Victims under age 6 Victims ages 6 through 11
+Percent of all victimizations Percent of all victimizations
+9% 9%
+8% 8%
+7% 7%
+6% 6%
+5% 5%
+4% 4%
+3% 3%
+2% 2%
+1% 1%
+0% 0%
+6 a.m.9 a.m. noon 3 p.m.6 p.m.9 p.m.12 a.m.3 a.m.6 a.m. 6 a.m.9 a.m. noon 3 p.m. 6 p.m.9 p.m.12 a.m.3 a.m.6 a.m.
+Time of incident Time of incident
+Victims ages 12 through 17 Victims ages 18 and over
+Percent of all victimizations Percent of all victimizations
+7% 9%
+8%
+6%
+7%
+5%
+6%
+4% 5%
+3% 4%
+3%
+2%
+2%
+1%
+1%
+0% 0%
+6 a.m.9 a.m. noon 3 p.m.6 p.m.9 p.m.12 a.m.3 a.m.6 a.m. 6 a.m. 9 a.m. noon 3 p.m. 6 p.m.9 p.m.12 a.m.3 a.m.6 a.m.
+Time of incident Time of incident
+Figure 5
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Gender and age of offenders in sexual assault
+Age profile of sexual assault offenders
+Nearly all of the offenders in sexual assaults reported to law Rate per 1,000 offenders
+40
+enforcement were male (96%). Female offenders were
+most common in assaults against victims under age 6. For 35
+these youngest victims, 12% of offenders were females, 30
+compared with 6% for victims ages 6 through 12, and 3% for
+25
+victims ages 12 through 17. Overall, 6% of the offenders
+20
+who sexually assaulted juveniles were female, compared
+with just 1% of the female offenders who sexually assaulted 15
+adults. 10
+5
+The age profile of offenders in sexual assault varied with the
+0
+nature of the crime (table 5). Overall, 23% of sexual assault
+5 10 15 20 25 30 35 40 45 50 55 60
+offenders were under age 18 and 77% were adults.
+Age of offender
+Juveniles were a substantially smaller proportion of the
+offenders in forcible rapes (17%) than in sexual assaults Figure 6
+with an object (23%), forcible fondlings (27%), and incidents
+of forcible sodomy (36%). In general, the detailed age profile of offenders in sexual
+assault crimes shows that the single age with the greatest
+Table 5. Age profile of sexual assault offenders number of offenders from the perspective of law enforce-
+ment was age 14 (figure 6).4 The frequency of offenders
+Offender All sexual Forcible Forcible Sexual assault Forcible
+age assaults rape sodomy with object fondling within age groups declined gradually with age, reaching
+half the peak frequency by the late 30s.
+Total 100.0% 100.0% 100.0% 100.0% 100.0%
+Juveniles 23.2% 17.0% 36.2% 23.4% 27.0%
+The age profile of offenders varied with the age of the victim
+7 to 11 3.6 1.3 8.2 4.1 5.2 (figure 7). Juvenile offenders assaulted 4% of adult victims,
+12 to 17 19.5 15.7 28.1 19.3 21.8
+while adult offenders assaulted 67% of juvenile victims.
+Adults 76.8% 83.0% 63.8% 76.6% 73.0% Younger juvenile victims tended to have a greater proportion
+18 to 24 21.7 29.1 15.2 17.3 15.8 of juvenile offenders than did older juvenile victims. Thirteen
+25 to 34 26.7 30.6 24.3 27.1 23.1 percent of offenders of victims under age 6 were ages 7
+Above 34 28.4 23.4 24.2 32.2 34.1
+through 11, and 27% of the offenders of these very young
+victims were ages 12 through 17. That is, 40% of the
+Sixteen percent of juvenile offenders were under the age of
+offenders of victims under age 6 were themselves juveniles.
+12. These very young offenders were seldom the offenders
+A similar proportion (39%) of offenders of victims ages 6
+in forcible rapes (1% of all offenders and 7% of juvenile
+through 11 were also juveniles. For older juvenile victims,
+offenders), while they made up greater proportions of the
+the proportion of juvenile offenders dropped to 27%.
+juvenile offenders in forcible fondlings (19%), sexual
+assaults with an object (17%), and forcible sodomies (23%).
+Young adults (persons 18 through 24) were 22% of adult 4Analyses of the NIBRS data on age of offender is complicated by the fact
+offenders in forcible fondlings; however, they were 35% of that the distribution of ages is greatly affected by the use of age estimates
+by the victims. See Appendix A for more details.
+adult offenders in forcible rapes. Correspondingly, adults
+over age 34 were 28% of all adult offenders in forcible rapes
+and 47% of the adult offenders in forcible fondlings.
+8 Sexual Assault of Young Children as Reported to Law Enforcement
+Age profile of sexual assault offenders
+Rate per 1,000 offenders
+40
+35
+30
+25
+20
+15
+10
+5
+0
+5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender
+Figure 6
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+Age profiles of sexual assault offenders within victim age categories
+Victims under age 6 Victims ages 6 through 11
+Rate per 1,000 victims Rate per 1,000 victims
+70 70
+60 60
+50 50
+40 40
+30 30
+20 20
+10 10
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender Age of offender
+Victims ages 12 through 17 Victims ages 18 and over
+Rate per 1,000 victims Rate per 1,000 victims
+70 45
+60 40
+35
+50
+30
+40
+25
+30 20
+15
+20
+10
+10
+5
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender Age of offender
+Figure 7
+Victim, Incident, and Offender Characteristics 9
+Age profiles of sexual assault offenders within victim age categories
+Victims under age 6 Victims ages 6 through 11
+Rate per 1,000 victims Rate per 1,000 victims
+70 70
+60 60
+50 50
+40 40
+30 30
+20 20
+10 10
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender Age of offender
+Victims ages 12 through 17 Victims ages 18 and over
+Rate per 1,000 victims Rate per 1,000 victims
+70 45
+60 40
+35
+50
+30
+40
+25
+30 20
+15
+20
+10
+10
+5
+0 0
+5 10 15 20 25 30 35 40 45 50 55 60 5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender Age of offender
+Figure 7
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  | 
+Victim-offender relationships in sexual assault
+Table 7. Victim-offender relationship in sexual assault,
+by victim gender
+About one-quarter (27%) of all offenders were family Offenders
+members of their victims (table 6). The offenders of young Victim age Total Family member Acquaintance Stranger
+victims were more likely than the offenders of older victims Female victims 100.0% 25.7% 59.5% 14.7%
+to be family members. Almost half (49%) of the offenders
+Juveniles 100.0% 33.9 58.7 7.5
+of victims under age 6 were family members, compared with
+0 to 5 100.0 51.1 45.9 3.0
+42% of the offenders who sexually assaulted youth ages 6
+6 to 11 100.0 43.8 51.4 4.8
+through 11, and 24% of offenders who sexually assaulted 12 to 17 100.0 24.3 65.7 10.0
+juveniles ages 12 through 17. Overall, just 12% of the Adults 100.0% 11.5 61.0 27.5
+offenders who sexually assaulted adults were family 18 to 24 100.0 9.8 66.4 23.8
+Above 24 100.0 12.9 56.9 30.2
+members of the victims, compared with 34% of the
+offenders of juvenile victims. Male victims 100.0% 32.8% 59.8% 7.3%
+Juveniles 100.0% 35.8 59.2 5.0
+Table 6. Victim-offender relationship in sexual assault 0 to 5 100.0 42.4 54.1 3.5
+6 to 11 100.0 37.7 57.7 4.6
+Offenders
+12 to 17 100.0 23.7 68.7 7.6
+Victim age Total Family member Acquaintance Stranger
+Adults 100.0% 11.3 63.9 24.8
+All victims 100.0% 26.7% 59.6% 13.8% 18 to 24 100.0 10.7 68.4 20.9
+Above 24 100.0 11.8 60.3 27.9
+Juveniles 100.0% 34.2% 58.7% 7.0%
+0 to 5 100.0 48.6 48.3 3.1
+6 to 11 100.0 42.4 52.9 4.7
+Offender profiling
+12 to 17 100.0 24.3 66.0 9.8
+Adults 100.0% 11.5% 61.1% 27.3% Using NIBRS data, it is possible to develop probability
+18 to 24 100.0 9.8 66.5 23.7
+statements about the characteristics of the offenders given
+Above 24 100.0 12.8 57.1 30.1
+certain characteristics of the incident (table 8). For example,
+Except for victims under age 6, most sexual assault knowing that a victim under age 6 was assaulted in a
+offenders were not family members but were otherwise residence, the NIBRS data indicate that the most likely
+known to the victim. Sixty percent of all sexual assault offender was a juvenile acquaintance age 12 through 17
+offenders were classified by law enforcement as (probability 15.2%) or a family member age 25 through 34
+acquaintances of the victim. Just 14% of offenders were (probability 15.0%). When a very young victim was
+strangers to their victims. Strangers were a greater assaulted some place other than a residence, the probability
+proportion of the offenders of adult victims (27%) than that the offender was an adult family member declines, while
+juvenile victims (7%). The youngest juveniles were least the probability that the offender was a juvenile acquaintance
+likely to have an offender who was a stranger. Just 3% of under age 12 increases substantially. When the victim was
+the offenders in the sexual assaults of children under age 6 a little older (ages 6 through 11) and assaulted in some
+were strangers, compared with 5% of the offenders of youth place other than a residence, the likelihood that the offender
+ages 6 through 12, and 10% of offenders of juveniles ages was a juvenile acquaintance increases even more
+12 through 17. (probability 41.0%).
+In general, the victim-offender relationships were similar for
+male and female victims; however, there were differences in
+the offender profiles for victims under age 12 (table 7).
+Compared with young male victims, a greater proportion of
+female victims under age 12 was assaulted by family
+members. For male victims under age 12, 40% of offenders
+were family members compared with 47% of the offenders
+of females under age 12.
+10 Sexual Assault of Young Children as Reported to Law Enforcement
+The offenders of adolescents (victims ages 12 through 17) charge or convict the offender. In a small proportion of
+were 5 times more likely to be adult family members when cases, the offender had died, making arrest impossible.
+the crime was committed in a residence than when it was Overall, in the NIBRS sample, 42% of all sexual assaults
+committed elsewhere (table 9). The probability that the were cleared by law enforcement through arrest or by
+offender was a juvenile age 12 through 17 was twice as exceptional means.5
+great when the crime occurred outside of a residence.
+For adult victims, the offender profile was also related to In general, the assaults of juvenile victims were more likely
+the location of the crime. Offenders of adult victims were to result in an arrest (29%) than were adult victimizations
+3 times more likely to be adult strangers when the crime (22%). Assaults against the youngest victims were the
+occurred outside of a residence than when it occurred least likely of juvenile victimizations to result in arrest. An
+inside a residence. offender was arrested in just 19% of the sexual assaults of
+children under age 6, compared to 33% of victims ages 6
+Probability of arrest and clearance through 11, and 32% of victims ages 12 through 17. In all,
+arrest probabilities were similar in victimizations of children
+The NIBRS data indicate that an arrest was made in 27% under age 6 and of adults, while the probability of arrest was
+of all sexual assault victimizations. There were only minor greater when the victim was between the ages of 6 and 17.
+offense-related differences in arrest probabilities: forcible
+rape (25%), forcible sodomy (30%), sexual assault with an One factor in the relatively lower arrest probability for crimes
+object (28%), and forcible fondling (27%). Crimes were also against adult victims can be found in a study of clearances
+cleared by means other than arrest, or what the FBI has by other means. When considering both arrest and other
+labeled clearances by exceptional means. More specifically,
+in 7% of sexual assault victimizations the victim refused to 5It should be noted that 41% of forcible rapes in the NIBRS data were
+cooperate. Prosecution was declined in 6% of sexual cleared by arrests or exceptional means, a level below the national figure
+of 52% reported by the FBI in Crime in the United States 1996.
+assaults, implying that there was insufficient evidence to
+Table 8. Offender probabilities in a typical 1,000 cases of Table 9. Offender probabilities in a typical 1,000 cases of
+sexual assault against youth under age 12, by offense sexual assault against victims over age 11, by offense
+locality, offender age, and relationship to victim locality, victim-offender age and relationship
+Number of victims under age 6 assaulted in a residence Number of victims ages 12 to 17 assaulted in a residence
+Offender age Family Acquaintance Stranger Offender age Family Acquaintance Stranger
+7 to 11 43 73 3 7 to 11 1 3 0
+12 to 17 123 152 6 12 to 17 30 169 11
+18 to 24 80 63 3 18 to 24 35 219 16
+25 to 34 150 87 6 25 to 34 79 123 11
+Over 34 133 77 2 Over 34 180 116 7
+Number of victims under age 6 assaulted elsewhere Number of victims ages 12 to 17 assaulted elsewhere
+Offender age Family Acquaintance Stranger Offender age Family Acquaintance Stranger
+7 to 11 23 157 14 7 to 11 0 7 0
+12 to 17 50 165 12 12 to 17 8 329 45
+18 to 24 54 62 12 18 to 24 9 220 57
+25 to 34 107 96 22 25 to 34 15 94 50
+Over 34 80 114 34 Over 34 31 97 37
+Number of victims ages 6 to 11 assaulted in a residence Number of victims ages 18 or above assaulted in a residence
+Offender age Family Acquaintance Stranger Offender age Family Acquaintance Stranger
+7 to 11 20 49 1 7 to 11 0 0 0
+12 to 17 129 155 5 12 to 17 5 23 8
+18 to 24 37 53 4 18 to 24 19 180 40
+25 to 34 127 94 5 25 to 34 62 252 59
+Over 34 167 145 7 Over 34 91 231 31
+Number of victims ages 6 to 11 assaulted elsewhere Number of victims ages 18 or above assaulted elsewhere
+Offender age Family Acquaintance Stranger Offender age Family Acquaintance Stranger
+7 to 11 16 185 15 7 to 11 0 0 0
+12 to 17 40 225 37 12 to 17 0 20 14
+18 to 24 18 68 17 18 to 24 7 157 107
+25 to 34 48 73 27 25 to 34 18 208 169
+Over 34 65 123 41 Over 34 22 180 98
+Victim, Incident, and Offender Characteristics 11
+exceptional means, the probability that adult victimizations Identified offenders arrested or cleared, by offender age
+were cleared (39%) was closer to the clearance probabilities
+Percent of all known offenders
+for crimes against victims ages 6 through 11 (45%) and 60%
+victims ages 12 through 17 (45%). These clearance
+Crimes cleared
+probabilities were more similar than the arrest probabilities 50%
+because a much larger proportion of adult crimes were
+40%
+classified as cleared by law enforcement when the victim
+refused to cooperate. However, even when considering all 30%
+means of clearances, the youngest victims (under age 6) still
+20%
+had the smallest proportion of their victimizations cleared by
+law enforcement (34%).
+10%
+Arrested
+The probability that an offender would be arrested or the 0%
+matter cleared by arrest or exceptional means was largely 5 10 15 20 25 30 35 40 45 50 55 60
+unrelated to the offender’s age (figure 8). The only Age of offender
+age-related difference was for very young offenders. While
+the crimes of very young offenders were far less likely to Figure 8
+result in arrest than were those of other offenders, the (cid:1)
+the injury to the victim — with incidents in which the victim
+proportion of their crimes cleared were similar. The reason
+was injured decreasing arrest probabilities.
+for this pattern is that law enforcement considered many of
+these crimes to be cleared because the offender had been
+These correlates were roughly similar for predictions of
+identified, but due to the young age of the offender no arrest
+clearances with one exception. Incidents with offenders who
+was made.
+were known to the victim were substantially more likely to be
+cleared than those in which the offender was a stranger to
+Correlates of the probability of arrest
+the victim. This difference between the arrests and
+clearance correlates reflects those incidents in which the
+While age of the offender was differentially related to the
+offender is known to the victim but the victim refuses to
+likelihood of arrest, only for the very young offender, other
+cooperate with law enforcement.
+incident characteristics were correlated with the probability
+of arrest and the probability that the offense would be
+Summary and conclusions
+otherwise cleared by law enforcement. Based on the results
+of a logistic regression, the factors that had the largest
+Based on NIBRS data, crimes against juvenile victims are
+influence on the probability of arrest (in order of their odds
+the large majority (67%) of sexual assaults handled by law
+ratios) were —
+enforcement agencies. One of every seven victims was
+under the age of 6, and over a third of all sexual assaults
+(cid:1)
+the number of victims in the incident — with more than
+involved a victim who was under the age of 12. This implies
+one victim increasing arrest probabilities
+that by design the National Crime Victimization Survey is
+(cid:1)
+the number of offenders in the incident — with incidents
+missing over a third of all sexual assaults that occur in the
+with just one offender increasing arrest probabilities
+United States each year. The only large, multi-jurisdictional
+(cid:1)
+the age of the victim — with juvenile victims increasing
+source of information on these crimes, therefore, is the FBI’s
+arrest probabilities
+National Incident-Based Reporting System (NIBRS).
+(cid:1)
+the sex of the victim — with male victims decreasing
+arrest probabilities.
+With the more complete view of sexual assault patterns in
+the NIBRS data, the characteristics of sexual assaults of
+Other incident characteristics that influenced the probability
+young juveniles can be differentiated from those of older
+of arrest to a lesser degree, but still remained statistically
+juveniles and adults. Juvenile victims of sexual assault were
+significant were —
+more likely to be male (18%) than were adult victims (4%).
+Nearly a quarter (27%) of the victims under age 12 were
+(cid:1)
+the relationship of the victim and the offender — with
+male. Juveniles under the age of 12 were about half of all
+offenders who were strangers decreasing arrest probabilities
+the victims of forcible sodomy, sexual assault with an object,
+(cid:1)
+the location of the incident — with incidents occurring
+and forcible fondling and about an eighth of all victims of
+outside of residences decreasing arrest probabilities
+forcible rape reported to law enforcement agencies.
+12 Sexual Assault of Young Children as Reported to Law Enforcement
+Identified offenders arrested or cleared, by offender age
+Percent of all known offenders
+60%
+Crimes cleared
+50%
+40%
+30%
+20%
+10%
+Arrested
+0%
+5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender
+Figure 8
+C |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | C | rime |  | s cle | ared |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  | Arres | ted |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Juvenile victims were more likely to be victimized with others NIBRS definitions of forcible sex offenses
+than were adults. One of every five juvenile victims of
+sexual assault were victimized in incidents with more than Forcible sex offenses Any sexual act directed against
+one victim, while just 4% of adult sexual assault victims were another person, forcibly and/or against that person’s will; or
+victimized with others. Juveniles under 12 were far more not forcibly or against the person’s will where the victim is
+likely to be victimized in groups than were older juveniles; incapable of giving consent because of his/her temporary or
+25% of these young juveniles were victimized with others, permanent mental or physical incapacity.
+compared to 13% of older juvenile victims. When juveniles
+under the age of 12 were victimized with others, 90% of Forcible rape (except “statutory rape”) The carnal
+victimizations involved other victims under age 12, 15% knowledge of a person, forcibly and/or against that person’s
+involved older juvenile victims, and 4% also involved adult will; or not forcibly or against the person’s will where the
+victims. victim is incapable of giving consent because of his/her
+temporary or permanent mental or physical incapacity. If
+Nearly 5 of every 6 sexual assaults of young juveniles force was used or threatened, the crime should be classified
+occurred in a residence. Crimes against older juveniles and, as forcible rape regardless of the age of the victim. If no
+especially, adult victims were far more likely to occur in other force was used or threatened and the victim was under the
+places. Weapons other than the offender’s hands and feet statutory age of consent, the crime should be classified as
+were rarely used in the sexual assault of young juveniles. statutory rape.
+The temporal pattern of sexual assault shows that unlike
+adults, young juveniles are at highest risk of sexual assault Forcible sodomy Oral or anal sexual intercourse with
+in the hours when meals are served and after school. another person, forcibly and/or against that person’s will; or
+not forcibly or against the person’s will where the victim is
+Adults were the offenders in 60% of the sexual assaults of incapable of giving consent because of his/her youth or
+youth under age 12. Rarely were the offenders of young because of his/her temporary or permanent mental or
+juvenile victims strangers. Strangers were the offenders in physical incapacity.
+just 3% of sexual assaults against victims under age 6 and
+5% of the sexual assault victimizations of youth ages 6 Sexual assault with an object To use an object or
+through 11. Sexual assaults of children under the age of 6 instrument to unlawfully penetrate, however slightly, the
+were the least likely of all such crimes to result in arrest or genital or anal opening of the body of another person,
+be otherwise cleared. The NIBRS data indicate that law forcibly and/or against that person’s will; or not forcibly or
+enforcement identified the offender in just a third (34%) of against the person’s will where the victim is incapable of
+the sexual assaults of children under age 6 and nearly half giving consent because of his/her youth or because of
+(45%) of the victimizations of youth ages 6 through 11. his/her temporary or permanent mental or physical
+incapacity. An “object” or “instrument” is anything used by
+In all, the characteristics of the large number of sexual the offender other than the offender’s genitalia. Examples
+assaults of youth under age 12 differ on significant are a finger, bottle, handgun, stick, etc.
+dimensions from the sexual assaults of older juveniles and
+adult victims. This substantial component of America’s Forcible fondling The touching of the private body parts of
+crime problem has been characterized by subjective another person for the purpose of sexual gratification,
+assessments or atypical high profile crimes for too long. forcibly and/or against that person’s will; or not forcibly or
+NIBRS data provide policymakers (especially in the against the person’s will where the victim is incapable of
+communities where NIBRS-compatible, management giving consent because of his/her youth or because of
+information systems exist) with the information required to his/her temporary or permanent mental or physical
+make empirically-based judgments about the scope and incapacity. Forcible fondling includes “indecent liberties”
+characteristics of sexual crimes against our youngest and “child molesting.” Because forcible fondling is an
+citizens. With this critical information, justice professionals element of forcible rape, forcible sodomy, and sexual assault
+and policymakers can focus their energies on possible with an object, it should be reported only if it is the sole
+interventions designed to reduce this very serious crime that forcible sex offense committed against a victim.
+affects the most vulnerable of our children and causes
+lifelong problems for its victims.
+Victim, Incident, and Offender Characteristics 13
+Appendix A Bibliography
+Law enforcement may report the victim’s perception of Federal Bureau of Investigation. Crime in the United States
+offender age as a point estimate or as a range. This results 1996. Washington, DC: Government Printing Office, 1997.
+in two analysis problems. First, victims often express the
+offender’s age as 5-year age range, for example, 25 to 30. Federal Bureau of Investigation. NIBRS Flatfile Tape Master
+In such instances, the NIBRS data record the midpoint of the Record Descriptions. Washington, DC: U.S. Department of
+range which would be 27. In other situations the victim gives Justice, 1995.
+a specific age, but these estimates are most likely to fall on
+ages divisible by 5, such as 20, 25, 30, 35. Both of these Greenfeld, L. Sex Offenses and Offenders: An Analysis of
+response patterns create artificial peaks, one at 5-year Data on Rape and Sexual Assault. BJS report, NCJ 163392,
+points and one between 5-year points. A presentation of the February 1997.
+raw NIBRS data on offender age confirms this peaking in the
+data. For presentation in this paper, the offender age data Ringel, C. Criminal Victimization 1996: Changes 1995-96
+were smoothed. with Trends 1993-96. BJS Bulletin, NCJ 165812, November
+1997.
+Age distribution of offenders before and after smoothing
+Number of offenders Snyder, H. and Sickmund, M. Juvenile Offenders and
+2,500 Victims: 1999 National Report. Washington, DC: U.S.
+Department of Justice, Office of Juvenile Justice and
+2,000 Raw data Delinquency Prevention, 1999.
+1,500
+1,000
+500
+Smoothed
+0
+5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender
+Figure A
+14 Sexual Assault of Young Children as Reported to Law Enforcement
+Age distribution of offenders before and after smoothing
+Number of offenders
+2,500
+2,000 Raw data
+1,500
+1,000
+500
+Smoothed
+0
+5 10 15 20 25 30 35 40 45 50 55 60
+Age of offender
+Figure A
+ | 
+ | 
+ | 
+ | 
+ | Smoothed

@@ -1,0 +1,584 @@
+SOURCE: fpubh-11-1242169.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+TYPE Original Research
+PUBLISHED 07 September 2023
+DOI 10.3389/fpubh.2023.1242169
+Experiences, awareness,
+perceptions and attitudes of
+OPEN ACCESS
+EDITED BY women and girls towards
+Sunjoo Kang,
+Yonsei University, Republic of Korea
+menstrual hygiene management
+REVIEWED BY
+Filiz Adana,
+Adnan Menderes University, Türkiye and safe menstrual products in
+Shreya Some,
+Asian Institute of Technology, Thailand
+Pakistan
+*CORRESPONDENCE
+Madeeha Malik
+madeehamalik15@gmail.com
+Madeeha Malik 1*, Ayisha Hashmi 1, Azhar Hussain 2,
+RECEIVED 18 June 2023
+ACCEPTED 16 August 2023 Waleed Khan 1, Nabia Jahangir 1, Anam Malik 1 and Naima Ansari 3
+PUBLISHED 07 September 2023
+CITATION 1 Cyntax Health Projects, Contract Research Organization & Corporate Firm, Islamabad, Pakistan,
+Malik M, Hashmi A, Hussain A, Khan W, 2 Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology, Haripur, Pakistan,
+Jahangir N, Malik A and Ansari N (2023) 3 Islamabad Women Chamber of Commerce & Industry, Islamabad, Pakistan
+Experiences, awareness, perceptions and
+attitudes of women and girls towards
+menstrual hygiene management and safe
+menstrual products in Pakistan.
+Background: The taboo of menstruation, lack of discussion on puberty,
+Front. Public Health 11:1242169.
+doi: 10.3389/fpubh.2023.1242169 misinformation and poor awareness on menstrual hygiene management and
+limited access to safe menstrual products can negatively impact the physical and
+COPYRIGHT
+© 2023 Malik, Hashmi, Hussain, Khan, Jahangir, mental health of women and girls residing in low middle income countries.
+Malik and Ansari. This is an open-access article
+Aim: The aim of the study was to explore the experiences, awareness, perceptions
+distributed under the terms of the Creative
+Commons Attribution License (CC BY). The and attitudes of women and girls towards menstrual hygiene management in
+use, distribution or reproduction in other Pakistan. Moreover, the study also assessed consumer satisfaction towards locally
+forums is permitted, provided the original
+manufactured organic menstrual products.
+author(s) and the copyright owner(s) are
+credited and that the original publication in this Methods: A descriptive cross-sectional study design was used with a sample of
+journal is cited, in accordance with accepted
+400 women and girls selected through convenience sampling from high schools,
+academic practice. No use, distribution or
+reproduction is permitted which does not universities, outpatient department and gynaecological clinics located in 2 cities,
+comply with these terms. i.e., Islamabad and Rawalpindi, Pakistan. A pre-structured questionnaire was used
+to explore experiences, awareness, perceptions and attitudes of women and
+girls towards menstrual hygiene management. Moreover, each respondent was
+provided with sample of locally designed and manufactured organic menstrual
+hygiene & wellness kit by a group of women researchers named “FemPure”
+including organic sanitary pads, feminine wellness mist and feminine wellness
+wash. The respondents were asked to use the products and a telephonic follow-
+up was conducted to assess consumer satisfaction for the products after a period
+of 1 month. Data was analyzed statistically using SPSS 21.
+Results: The results of the study reported that 86.2% (n = 345) of the respondents
+had normal periods. Out of 400 respondents, 58.5% (n = 234) knew about any
+health conditions related to abnormal menstrual cycle while 88.3% (n = 353) were
+aware of female menstrual hygiene. Majority of the respondents 78.7% (n = 315)
+felt ashamed while buying sanitary pads. Out of 400 respondents, 5.4% (n = 22)
+were interested in getting awareness regarding menstrual hygiene. The results
+of the study showed that all the respondents (100%, n = 400) were satisfied with
+FemPure organic menstrual products.
+Conclusion: The study concluded that majority of women and girls faced
+menstrual hygiene issues during and after the cycle and were eager to receive
+information on MHM and use organic rash free menstrual wellness products
+Frontiers in Public Health 01 frontiersin.org
+Malik et al. 10.3389/fpubh.2023.1242169
+which could be ordered via mobile app. The respondents were satisfied after the
+use of FemPure organic menstrual products.
+KEYWORDS
+menstrual health, menstrual hygiene management, organic menstrual products,
+sustainable development goals, Islamabad, Rawalpindi Pakistan
+Introduction
+products during menstruation allow women and girls to continue
+their daily activities without fear of leakage. The major consideration
+Menstruation is a biological process that occurs in females during for menstrual products include comfortability, absorbing capacity and
+their reproductive years as a result of hormonal fluctuations in the no skin irritation and allergies from product use. Other considerations
+body. However, despite its regular occurrence, menstruation is often for choice of product include cost, access and easy disposal (5).
+considered as a taboo in many cultures and societies (1). This taboo In Pakistan, menstrual hygiene management is a significant
+nature of menstruation, lack of discussion on puberty and problem, particularly in low-income communities, where women and
+misinformation from peers leads to inadequate knowledge and poor girls often lack access to basic menstrual hygiene products. According
+awareness on menstrual hygiene management among young girls, to UNICEF, 44% of the girls do not have access to basic menstrual
+which can negatively impact the physical and mental health of women hygiene facilities at home, their workplace or school. Approximately,
+and girls. The normal menstruation cycle becomes a subject of shame 49% of the women and girls had no knowledge of menstruation prior
+and embarrassment for women and girls in such societies (2). This to their first period. The major source of information are mothers
+further increases the chances of unhygienic practices leading to severe followed by teachers for few of the girls. More than two-thirds of
+reproductive and urinary tract infections (3). Menstrual hygiene Pakistani women and girls cannot afford sanitary pads whereas the
+management (MHM) refers to the practices and products used by remaining one third use sanitary pads of varying quality (10). The
+women and girls to manage their menstrual hygiene during their issue of period poverty in Pakistan is further increased by cultural
+menstruation period. It includes the use of menstrual products, taboos surrounding menstruation, which leads to lack of education
+personal hygiene practices, and waste management. However, access and awareness about menstrual hygiene. Girls are often not taught
+to proper MHM is often limited due to various factors, such as lack of about menstruation in school, and many families consider it as a taboo
+access to affordable menstrual products, inadequate sanitation in the country. The lack of access to safe sanitary pads can have
+facilities, and social stigma surrounding menstruation (4). A significant negative impacts on women and girls’ health, education,
+systematic review reported that girls in majority of the developing and overall well-being (11). Access to safe menstrual hygiene products
+countries have gaps in knowledge regarding menstrual hygiene and along with education is one of the important targets for sustainable
+fallacious beliefs about menstruation (5). In addition to poor development goal 3 health and well-being and 4 quality education as
+knowledge towards menstruation, women and girls in low- and well as production of safe sanitary biodegradable products is an
+middle income countries are facing period poverty and deprived of important target for SDG 12 responsible consumption and production
+available resources related to menstrual hygiene. There is a lack of and SDG 13 climate action (12). The literature shows that majority of
+structured education in schools, poor cultural acceptance of menstrual the women products are being designed and manufactured by men
+hygiene products, low economic resources, inadequate water, around the globe. However, now-a-days many women from different
+sanitation and hygiene facilities and poor access to safe menstrual countries are getting involved in this as well, e.g., Eco Femme is a
+products leading to period poverty. Inability to manage menstrual women-led social enterprise founded based in Tamil Nadu, India,
+hygiene adequately results in absenteeism, anxiety and reduced which produce and sell washable cloth pads, provide menstrual health
+performance of women and girls (6). education and open dialogs on menstruation all along the way.
+Access to safe, affordable menstrual products is one of the primary Similarly, a group of women healthcare researchers and entrepreneurs
+challenges towards proper menstrual hygiene management. In many from Pakistan designed and manufactured organic menstrual hygiene
+low-income countries, safe menstrual products are either unaffordable & wellness kit named “FemPure” including organic sanitary pads,
+or unavailable. It has been estimated that 12.3 to 75% of girls residing feminine wellness mist and feminine wellness wash for women with
+in developing countries cannot access or afford clean sanitary aim to increase access to safe and cost effective menstrual products
+materials, and they use low-quality products such as new or old which could be ordered using a mobile application along with
+clothes, cotton wool, toilet paper, underwear alone, and sponges (7). awareness to break the taboo and shame attached to menstruation in
+There are a few options available to manage menstruation in developing countries including Pakistan. Assessing the experiences,
+developing countries with single use sanitary pads commonly being awareness, behaviors, perceptions and attitudes towards menstrual
+used. These single use pads release volatile organic compounds hygiene management and safe menstrual products of women and girls
+(VOCs) and endocrine-disrupting chemicals leading to health hazards is crucial to understand the gaps to improve hygienic practices and
+(8). Around 150,000 tons of sanitary napkin waste is generated every reduce period poverty as well as for providing alternate solutions is
+year and these single-use sanitary napkins are composed of more than important. Therefore, this study was conducted to assess the
+90% plastic which do not undergo biodegradation, exhausting landfill experiences, behaviors, awareness, perceptions and attitudes of
+sites, for another 700–800 years (9). The increased access to suitable women and girls towards menstrual hygiene management using safe
+Frontiers in Public Health 02 frontiersin.org
+Malik et al. 10.3389/fpubh.2023.1242169
+menstrual products and satisfaction after using FemPure Organic feminine wellness mist and one 15 mL organic feminine wellness mist
+Menstrual Products in Pakistan. to each respondent after data collection. The respondents were also
+provided with information leaflets on directions to use the product.
+Respondents were instructed to use the products during their
+Methodology
+menstrual cycle as well as after the menstrual cycle. The data on
+consumer satisfaction questionnaire was collected after a time period
+Study design and settings
+of 1 month from the first data collection through a telephonic
+follow-up. Data was cleaned, coded and statistically analyzed in SPSS
+A descriptive cross-sectional study design was used. Data was 21. Descriptive statistics comprising of frequencies and percentages
+collected from January to March 2023 from women attending public were determined. Chi square test (p ≤ 0.05) was applied to determine
+and private outpatient departments, gynaecological clinics, high the association between demographic variables and experiences,
+schools and universities located in urban areas of the two cities, i.e., awareness, perceptions and attitudes of women and girls regarding
+Islamabad and Rawalpindi, Pakistan. menstrual health and hygiene management.
+Study population and sampling Results
+Demographic characteristics
+Study population included girls and women in the reproductive
+age experiencing menstruation, i.e., 13–50 years. The sample size was
+calculated using Rao soft at 95% confidence interval and 5% margin Out of 400 females, 61.7% (n = 247) were married and 38.3%
+of error which came out to be 400. The respondents were selected (n = 153) were unmarried. Respondents were in the age groups were
+through convenience sampling. 13 to 18 years (95%, n = 23.7), 18 to 29 years (35.5%, n = 142), 30 to
+39 years (31.2%, n = 125), 40 to 49 years (6.4%, n = 26) and 50+ years
+(3.2%, n = 12). Regarding qualification, 9.7% (n = 39) had matric
+Ethical approval
+degree, 17.2% (n = 69) had intermediate degree, 36.6% (n = 146) had
+bachelor’s degree, 34.4% (n = 137) had master’s degree while 2.2% were
+Study approval was obtained from the Ethical Research PhD’s. Out of 400 respondents, 47.8% (n = 191) were students, 14.1%
+Committee of Pak-Austria Fachhochschule University, Haripur (n = 56) were housewives and 38.1% (n = 153) were working women.
+Pakistan (Ref. No. /ERC/2023/120). Written informed consent was A detailed description is given in Table 1.
+also taken from respondents before collecting data and providing
+samples of FemPure Organic Menstrual products.
+Experiences regarding menstruation
+Data collection tool
+Out of 400 respondents, 86.2% (n = 345) had normal periods
+whereas majority of the respondents cycle lasted 3–8 days (92.6%,
+Two structured questionnaires were developed after extensive
+literature review. The first questionnaire included a section on
+TABLE 1 Demographic characteristics.
+demographic and contact information followed by 12 questions on
+experiences regarding menstruation, two questions on awareness of Demographics n (%)
+menstrual health and hygiene, two questions regarding perceptions
+Marital status Married 247 (61.7)
+on MHM and three questions on attitudes towards use of menstrual
+Unmarried 153 (38.3)
+products. The second questionnaire was a consumer survey on
+satisfaction with FemPure organic menstrual products which included Age groups 13–18 95 (23.7)
+four questions on satisfaction of women and girls towards FemPure 18–29 142 (35.5)
+Organic Menstrual Products. Pilot testing was conducted on 10% of
+30–39 125 (31.2)
+sample size. The Cronbach alpha value for the first questionnaire was
+40–49 26 (6.4)
+found to be 0.8 and 0.79 for the second questionnaire which indicated
+the reliability of questionnaire. 50 and above 12 (3.2)
+Education Matric 39 (9.7)
+Intermediate 69 (17.2)
+Data collection procedure and data
+analysis Bachelors 146 (36.6)
+Masters 137 (34.4)
+The questionnaire on experiences, awareness, perceptions and PhD 9 (2.2)
+attitudes regarding menstrual health and hygiene management were Occupation Student 191 (47.8)
+self-administered to respondents by 6 female data collectors. Each
+Housewife 56 (14.1)
+data collector distributed samples of FemPure Organic Menstrual
+Working women 153 (38.1)
+products including a pack of 8 sanitary pads, one 50 mL organic
+Frontiers in Public Health 03 frontiersin.org
+Demographics |  | n (%)
+Marital status | Married | 247 (61.7)
+ | Unmarried | 153 (38.3)
+Age groups | 13–18 | 95 (23.7)
+ | 18–29 | 142 (35.5)
+ | 30–39 | 125 (31.2)
+ | 40–49 | 26 (6.4)
+ | 50 and above | 12 (3.2)
+Education | Matric | 39 (9.7)
+ | Intermediate | 69 (17.2)
+ | Bachelors | 146 (36.6)
+ | Masters | 137 (34.4)
+ | PhD | 9 (2.2)
+Occupation | Student | 191 (47.8)
+ | Housewife | 56 (14.1)
+ | Working women | 153 (38.1)
+Malik et al. 10.3389/fpubh.2023.1242169
+TABLE 2 Experiences regarding menstruation.
+n = 370), followed by 2 days (4%, n = 16) and 1 day (3.4%, n = 14).
+Respondents during periods faced different problems such as: Cramps Questions n (%)
+(16%, n = 64), body pain (9.6%, n = 38), weakness (5.3%, n = 21),
+Are your periods normal? Yes 345 (86.2)
+dizziness (5.3%, n = 22) and majority had all of the above mentioned
+No 55 (13.8)
+problems (59.6%, n = 238). Most of the respondents suffered from
+leukorrhea (51.6%, n = 206), Pre-Menstrual Syndrome (55.3%, How long your period cycles 1 day 14 (3.4)
+n = 221) and vaginal irritation during periods (54.3%, n = 217). Almost last generally? 2 days 16 (4)
+half of them, 51.1% (n = 204) felt bad vaginal odor during periods and
+3–8 days 370 (92.6)
+25.5% (n = 102) felt bad vaginal odor without periods (25.5%, n = 102).
+2 weeks 0
+A detailed description is given in Table 2.
+More than 2 weeks 0
+If periods are delayed, how Late for 15 days 90 (22.6)
+Awareness regarding menstrual health
+many days? Late for 1 month 15 (3.7)
+Late for 3 months 13 (3.3)
+Out of 400 respondents, 58.5% (n = 234) knew about any health
+conditions related to abnormal menstrual cycle while 88.3% (n = 353) Late for more than 3 months 11 (2.7)
+were aware of female menstrual hygiene (Table 3). Periods are not delayed 271 (67.7)
+Do you feel the following Cramps 64 (16)
+during periods? Body pain 38 (9.6)
+Perceptions regarding menstrual hygiene
+management Weakness 21 (5.3)
+Dizziness 22 (5.3)
+The results of the current study showed that majority of the All of the above 238 (59.6)
+respondents (98.9%, n = 396) were of the view that there was a need of
+Do not know 17 (4.3)
+availability of proper menstrual health in our society without any
+Behavioral changes observed Irritated 47 (11.8)
+shame. Majority of the respondents 78.7% (n = 315) felt ashamed while
+buying sanitary pads (Table 4). during the menstrual cycle? Craving for different foods 17 (4.3)
+Mood swings 103 (25.8)
+All of the above 224 (55.9)
+Attitudes towards using menstrual
+products Do not know 9 (2.2)
+Do you face problems of Yes 206 (51.6)
+The results of the present study highlighted that reasons for using Leukorrhea? No 133 (33.3)
+a particular brand of sanitary brands by women included: low cost Do not know 61 (15.1)
+(3.2%, n = 13), extra-long (19.1%, n = 76), more absorbent (23.4%,
+Do you experience Pre- Yes 221 (55.3)
+n = 94), no rash (19.1%, n = 76), while majority (35.1%, n = 141) were
+Menstrual Syndrome? No 94 (23.4)
+interested in all mentioned properties of a sanitary pad. Out of 400
+respondents, 5.4% (n = 22) were interested in getting awareness Maybe 85 (21.3)
+regarding menstrual hygiene, 7.6% (n = 30) in buying organic feminine Do you take any pain killers Yes 149 (37.2)
+wash, 17.4% (n = 70) in buying rash less sanitary pads, 1.2% (n = 5) in during periods? No 213 (53.2)
+liberty to order menstrual products, 4.3% (n = 17) placing orders
+Maybe 38 (9.6)
+through app for home delivery while majority 64.1% (n = 256) were in
+interested in all of the above mentioned features. A detailed Do you feel vaginal irritation Yes 217 (54.3)
+description is given in Table 5. during periods? No 183 (45.7)
+Do you feel vaginal irritation Yes 102 (25.5)
+generally without periods? No 298 (74.5)
+Satisfaction towards FemPure organic
+menstrual products Do you feel bad vaginal odor Yes 204 (51.1)
+during periods? No 196 (48.9)
+The results of the study showed that all the respondents (100%, Do you feel bad vaginal odor Yes 102 (25.5)
+n = 400) were satisfied with FemPure organic menstrual products. Out without periods? No 298 (74.5)
+of 400 respondents, the most attractive feature of the products found
+were: quality (7.5%, n = 30), price (2.5%, n = 10), packaging (3.75%,
+n = 15), information leaflet (2.5%, n = 10), availability of range of Chi-square test (p ≥ 0.05) was used to find association among
+MHM products (3.75%, n = 15) and all of the above features (73.7%, different variables. Significant association (p ≥ 0.05) was found in terms
+n = 295). All of the respondents (100%, n = 400) were of the view that of experience and awareness linked to marital status, age group,
+they would recommend these products to other women and girls. A occupation and education level. Married women, those in age group of 40
+detailed description is given in Table 6. and above and working women relatively had regular periods and face less
+Frontiers in Public Health 04 frontiersin.org
+Questions |  | n (%)
+Are your periods normal? | Yes | 345 (86.2)
+ | No | 55 (13.8)
+How long your period cycles
+last generally? | 1 day | 14 (3.4)
+ | 2 days | 16 (4)
+ | 3–8 days | 370 (92.6)
+ | 2 weeks | 0
+ | More than 2 weeks | 0
+If periods are delayed, how
+many days? | Late for 15 days | 90 (22.6)
+ | Late for 1 month | 15 (3.7)
+ | Late for 3 months | 13 (3.3)
+ | Late for more than 3 months | 11 (2.7)
+ | Periods are not delayed | 271 (67.7)
+Do you feel the following
+during periods? | Cramps | 64 (16)
+ | Body pain | 38 (9.6)
+ | Weakness | 21 (5.3)
+ | Dizziness | 22 (5.3)
+ | All of the above | 238 (59.6)
+ | Do not know | 17 (4.3)
+Behavioral changes observed
+during the menstrual cycle? | Irritated | 47 (11.8)
+ | Craving for different foods | 17 (4.3)
+ | Mood swings | 103 (25.8)
+ | All of the above | 224 (55.9)
+ | Do not know | 9 (2.2)
+Do you face problems of
+Leukorrhea? | Yes | 206 (51.6)
+ | No | 133 (33.3)
+ | Do not know | 61 (15.1)
+Do you experience Pre-
+Menstrual Syndrome? | Yes | 221 (55.3)
+ | No | 94 (23.4)
+ | Maybe | 85 (21.3)
+Do you take any pain killers
+during periods? | Yes | 149 (37.2)
+ | No | 213 (53.2)
+ | Maybe | 38 (9.6)
+Do you feel vaginal irritation
+during periods? | Yes | 217 (54.3)
+ | No | 183 (45.7)
+Do you feel vaginal irritation
+generally without periods? | Yes | 102 (25.5)
+ | No | 298 (74.5)
+Do you feel bad vaginal odor
+during periods? | Yes | 204 (51.1)
+ | No | 196 (48.9)
+Do you feel bad vaginal odor
+without periods? | Yes | 102 (25.5)
+ | No | 298 (74.5)
+Malik et al. 10.3389/fpubh.2023.1242169
+TABLE 3 Awareness regarding menstruation. TABLE 6 Satisfaction towards FemPure organic menstrual products.
+Questions n (%) Questions n (%)
+Do you know any health conditions related to abnormal Yes 234 (58.5) Are you satisfied with the Yes 400 (100)
+menstrual cycle? No 166 (41.5) FemPure products provided? No 0
+Are you aware of female menstrual hygiene? Yes 353 (88.3) What was the most attractive Quality 30 (7.5)
+No 47 (11.7) feature of the products? Effectiveness 25 (6.25)
+Price 10 (2.5)
+Packaging 15 (3.75)
+TABLE 4 Perceptions regarding menstrual hygiene management.
+Menstrual hygiene 10 (2.5)
+Questions n (%) information leaflet
+Do you think we need proper menstrual health Yes 396 (98.9) Availability of range of 15 (3.75)
+availability in our society without any shame? No 4 (1.1) organic MHM products
+Do you feel ashamed buying sanitary pads? Yes 85 (21.3) Placing order through app
+No 315 (78.7) All of the above 295 (73.7)
+Would you recommend these Yes 400 (100)
+products to other women and No 0
+TABLE 5 Attitudes towards using menstrual products. girls?
+Questions n (%)
+Why are you using a particular brand Low cost 13 (3.2)
+the respondents suffered from menstrual symptoms in moderate to
+of sanitary pad? Extra long 76 (19.1) severe intensity including cramps, body pain, weakness, and dizziness.
+More absorbance 94 (23.4) Similar results were observed in a study conducted in Australia where
+menstrual symptoms were regularly experienced by women (15). The
+No rash 76 (19.1)
+study showed that more than half of the respondents suffered from
+All of the above 141 (35.1)
+leukorrhea, pre-menstrual syndrome and vaginal irritation during
+If you are offered the following Awareness regarding 22 (5.4) their menstrual cycle. Almost half of the respondents suffered from
+product & serums for safe menstrual hygiene issues such as bad vaginal odor during menstruation and a quarter
+menstruation, how much you would Organic feminine wash 30 (7.6) suffered from bad vaginal odor even afterwards. The findings were
+be interested? inline with a study conducted in India where rural married women
+Rash less sanitary pads 70 (17.4)
+suffered from similar symptoms (16).
+Liberty to order 5 (1.2)
+Lack of knowledge about menstrual health and poor awareness of
+menstrual products
+effective hygiene management practices can lead to increased
+Through app for home 17 (4.3)
+gynaecological morbidity among women and girls as well as poor
+delivery
+health related quality of life (17). The results of the current study
+All of them 256 (64.1) showed only half of the respondents knew about any health conditions
+If you are provided with safe organic Yes 265 (66.3) related to abnormal menstrual cycle while majority were aware of
+menstrual hygiene kit including No 135 (33.7) female menstrual hygiene. Similar results were observed in a study
+(pads, wash, mist) in PKR 1500 with conducted in India where women were aware of menstrual hygiene
+free home delivery. Would practices (18). The results of the current study showed that majority
+you be interested to purchase? of the respondents were of the view that there was a need proper
+menstrual health services in our society without any shame as
+majority of the respondents felt ashamed while buying sanitary pads.
+problems during their cycle. Moreover, women with better education had The findings are in line with a study conducted in Indonesia where
+more awareness regarding menstrual health & hygiene (Table 7). young girls felt embarrassed while buying menstrual products (19).
+Personal preference, cultural norms, access to resources, and
+individual experiences of women and girls are few of the factors
+Discussion
+behind selection of menstrual products (20). The results of the present
+study highlighted that most of the respondents preferred sanitary pads
+Throughout the world, millions of women and girls lack access to that were of low cost, extra-long, more absorbent, no rash while
+safe and appropriate menstrual products, as well as education and majority were interested in all mentioned properties of a sanitary pad.
+information about menstrual health management practices (13). This A study conducted in Nepal reported that women consumers
+leads to a high risk of developing infections and other health issues as preferred those brands of sanitary pads which provided extra-long,
+well as increased stigma and discrimination during their menstruation high absorbance and soft cotton pads (21). Majority of the women
+period (14). The results of the present study showed that majority of were of the view that they were interested in receiving awareness
+the respondents had normal menstrual cycles. However, majority of regarding menstrual hygiene, in buying organic feminine wash, in
+Frontiers in Public Health 05 frontiersin.org
+Questions |  | n (%)
+Do you know any health conditions related to abnormal
+menstrual cycle? | Yes | 234 (58.5)
+ | No | 166 (41.5)
+Are you aware of female menstrual hygiene? | Yes | 353 (88.3)
+ | No | 47 (11.7)
+Questions |  | n (%)
+Are you satisfied with the
+FemPure products provided? | Yes | 400 (100)
+ | No | 0
+What was the most attractive
+feature of the products? | Quality | 30 (7.5)
+ | Effectiveness | 25 (6.25)
+ | Price | 10 (2.5)
+ | Packaging | 15 (3.75)
+ | Menstrual hygiene
+information leaflet | 10 (2.5)
+ | Availability of range of
+organic MHM products | 15 (3.75)
+ | Placing order through app | 
+ | All of the above | 295 (73.7)
+Would you recommend these
+products to other women and
+girls? | Yes | 400 (100)
+ | No | 0
+Questions |  | n (%)
+Do you think we need proper menstrual health
+availability in our society without any shame? | Yes | 396 (98.9)
+ | No | 4 (1.1)
+Do you feel ashamed buying sanitary pads? | Yes | 85 (21.3)
+ | No | 315 (78.7)
+Questions |  | n (%)
+Why are you using a particular brand
+of sanitary pad? | Low cost | 13 (3.2)
+ | Extra long | 76 (19.1)
+ | More absorbance | 94 (23.4)
+ | No rash | 76 (19.1)
+ | All of the above | 141 (35.1)
+If you are offered the following
+product & serums for safe
+menstruation, how much you would
+be interested? | Awareness regarding
+menstrual hygiene | 22 (5.4)
+ | Organic feminine wash | 30 (7.6)
+ | Rash less sanitary pads | 70 (17.4)
+ | Liberty to order
+menstrual products | 5 (1.2)
+ | Through app for home
+delivery | 17 (4.3)
+ | All of them | 256 (64.1)
+If you are provided with safe organic
+menstrual hygiene kit including
+(pads, wash, mist) in PKR 1500 with
+free home delivery. Would
+you be interested to purchase? | Yes | 265 (66.3)
+ | No | 135 (33.7)
+Malik et al. 10.3389/fpubh.2023.1242169
+TABLE 7 Comparison of experience, awareness, perceptions and attitude towards menstrual hygiene and products in terms of demographic
+characteristics.
+No Indicators Experience Awareness Perceptions Attitude
+p value* p value** p value* p value** p value* p value** p value* p value**
+1 Marital status 0.001* 0.001** 0.092 0.194 0.213 0.394 0.087 0.522
+2 Age group 0.021* 0.001** 0.923 0.207 0.065 0.845 0.092 0.869
+3 Education level 0.082 0.290 0.003* 0.001** 0.712 0.921 0.423 0.291
+4 Occupation 0.042* 0.001** 0.090 0.396 0.621 0.238 0.641 0.461
+Chi-square test; *significant (p ≥ 0.05); ** significant (p ≥ 0.1).
+buying rash less sanitary pads, liberty to order menstrual products and quality, price, packaging, information leaflet and availability of range of
+placing orders through app for home delivery. The results are in line MHM products. There is a need to improve access to safe and hygienic
+with a study conducted in India where women were of the view that menstrual products for women and girls along with provision of accurate
+they prefer product brands which provide information on menstrual information on menstrual health. The use of technology in form of mobile
+hygiene and are easy to use (22). apps for women and girls for ordering menstrual products can serve as a
+Providing access to safe and high-quality menstrual health products means of improving access to products and reducing the stigma in buying
+and information on menstrual health can lead to reduction in side effects the products. UNICEF and WaterAid has extensively worked on training
+due to use of traditional products as well as improved utilization of and advocacy of MHM in Pakistan with a plan to introduce women-
+menstrual hygiene products. The results of the study showed that all the friendly sanitation facilities in every public building in the next 5 years.
+respondents were satisfied with FemPure organic menstrual products. However, more National level awareness programs on menstrual health
+Majority of the respondents were of the view that the most attractive and hygiene for women and girls in educational institutions should
+feature of the products was quality, price, packaging, information leaflet be designed to reduce the stigma in discussing the health issues related to
+and availability of range of MHM products. All the respondents were of menstrual and reproductive health.
+the view that they would recommend these products to other women and
+girls. Similar results were observed in a study conducted in America
+Data availability statement
+where women preferred organic and green menstrual products which
+were biodegradable and safe (23).
+The results of the study showed that significant associations were The original contributions presented in the study are included in
+found in terms of experience and awareness linked to marital status, the article/supplementary material, further inquiries can be directed
+age group, occupation and education level. Married women, those in to the corresponding author.
+age group of 40 and above and working women relatively had regular
+periods and faced less problems during their cycle. Moreover, women
+Ethics statement
+with better education had more awareness regarding menstrual health
+& hygiene. The results are in line with studies conducted in India
+where educated women had better knowledge regarding menstrual The studies involving human participants were reviewed and
+health and hygiene as compared to other women (24, 25). approved by the Ethical Research Committee of PakAustria
+Fachhochschule University, Haripur Pakistan (Ref. No. /ERC/2023/120).
+Written informed consent was also taken from respondents before
+Study limitation
+collecting data and providing samples of FemPure Organic
+Menstrual products.
+The results of the study may not be generalized to whole country
+as data has been collected from two cities only. Moreover, the
+Author contributions
+respondents were residing in the urban areas and the situation in rural
+areas might be different. Furthermore, menstruation is still considered
+as a taboo to be discussed even in the urban areas owed to cultural MM and AyH conceived designed the study, conducted research,
+issues due to which few respondents were reluctant to talk about few provided research materials, provided logistic support, and analyzed and
+aspects openly and their opinions might not reflect their true feelings. interpreted data. WK, NJ, and AM collected data. NA and AzH wrote
+initial draft of the article and analyzed and interpreted data. All authors
+contributed to the article and approved the submitted version.
+Conclusion
+Conflict of interest
+The study concluded that majority of women and girls faced
+menstrual hygiene issues during and after the cycle and were eager to
+receive information on MHM and use products which are organic, rash The authors declare that the research was conducted in the
+free and could be ordered via mobile app. Majority of the respondents absence of any commercial or financial relationships that could
+were of the view that the most attractive feature of the products was be construed as a potential conflict of interest.
+Frontiers in Public Health 06 frontiersin.org
+No | Indicators | Experience |  | Awareness |  | Perceptions |  | Attitude | 
+ |  | p value* | p value** | p value* | p value** | p value* | p value** | p value* | p value**
+1 | Marital status | 0.001* | 0.001** | 0.092 | 0.194 | 0.213 | 0.394 | 0.087 | 0.522
+2 | Age group | 0.021* | 0.001** | 0.923 | 0.207 | 0.065 | 0.845 | 0.092 | 0.869
+3 | Education level | 0.082 | 0.290 | 0.003* | 0.001** | 0.712 | 0.921 | 0.423 | 0.291
+4 | Occupation | 0.042* | 0.001** | 0.090 | 0.396 | 0.621 | 0.238 | 0.641 | 0.461
+Malik et al. 10.3389/fpubh.2023.1242169
+Publisher’s note
+organizations, or those of the publisher, the editors and the
+reviewers. Any product that may be evaluated in this article, or
+All claims expressed in this article are solely those of the claim that may be made by its manufacturer, is not guaranteed or
+authors and do not necessarily represent those of their affiliated endorsed by the publisher.
+References
+1. Anbesu EW, Asgedom DK. Menstrual hygiene practice and associated factors 13. Yende AS. Assessment of knowledge regarding menstruation and sanitary
+among adolescent girls in sub-Saharan Africa: a systematic review and meta-analysis. absorbents among young women. Indian J Public Health Res Dev. (2023) 14:45–9. doi:
+BMC Public Health. (2023) 23:1–14. doi: 10.1186/s12889-022-14942-8 10.37506/ijphrd.v14i2.19065
+2. Atari DO, Tariquzzaman SK, Nancy A. Knowledge and perceptions on menstrual 14. Sommer M, Kjellén M, Pensulo C. Girls' and women's unmet needs for menstrual
+hygiene management among school-going adolescent girls in South Sudan. J Adolesc hygiene management (MHM): the interactions between MHM and sanitation systems
+Res. (2021):074355842110432. doi: 10.1177/07435584211043293 in low-income countries. J Water Sanit Hyg Dev. (2013) 3:283–97. doi: 10.2166/
+washdev.2013.101
+3. Hennegan J, Shannon AK, Rubli J, Schwab KJ, Melendez-Torres GJ. Women’s and
+girls’ experiences of menstruation in low-and middle-income countries: a systematic 15. Doohan MA, King N, White MJ, Stewart IB. Trends in menstrual cycle symptoms,
+review and qualitative metasynthesis. PLoS Med. (2019) 16:e1002803. doi: 10.1371/ physical activity avoidance, and hormonal contraceptive use in a general population of
+journal.pmed.1002803 adult women. Sex Reprod Healthc. (2023) 36:100853. doi: 10.1016/j.srhc.2023.100853
+4. Belayneh Z, Mareg M, Mekuriaw B. How menstruation is perceived by adolescent 16. Gautam LK, Kumar A. Menstrual hygiene practice and reproductive morbidity in
+school girls in Gedeo zone of Ethiopia? Obstet Gynecol Int. (2020) 2020:1–6. doi: rural married women of Uttar Pradesh, India. Int J Educ Manag Stud. (2023) 13:66–71.
+10.1155/2020/3674243
+17. Chowdhury D, Chowdhury IR. Knowledge and practices of menstrual hygiene of
+5. van Eijk AM, Jayasinghe N, Zulaika G, Mason L, Sivakami M, Unger HW, et al. the adolescent girls of slums in Siliguri City, India: a cross-sectional study. Glob Soc Welf.
+Exploring menstrual products: a systematic review and meta-analysis of reusable (2023) 10:167–79. doi: 10.1007/s40609-023-00281-y
+menstrual pads for public health internationally. PLoS One. (2021) 16:e0257610. doi:
+18. Naik JS, Varsha HJ, Choudhary RP, Joshi H, Apoorva B. An observational study
+10.1371/journal.pone.0257610
+on knowledge attitude practice on menstrual hygiene and urinary tract infection in a
+6. Ha MAT, Alam MZ. Menstrual hygiene management practice among adolescent community. Int J Pharm Res Appl. 7:2099–103.
+girls: an urban–rural comparative study in Rajshahi division, Bangladesh. BMC Womens
+Health. (2022) 22:86. doi: 10.1186/s12905-022-01665-6 19. Rahmawati I, Rahmawati I, Safitri YE. Dominant aspects of family support of
+menstrual attitudes in adolescent girls. J Health Sci Prevent. (2023) 7:19–25. doi:
+7. Holst AS, Jacques-Aviñó C, Berenguera A, Pinzón-Sanabria D, Valls-Llobet C, 10.29080/jhsp.v7i1.828
+Munrós-Feliu J, et al. Experiences of menstrual inequity and menstrual health among
+women and people who menstruate in the Barcelona area (Spain): a qualitative study. 20. Asumah MN, Abubakari A, Aninanya GA, Salisu WJ. Perceived factors influencing
+Reprod Health. (2022) 19:1–16. doi: 10.1186/s12978-022-01354-5 menstrual hygiene management among adolescent girls: a qualitative study in the west
+Gonja municipality of the Savannah region, Ghana. Pan Afr Med J. (2022) 41:41. doi:
+8. Park CJ, Barakat R, Ulanov A, Li Z, Lin PC, Chiu K, et al. Sanitary pads and diapers 10.11604/pamj.2022.41.146.33492
+contain higher phthalate contents than those in common commercial plastic products.
+Reprod Toxicol. (2019) 84:114–21. doi: 10.1016/j.reprotox.2019.01.005 21. Younes A., A Study on the Brand Preference and Consumer Behavior on Sanitary
+Pads. India: Naipunnya Digital Library (2022).
+9. Sareen S. Sustainable menstrual alternatives: the journey so far. Int J Home Sci.
+(2021) 7:216–9. doi: 10.13140/RG.2.2.34990.43842 22. Varghese SD, Hemachandran KS, Parvathy J. Impact of imparting knowledge and
+awareness on the usage of menstrual cups: a study based on project ‘Thinkal’at
+10. Michael J, Iqbal Q, Haider S, Khalid A, Haque N, Ishaq R, et al. Knowledge and Alappuzha municipality in Kerala. Public Health Pract. (2023) 5:100352. doi: 10.1016/j.
+practice of adolescent females about menstruation and menstruation hygiene visiting a puhip.2022.100352
+public healthcare institute of Quetta, Pakistan. BMC Womens Health. (2020) 20:1–8. doi:
+10.1186/s12905-019-0874-3 23. Borowski AM. Are American Women Turning to Reusable and Greener Menstrual
+Products Due to Health and Environmental Pollution Concerns? Rochester, NY: Rochester
+11. Mumtaz Z, Sivananthajothy P, Bhatti A, Sommer M. “How can we leave the Institute of Technology (2011).
+traditions of our Baab Daada” socio-cultural structures and values driving menstrual
+hygiene management challenges in schools in Pakistan. J Adolesc. (2019) 76:152–61. doi: 24. Sharma R, Negi S, Kunj D, Sharma V, Vardha . Menstrual hygiene among
+10.1016/j.adolescence.2019.07.008 adolescent girls. Indian J Community Health. (2015) 27:376–80.
+12. Sommer M, Torondel B, Hennegan J, Phillips-Howard PA, Mahon T, Motivans A, 25. Thakur H, Aronsson A, Bansode S, Lundborg CS, Dalvie S, Faxelid E. Knowledge,
+et al. How addressing menstrual health and hygiene may enable progress across the practices, and restrictions related to menstruation among young women from low
+sustainable development goals. Glob Health Action. (2021) 14:1920315. doi: socioeconomic community in Mumbai, India. Front Public Health. (2014) 2:72. doi:
+10.1080/16549716.2021.1920315 10.3389/fpubh.2014.00072
+Frontiers in Public Health 07 frontiersin.org

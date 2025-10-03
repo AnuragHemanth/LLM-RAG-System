@@ -1,0 +1,68 @@
+SOURCE: Helpline-Numbers.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+List of emergency helpline numbers all over in India
+Helpline Department
+Number
+100 Police
+101 Fire
+102 Ambulance
+103 Traffic Police
+104 State level helpline for health
+108 Disaster Management/Medical Helpline
+All in one emergency number
+112 (General emergency department of
+telecommunications (DoT))
+Domestic abuse and sexual violence-Women’s
+181
+helpline
+1031 Anti corruption helpline
+1033 Emergency relief Centre on National Highways
+1066 Anti poison
+1073 Road accident/Traffic helpline
+1090 Anti terror helpline/Alert all India
+1091 Women helpline in distress
+1092 Earthquake help line service
+1096 Natural disaster control room
+1097 AIDS helpline
+1098 Child abuse hotline
+1099 Central accident and trauma services
+1910 Blood bank information
+1919 Eye donation/Eye bank information service
+1930 National Cyber Crime Reporting Portal
+Aadhar card-UIDAI
+1947 (Unique identification authority of India), 1800-180-
+1947
+1800-11-4000 National consumer helpline
+Helpline
+Number | Department
+100 | Police
+101 | Fire
+102 | Ambulance
+103 | Traffic Police
+104 | State level helpline for health
+108 | Disaster Management/Medical Helpline
+112 | All in one emergency number
+(General emergency department of
+telecommunications (DoT))
+181 | Domestic abuse and sexual violence-Women’s
+helpline
+1031 | Anti corruption helpline
+1033 | Emergency relief Centre on National Highways
+1066 | Anti poison
+1073 | Road accident/Traffic helpline
+1090 | Anti terror helpline/Alert all India
+1091 | Women helpline in distress
+1092 | Earthquake help line service
+1096 | Natural disaster control room
+1097 | AIDS helpline
+1098 | Child abuse hotline
+1099 | Central accident and trauma services
+1910 | Blood bank information
+1919 | Eye donation/Eye bank information service
+1930 | National Cyber Crime Reporting Portal
+1947 | Aadhar card-UIDAI
+(Unique identification authority of India), 1800-180-
+1947
+1800-11-4000 | National consumer helpline

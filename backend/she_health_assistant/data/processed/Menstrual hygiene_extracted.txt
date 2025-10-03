@@ -1,0 +1,650 @@
+SOURCE: Menstrual hygiene.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+Research Paper| Population Medicine
+Menstrual hygiene practices and school absenteeism
+among adolescent girls in Bangladesh: A cross-sectional
+study
+1 1 2 2 1
+Mehedi Hasan, Md Nazmul Hassan, Mohsina H. Mita, Fatema T. Zahara, Md Hasib
+AFFILIATION
+1
+E-mail: mehedi.nfs.pstu@gmail.com ORCID ID: https://orcid.org/0000-
+2 Department of Environmental Sanitation, Patuakhali Science and 0K0E0Y2W-4O9R7D4-S4057
+Technology University, Patuakhali, Bangladesh
+Faculty of Nutrition and Food Science, Patuakhali Science and
+TCeOcRhRnoElSoPgOy NUDniEvNerCsEit Ty,O Patuakhali, Bangladesh Bangladesh, school-going adolescent girls, school absenteeism, menstrual
+hRyegcieeinvee dp:r actices Revised:
+Accepted:
+Mehedi Hasan. Department of Environmental Sanitation, Patuakhali 7 September 2020, 23 October 2020,
+Science and Technology University, Patuakhali - 8602, Bangladesh. 22 February 2021
+Popul. Med. 2021;3(March):8 https://doi.org/10.18332/popmed/133641
+ABSTRACT
+INTRODUCTION
+Factors associated with school absenteeism included older
+Menstrual hygiene practices refers to adolescent girls (AOR=2.97; 95% CI: 1.66–5.24, p<0.05),
+maintaining specific hygiene during menstrual periods. with an illiterate mother (AOR=5.36; 95% CI: 1.91–12.44,
+Excused or unexcused school absenteeism can be attributed p<0.05) and illiterate father (AOR=4.66; 95% CI: 1.79–11.24,
+to adopted menstrual hygiene practices. This study aimed p<0.001), from single families (AOR=2.54; 95% CI: 1.45–4.47,
+to assess the prevalence of school absenteeism during p<0.001), who did not know about the menstruation cycle
+menstrual cycle and to explore the association of menstrual before menarche (AOR=2.14; 95% CI: 1.32–3.48, p<0.001)
+hygiene practices with school absenteeism among school- and who practised poor hygiene management (AOR=5.66;
+METHODS
+going adolescent girls in Bangladesh. 95% CI: 2.73–15.32, p<0.001). Poor hygiene management
+A cross-sectional study was conducted from April including the lack of sanitary pads, the washing of a reusable
+to November 2019 based on a sample of 442 school-going cloth without soap/antiseptics, and lack of bathing and
+adolescent girls (aged 10–19 years) from randomly selected cleaning external genitalia, were factors associated with
+CONCLUSIONS
+nine Girls’ Schools in the Dhaka division, Bangladesh. Data school absenteeism.
+were collected by an interviewer-administered questionnaire The study findings may help governmental and
+and a multiple regression model was applied to assess factors non-governmental organizations design interventions to
+RESULTS
+associated with school absenteeism. improve knowledge on the menstrual cycle and so reduce
+The prevalence of school absenteeism was (35.1%) school absenteeism during menstrual periods.
+among school-going adolescent girls in Bangladesh.
+INTRODUCTION
+inadequate water, sanitation and hygiene (wash) facilities,
+Menstrual hygiene practices refer to maintaining a lack of guidance and privacy for changing and washing at
+specific hygiene by women and adolescent girls during the school or home are common issues related to inadequate
+menstruation cycle, including sanitary material to absorb menstrual hygiene practices that have adverse effects on
+4
+or collect menstrual blood and facilities for disposing them, education, health and economic outcomes .
+1,2
+in order to effectively manage the menstrual period . School absenteeism means missing school due to excused
+Adolescent girls from low- and middle-income countries or unexcused reasons. School absenteeism may also occur
+face different challenges to maintain proper hygiene during during the menstrual cycle due to poor menstrual hygiene
+3
+menstruation . Low quality sanitary materials, the social practices attributed to the improper school setting, lack of
+culture related to menstruation hygiene management, gender-specific wash facilities, insufficient sanitary material,
+Published by European Publishing. © 2021 Hasan M. et al. This is an Open Access article distributed under the terms of the Creative Commons Attribution Non
+Commercial 4.0 International License. (http://creativecommons.org/licenses/by-nc/4.0)
+1
+Research Paper| Population Medicine
+and bad response/attitude by male teachers and students, only considered grades 7 to 10 because most of the girls in
+5,6
+etc. Menstrual fatigue and pain are also responsible for this class represent adolescent girls (aged 10–19 years) who
+school absenteeism. As a result, reduced school performance, reached menarche.
+Sample size estimation and procedure
+drop-out from school, and lower educational attainment
+appear to have long-term effects on gender equality,
+education, sexual and reproductive health, and economic The minimum required sample size was calculated by using
+6,7 2
+outcomes . a single population proportion formula (no=Z² p q/d ), 5%
+In Bangladesh, adolescent girls have negative attitudes margin of error, 95% confidence intervals, and an estimated
+towards menstrual hygiene practices. Many adolescent girls prevalence of school absenteeism of 40%, based on school-
+lack scientific knowledge about the menstrual cycle. They going adolescent girls during the menstrual cycle in India
+12
+feel hesitant to discuss menstruation with their parents, (developing country like Bangladesh) . This yielded a
+8
+relatives, friends and others . The majority of adolescent sample size of 442 with 20% non-response rate. A simple
+girls in Bangladesh do not know about menarche or maintain random sampling process was used for this study. At first, we
+menstrual hygiene. The Bangladesh Demographic Health randomly selected girls’ schools from the list of the district
+Survey 2014 reported that only 33.7 % of adolescent girls education office for each district and then randomly selected
+(aged 15–19 years) had heard about menstruation before participants from the attendance list of the respective classes.
+9
+menarche . A study conducted among adolescent girls in a If the chosen girl was not interested in the study, she was
+rural area in Bangladesh reported that about 69% used an excluded.
+Study variables
+unhygienic cloth or even no protection during menstruation.
+Only about 24% of school settings fulfil basic wash facility
+criteria, which is a challenge to improve these facilities in Outcome variables were school absenteeism during
+10
+Bangladesh . According to the National Baseline Survey menstruation and poor menstrual hygiene practices. School
+2014 in Bangladesh, there is on average 1 toilet per 187 absenteeism was defined as having missed school during the
+students with insufficient water and soap facilities in nearly menstrual cycle. According to a study measure developed
+13
+two-thirds of the bathrooms. In addition, there is a lack of by WaterAid and DFID , menstrual hygiene practices
+11
+light and ventilation facilities . are considered as poor when girls report any one of the
+Knowledge, attitudes, and practices on menstrual following behaviors: changing MHM (menstruation hygiene
+hygiene management and its impact among Bangladeshi management) material less frequently than every 8 hours;
+adolescent girls are not well known, with little evidence- not cleaning hands before and after changing MHM materials;
+based intervention programs to reduce school absenteeism not washing external genitalia at least once per day; and
+among adolescent girls during menstrual periods. To address using reusable sanitary pads/cloths without washing them
+this information gap, a cross-sectional study was conducted with soap/antiseptic.
+among Bangladeshi adolescent girls aimed to assess the Independent variables included sociodemographic (age,
+prevalence of school absenteeism during menstrual periods parents’ education and occupation, type of family, religion,
+and to explore the association of menstrual hygiene practices family income, etc.) and menstrual hygiene practices
+with school absenteeism, which can help governmental and information.
+Data collection
+non-governmental organizations to design programs to
+reduce school absenteeism and so improve the educational
+sMtaEtuTs HofO wDomSen. A female research assistant was recruited and trained for
+fieldwork, which included sample selection and collection
+Study settings
+of data by reviewing the questionnaire through teamwork
+with the researcher. Structured questionnaires were used
+The study was conducted from April to November 2019 to collect data. A random sampling approach was adopted
+among school-going adolescent girls in three rural areas of to collect information like menstrual hygiene practices, the
+Bangladesh (Dhaka, Manikgonj and Gazipur). These three menstrual cycle pattern, and factors associated with school
+districts were randomly selected from the Dhaka Division absenteeism through face-to-face interviews. The protocol of
+in Bangladesh. We collected data from three different Girls’ this study was approved by the Research Ethical Committee
+Schools from each district. (REC) of the Department of Environmental Sanitation,
+Study design
+Patuakhali Science and Technology University, Bangladesh
+(approval no. ENS: 26/02/2019:04). The purpose of the
+This cross-sectional study was conducted among school- study was explained in detail to the participants, and
+going adolescent girls present in the school during the data written informed consent was obtained from the subjects
+collection process. We invited all students to participate in before participation in the study. Moreover, permission was
+the study and informed them about the purpose of the study, obtained from the principals of the schools.
+and ensured that the study had no personal implications. We
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+2
+Research Paper| Population Medicine
+Statistical analysis
+employed (53.4%) and had secondary or above education
+The quantitative data were analyzed using SPSS for Windows level (52.3%). About 43.2% of respondents did not know
+Version 23.0. Descriptive statistics, such as frequency, about the menstruation cycle before menarche; more than
+percentages, mean and standard deviation, were used to half (54.9%) of the respondents knew from their mother
+analyze the demographic details of the respondents. Multiple and 12.4% from a school-based program. The majority
+logistic regression analyses were performed to utilize factors (67.2%) of the respondents did not know the reason for
+associated with poor menstrual hygiene practices and school menstruation, only 30.3 % of respondents knew that it is a
+absenteeism during the menstruation cycle. Hosmer and physiological process, and 2.9% believed that it is a curse of
+Lemeshow test was used to express the goodness-of-fit of God.
+the multiple regression model. The adjusted odds ratio (AOR) Table 2 shows the bivariate regression analysis used to
+was used to evaluate the strength of associated factors with identify sociodemographic factors associated with school
+poor menstrual hygiene practices and school absenteeism absenteeism among school-going adolescent girls. The
+2
+during the menstruation cycle at 95% CI, and p<0.05 was Hosmer and Lemeshow test (χ =8, df=6, p=0.76) was used
+cRoEnsSiUdeLrTedS statistically significant. to express the goodness-of-fit. The adjusted regression
+model showed that the following sociodemographic factors
+were statistically significant with school absenteeism among
+Sociodemographic characteristics of school-going adolescent adolescent girls: older age (AOR=2.97; 95% CI: 1.66–5.24,
+girls in Bangladesh are shown in Table 1. Of 442 participants, p<0.05); illiterate mother (AOR=5.36; 95% CI: 1.91–12.44,
+about one-third (35.1%) of adolescent girls were absent p<0.05) and illiterate father (AOR=4.66; 95% CI: 1.79–11.24,
+from school, and more than half (62.3%) of the adolescent p<0.001); from single families (AOR=2.54; 95% CI: 1.45–4.47,
+girls were aged ≥15 years, with a mean (±SD) age of 16.8 p<0.001); did not know about the menstruation cycle before
+(±5.3) years. Most of the respondents (94.3%) were menarche (AOR=2.14; 95% CI: 1.32–3.48, p<0.001); and
+Muslims. About half of the respondents’ mothers (54.1%) poor hygiene management (AOR=5.66; 95% CI: 2.73–15.32,
+had secondary or above education level, and for the majority p<0.001). Moreover, school absenteeism was less frequent
+of (74.8%) respondents, their mother was a housewife. among adolescent girls who received information about the
+Moreover, about half of the respondents’ fathers were menstrual cycle from school-based programs (AOR=0.17;
+Table 1. Sociodemographic characteristics of school-going adolescent girls in Bangladesh (N=442)
+Characteristics Total Absenteeism
+Yes No
+n (%) n (%) n (%) p
+Total
+Age
+155 (35.1) 287 (64.9)
+(years)
+0.047a
+<15 167 (37.8) 27 (16.2) 140 (83.8)
+Religion
+≥15 275 (62.2) 127 (46.2) 148 (53.8)
+Muslim 407 (94.3) 128 (31.5) 279 (68.5) 0.167
+Mother’s education level
+Non-Muslim 35 (5.7) 27 (77.1) 8 (22.9)
+0.035a
+Illiterate 75 (16.9) 53 (70.7) 22 (29.3)
+Primary 128 (28.9) 55 (43.0) 73 (57.0)
+Mother’s occupation
+Secondary or above 239 (54.2) 47 (19.7) 192 (80.3)
+0.004a
+Housewife 331 (74.9) 79 (24.0) 252 (76.0)
+Father’s education level
+Employed or other 111 (25.1) 76 (68.5) 35 (31.5)
+0.007a
+Illiterate 58 (13.1) 39 (67.2) 19 (32.8)
+Primary 153 (34.6) 64 (41.8) 89 (58.2)
+Secondary or above 231 (52.3) 52 (22.5) 179 (77.5)
+Continued
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+3
+Characteristics | Total | Absenteeism |  | 
+ | n (%) | Yes
+n (%) | No
+n (%) | p
+Total |  |  |  | 
+Age |  | 155 (35.1) | 287 (64.9) | 
+(years) |  |  |  | 
+<15 | 167 (37.8) | 27 (16.2) | 140 (83.8) | 0.047a
+Religion
+≥15 | 275 (62.2) | 127 (46.2) | 148 (53.8) | 
+ |  |  |  | 
+Muslim | 407 (94.3) | 128 (31.5) | 279 (68.5) | 0.167
+Mother’s education level
+Non-Muslim | 35 (5.7) | 27 (77.1) | 8 (22.9) | 
+ |  |  |  | 
+Illiterate | 75 (16.9) | 53 (70.7) | 22 (29.3) | 0.035a
+Primary | 128 (28.9) | 55 (43.0) | 73 (57.0) | 
+Mother’s occupation
+Secondary or above | 239 (54.2) | 47 (19.7) | 192 (80.3) | 
+ |  |  |  | 0.004a
+Housewife | 331 (74.9) | 79 (24.0) | 252 (76.0) | 
+Father’s education level
+Employed or other | 111 (25.1) | 76 (68.5) | 35 (31.5) | 
+ |  |  |  | 
+Illiterate | 58 (13.1) | 39 (67.2) | 19 (32.8) | 0.007a
+Primary | 153 (34.6) | 64 (41.8) | 89 (58.2) | 
+Research Paper| Population Medicine
+Table 1.
+Continued
+Characteristics Total Absenteeism
+Yes No
+n (%) n (%) n (%) p
+Father’s occupation
+0.046a
+Farmer 189 (42.8) 47 (24.9) 142 (75.1)
+Type of family
+Employed or other 253 (57.2) 108 (42.7) 189 (57.3)
+0.008a
+Extended 275 (62.2) 66 (24.0) 209 (76.0)
+Knew about menstruation cycle before menarche
+Single/nuclear 167 (37.8) 89 (53.3) 78 (46.7)
+0.002b
+Yes 251 (56.8) 53 (21.1) 198 (78.9)
+Source of information before menarche
+No 191 (43.2) 102 (53.4) 89 (46.6)
+0.035a
+Mother 243 (55.0) 80 (32.9) 163 (67.1)
+Relatives/friends 78 (17.6) 37 (47.4) 41 (52.6)
+TV/movies 66 (14.9) 25 (37.9) 41 (62.1)
+Thoughts about menstruation
+School program 55 (12.5) 13 (23.6) 42 (76.4)
+Don’t know 297 (67.2) 86 (29.0) 211 (71.0)
+a
+Physiological process 134 (30.3) 62 (46.3) 72 (53.7) 0.751
+Curse of God 11 (2.5) 7 (63.6) 04 (36.4)
+a Chi-squared test. b Fisher’s exact test. Bold values are statistically significant.
+Table 2. Factors associated with school absenteeism among school-going adolescent girls in Bangladesh
+Characteristics OR (95% CI) AOR (95% CI) p
+Age
+(years)
+0.026
+<15 1.0 1.0
+Religion
+≥15 3.53 (1.98–5.25)*** 2.97 (1.66–5.24)
+Muslim 1.0 1.0
+Mother’s education level
+Non-Muslim 1.47 (1.01–2.88)* 0.81 (0.37–1.48) 0.526
+0.016
+0.025
+Illiterate 8.27 (3.53–17.74)*** 5.36 (1.91–12.44)
+Primary 4.31 (2.12–9.02)*** 3.11 (1.37–7.04)
+Mother’s occupation
+Secondary or above 1.0 1.0
+0.002
+House wife 1.0 1.0
+Father’s education level
+Employed 2.87 (1.83–4.51)*** 2.42 (1.39–4.23)
+0.004
+0.037
+Illiterate 7.91 (2.53–15.84)*** 4.66 (1.79–11.24)
+Primary 4.37 (2.17–8.27)*** 2.05 (1.17–6.04)
+Secondary or above 1.0 1.0
+Continued
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+4
+Characteristics | Total | Absenteeism |  | 
+ | n (%) | Yes
+n (%) | No
+n (%) | p
+Father’s occupation |  |  |  | 
+ |  |  |  | 0.046a
+Farmer | 189 (42.8) | 47 (24.9) | 142 (75.1) | 
+Type of family
+Employed or other | 253 (57.2) | 108 (42.7) | 189 (57.3) | 
+ |  |  |  | 0.008a
+Extended | 275 (62.2) | 66 (24.0) | 209 (76.0) | 
+Knew about menstruation cycle before menarche
+Single/nuclear | 167 (37.8) | 89 (53.3) | 78 (46.7) | 
+ |  |  |  | 0.002b
+Yes | 251 (56.8) | 53 (21.1) | 198 (78.9) | 
+Source of information before menarche
+No | 191 (43.2) | 102 (53.4) | 89 (46.6) | 
+ |  |  |  | 
+Mother | 243 (55.0) | 80 (32.9) | 163 (67.1) | 0.035a
+Relatives/friends | 78 (17.6) | 37 (47.4) | 41 (52.6) | 
+TV/movies | 66 (14.9) | 25 (37.9) | 41 (62.1) | 
+Thoughts about menstruation
+School program | 55 (12.5) | 13 (23.6) | 42 (76.4) | 
+ |  |  |  | 
+Don’t know | 297 (67.2) | 86 (29.0) | 211 (71.0) | 
+Physiological process | 134 (30.3) | 62 (46.3) | 72 (53.7) | a
+0.751
+Characteristics | OR (95% CI) | AOR (95% CI) | p
+Age |  |  | 
+(years) |  |  | 
+<15 | 1.0 | 1.0 | 0.026
+Religion
+≥15 | 3.53 (1.98–5.25)*** | 2.97 (1.66–5.24) | 
+ |  |  | 
+Muslim | 1.0 | 1.0 | 
+Mother’s education level
+Non-Muslim | 1.47 (1.01–2.88)* | 0.81 (0.37–1.48) | 0.526
+ |  |  | 0.016
+Illiterate | 8.27 (3.53–17.74)*** | 5.36 (1.91–12.44) | 0.025
+Primary | 4.31 (2.12–9.02)*** | 3.11 (1.37–7.04) | 
+Mother’s occupation
+Secondary or above | 1.0 | 1.0 | 
+ |  |  | 
+House wife | 1.0 | 1.0 | 0.002
+Father’s education level
+Employed | 2.87 (1.83–4.51)*** | 2.42 (1.39–4.23) | 
+ |  |  | 0.004
+Illiterate | 7.91 (2.53–15.84)*** | 4.66 (1.79–11.24) | 0.037
+Primary | 4.37 (2.17–8.27)*** | 2.05 (1.17–6.04) | 
+Research Paper| Population Medicine
+Table 2.
+Continued
+Characteristics OR (95% CI) AOR (95% CI) p
+Father’s occupation
+Farmer 1.0 1.0
+Type of family
+Employed 1.93 (1.05–3.14)** 1.54 (0.69–2.47) 0.486
+0.003
+Extended 1.0 1.0
+Knew about menstruation cycle before menarche
+Single/nuclear 2.98 (1.99–4.45)*** 2.54 (1.45–4.47)
+0.002
+Yes 1.0 1.0
+Source of information before menarche
+No 3.25 (2.23–4.74)*** 2.14 (1.32–3.48)
+0.039
+Mother 1.0 1.0
+0.004
+Relatives/friends 1.57 (1.21–3.81)*** 1.37 (1.04–2.69)
+0.005
+TV/movies 1.86 (1.26–4.89)*** 1.44 (1.15–2.79)
+Menstrual hygiene management
+School program 0.24 (0.09–0.81)*** 0.17 (0.04–0.69)
+0.008
+Good 1.0 1.0
+a
+Poor 8.91 (3.86–19.81)*** 5.66 (2.73–15.32)
+OR: odds ratio. AOR: adjusted odd2s ratio. CI: confidence interval. *p<0.05, **p<0.01, ***p<0.001. Bold values indicate statistically significant. Multiple logistic model fit
+by Hosmer and Lemeshow test (χ=8, df=6, p=0.76). a Less frequently than every 8 hours; not cleaning hands before and after changing materials; not washing external
+genitalia at least once per day; using reusable sanitary pad/cloth but not washing it with soap/antiseptic.
+95% CI: 0.04–0.69, p<0.001). were significant with school absenteeism: use of a
+Table 3 depicts the findings of multiple logistic regression homemade cloth for sanitary protection (AOR=2.14; 95%
+analysis used to identify the association of menstrual CI: 1.23–5.79, p<0.01); underwear instead of a sanitary pad
+hygiene practices with school absenteeism among school- (AOR=2.54; 95% CI: 1.43–2.82, p<0.01); reuse of sanitary
+going adolescent girls. The adjusted regression analysis material (AOR=1.74; 95% CI: 1.21–2.31, p<0.005); washing
+revealed that the following menstrual hygiene practices reusable cloth with only water (AOR=3.78; 95% CI: 1.27–
+Table 3. The association of menstrual hygiene practices with school absenteeism among school-going adolescent
+girls in Bangladesh (N=155)
+Characteristics Absenteeism AOR (95% CI) p
+Yes
+n (%)
+Types of sanitary protection
+0.031
+Sanitary pad (Ref.) 61 (39.3) -
+0.042
+Homemade cloth 68 (43.9) 2.14 (1.23–5.79)
+Dispose or reuse
+Underwear 26 (16.8) 2.54 (1.43–2.82)
+0.007
+Dispose (Ref.) 61 (39.4) -
+Washing of reusable cloth
+Reuse 94 (60.6) 1.74 (1.21–2.31)
+0.004
+0.031
+Only water 29 (18.7) 3.78 (1.27–11.14)
+Water and soap 86 (55.5) 1.54 (1.03–2.11)
+Water with antiseptic (Ref.) 40 (25.8) -
+Continued
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+5
+Characteristics | OR (95% CI) | AOR (95% CI) | p
+Father’s occupation |  |  | 
+ |  |  | 
+Farmer | 1.0 | 1.0 | 
+Type of family
+Employed | 1.93 (1.05–3.14)** | 1.54 (0.69–2.47) | 0.486
+ |  |  | 
+Extended | 1.0 | 1.0 | 0.003
+Knew about menstruation cycle before menarche
+Single/nuclear | 2.98 (1.99–4.45)*** | 2.54 (1.45–4.47) | 
+ |  |  | 
+Yes | 1.0 | 1.0 | 0.002
+Source of information before menarche
+No | 3.25 (2.23–4.74)*** | 2.14 (1.32–3.48) | 
+ |  |  | 
+Mother | 1.0 | 1.0 | 0.039
+Relatives/friends | 1.57 (1.21–3.81)*** | 1.37 (1.04–2.69) | 0.004
+TV/movies | 1.86 (1.26–4.89)*** | 1.44 (1.15–2.79) | 0.005
+Menstrual hygiene management
+School program | 0.24 (0.09–0.81)*** | 0.17 (0.04–0.69) | 
+ |  |  | 
+Good | 1.0 | 1.0 | 0.008
+Characteristics | Absenteeism | AOR (95% CI) | p
+ | Yes
+n (%) |  | 
+Types of sanitary protection |  |  | 
+ |  |  | 
+Sanitary pad (Ref.) | 61 (39.3) | - | 0.031
+Homemade cloth | 68 (43.9) | 2.14 (1.23–5.79) | 0.042
+Dispose or reuse
+Underwear | 26 (16.8) | 2.54 (1.43–2.82) | 
+ |  |  | 
+Dispose (Ref.) | 61 (39.4) | - | 0.007
+Washing of reusable cloth
+Reuse | 94 (60.6) | 1.74 (1.21–2.31) | 
+ |  |  | 0.004
+Only water | 29 (18.7) | 3.78 (1.27–11.14) | 0.031
+Water and soap | 86 (55.5) | 1.54 (1.03–2.11) | 
+Research Paper| Population Medicine
+Table 3.
+Continued
+Characteristics Absenteeism AOR (95% CI) p
+Yes
+n (%)
+Place of drying reusable cloth
+Outside house in sunlight (Ref.) 12 (7.7) -
+Inside house 58 (37.5) 1.98 (1.04–3.89) 0.425
+Bathing in this period
+Outside house without sunlight 85 (54.8) 1.23 (1.01–2.96) 0.235
+0.002
+Only water 98 (63.2) 1.93 (1.09–3.69)
+Cleaning of external genitalia
+Soap with water (Ref.) 57 (36.8) -
+a
+0.008
+Satisfactory (Ref.) 80 (15.5)
+b
+Material used for cleaning external genitalia
+Unsatisfactory 75 (84.5) 4.37 (1.19–7.54)
+0.021
+0.067
+Only water 132 (85.0) 9.87 (2.17–15.69)
+Soap with water 17 (11.0) 1.31 (0.94–2.85)
+Sanitary pads/cloths changed per day
+Water and antiseptic (Ref.) 6 (4.0) -
+0.036
+0.007
+1 75 (48.4) 3.14 (1.36–7.45)
+2–3 69 (44.5) 2.35 (1.01–3.52)
+3–4 (Ref.) 11 (7.1) -
+AOR: adjusted odds ratio. CI: confidence interval. Ref.: reference. a Cleaning of external genitalia more than two times per day during menstruation. b Cleaning of external
+genital2ia less than or equal to two times per day during menstruation. Bold values indicate statistically significant. Multiple logistic model fit by Hosmer and Lemeshow
+test (χ=9, df=8, p=0.68).
+11.14, p<0.001); bathing using only water in this period also found in a study conducted among Nigerian school-going
+16
+(AOR=1.93; 95% CI: 1.09–3.69, p<0.001); unsatisfactory girls . Literate mothers play an important role in motivating
+cleaning of external genitalia (AOR=4.37; 95% CI: 1.19–7.54, their daughters regarding hygiene practices and a healthy
+17
+p<0.005); and sanitary pad/cloth changed once per day attitude toward menstruation . Thus, school absenteeism
+(DAIOSRC=U3.S14S;I 9O5N% CI: 1.36–7.45, p<0.01). was high among adolescent girls with illiterate mothers.
+Adolescent girls who come from a nuclear family and had
+no knowledge about menstrual hygiene management before
+We found that about one-third (35.1%) of school-going menarche were more absent from school. A study conducted
+1
+adolescent girls were absent from school during menstrual in Dibrugarh town reported that adolescent girls from
+periods, which is in accordance with a study conducted single/nuclear families were more absent from school during
+12
+among adolescent girls in India (40%) . Another study menstruation. It also found that girls from an extended family
+conducted in Nepal reported that girls were more likely to had good knowledge of menstrual hygiene management, as
+18,19
+be absent from school during menstruation than on other found in previous studies . School absenteeism among
+14
+days . This study identified that the older adolescent girls, the adolescent girls was lower for those who received
+whose mother was illiterate, and came from a nuclear family information about menstrual hygiene management from
+20
+were significantly associated with higher school absenteeism school-based programs, as found in a previous study .
+during menstrual periods. Older adolescent girls were Hence, this study suggests that school-based menstrual
+more absent from school compared with younger girls, hygiene practice intervention programs should be increased
+4,15
+and this was consistent with previous studies . Overall, to reduce school absenteeism among school-going adolescent
+school absenteeism was higher among the older age group, girls.
+indicating that age may be a significant factor associated with The present study revealed that poor menstrual hygiene
+school absenteeism. School absenteeism was higher among practices were significantly associated with absenteeism
+the adolescent girls whose parents were illiterate, a result among school-going adolescent girls during menstrual
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+6
+Characteristics | Absenteeism | AOR (95% CI) | p
+ | Yes
+n (%) |  | 
+Place of drying reusable cloth |  |  | 
+ |  |  | 
+Outside house in sunlight (Ref.) | 12 (7.7) | - | 
+Inside house | 58 (37.5) | 1.98 (1.04–3.89) | 0.425
+Bathing in this period
+Outside house without sunlight | 85 (54.8) | 1.23 (1.01–2.96) | 0.235
+ |  |  | 0.002
+Only water | 98 (63.2) | 1.93 (1.09–3.69) | 
+Cleaning of external genitalia
+Soap with water (Ref.) | 57 (36.8) | - | 
+ |  |  | 
+a
+Satisfactory (Ref.) | 80 (15.5) |  | 0.008
+b
+Material used for cleaning external genitalia
+Unsatisfactory | 75 (84.5) | 4.37 (1.19–7.54) | 
+ |  |  | 0.021
+Only water | 132 (85.0) | 9.87 (2.17–15.69) | 0.067
+Soap with water | 17 (11.0) | 1.31 (0.94–2.85) | 
+Sanitary pads/cloths changed per day
+Water and antiseptic (Ref.) | 6 (4.0) | - | 
+ |  |  | 0.036
+1 | 75 (48.4) | 3.14 (1.36–7.45) | 0.007
+2–3 | 69 (44.5) | 2.35 (1.01–3.52) | 
+Research Paper| Population Medicine
+4,21
+periods, in line with previous studies . A study conducted and cleaning external genitalia were responsible for
+in India reported that poor hygiene management was school absenteeism among school-going adolescent girls.
+21
+associated with reproductive tract infections . In our study Menstrual hygiene management knowledge and adequate
+poor hygiene management was considered if: the frequency mother’s education level prevent school absenteeism.
+of change of sanitary pad/cloth was greater than eight hours; This study’s findings may help governmental and non-
+not cleaning hands before and after changing MHM materials; governmental organizations to design programs to reduce
+not washing external genitalia at least once per day; and school absenteeism during menstrual periods by improving
+using reusable sanitary pads/cloths without washing education on health hygiene practices during the menstrual
+them with soap/antiseptic. This type of poor hygiene is cRyEclFe.ERENCES
+intricately linked with risks of infection, such as urogenital
+infections, yeast infection, fungal infection, and urinary tract
+21-23
+infection , leading to increased school absenteeism during 1. Sonowal P, Talukdar K. Menstrual Hygiene Knowledge
+menstrual periods. and Practices amongst Adolescent Girls in Urban Slums
+This study found that school absenteeism was higher of Dibrugarh Town- A Cross Sectional Study. Galore
+among adolescent girls who used homemade cloths or International Journal of Health Sciences and Research.
+underwear, reused sanitary materials, washed reusable 2019;4(1):44-51. Accessed October 23, 2020. https://www.
+cloths with only water and dried these inside the house or gijhsr.com/GIJHSR_Vol.4_Issue.1_Jan2019/9.pdf
+outside without sunlight. School absenteeism was less among 2. Sumpter C, Torondel B. A systematic review of the health and
+the girls who use sanitary pads during this period. School social effects of menstrual hygiene management. PLoS One.
+absenteeism was significantly associated with the reuse 2013;8(4):e62004. doi:10.1371/journal.pone.0062004
+of sanitary materials, consistent with results found with a 3. Tegegne TK, Sisay MM. Menstrual hygiene management
+3
+study conducted in Northeast Ethiopia . The adolescent and school absenteeism among female adolescent students
+girls who used sanitary pads were more concern about in Northeast Ethiopia. BMC Public Health. 2014;14:1118.
+17
+menstruation and hygiene practices . Due to proper hygiene doi:10.1186/1471-2458-14-1118
+maintenance and concern about menstruation, they had less 4. Davis J, Macintyre A, Odagiri M, et al. Menstrual
+reproductive tract infections and less school absenteeism. hygiene management and school absenteeism among
+Reusable sanitary cloth washing with soap or antiseptic adolescent students in Indonesia: evidence from a cross-
+results in properly disinfected or less contaminated cloths sectional school-based survey. Trop Med Int Health.
+24
+that inhibit several genitival problems and less infection . 2018;23(12):1350-1363. doi:10.1111/tmi.13159
+Improper drying of reusable cloths may be associated 5. UNICEF. Solomon Islands: Incorporating MHM into national
+with contamination and responsible for reproductive WASH in schools policies and guidelines. Presented at: 4th
+25
+tract infections found in a previous study . Unsatisfactory MHM Virtual Conference, 22-23 October 2015. Accessed
+cleaning or cleaning without soap/antiseptics also leads October 23, 2020. http://docplayer.net/39281011-Solomon-
+to less school participation by adolescent girls during islands-incorporating-mhm-into-national-wash-in-schools-
+menstrual periods. This issue is responsible for reproductive policies-and-guidelines.html
+26,27 28
+infections and pain during menstruation . 6. SNV Netherlands Development Organisation. Girls in Control:
+Strengths and limitations
+Compiled Findings from Studies on Menstrual Hygiene
+Management of Schoolgirls. Published 2015. Accessed
+This study has some strengths. It is one of the first studies to October 23, 2020. https://snv.org/cms/sites/default/files/
+explore school absenteeism among school-going adolescent explore/download/snv_girls_in_control_baseline_report.pdf
+girls in Bangladesh and assesses some of the factors 7. Patton GC, Sawyer SM, Santelli JS, et al. Our future:
+associated with school absenteeism. However, this study has a Lancet commission on adolescent health and
+limitations. School absenteeism was considered a full-day wellbeing. Lancet. 2016;387(10036):2423-2478.
+absence from school, but evidence suggests that girls often doi:10.1016/S0140-6736(16)00579-1
+miss only part of the school day. School wash facilities of the 8. Anee US, Islam A, Wahid F, Ahmed ΜK. Knowledge, Attitude
+study participants were not visited, and household wash and Practice on Female Hygiene Management among
+facility data were not collected. This study suggests further Madrasa Girls in Dhaka, Bangladesh. Asian Journal of
+longitudinal research to interpret the association between Multidisciplinary Studies. 2020;3(1):110-116.
+school wash facilities, poor menstrual hygiene management, 9. National Institute of Population Research and Training
+CanOdN poCoLrU wSasIhO fNacSilities at home with school absenteeism. (NIPORT), Mitra and Associates, ICF International.
+Bangladesh Demographic and Health Survey 2014.
+Published March 2016. Accessed October 23, 2020. https://
+The major finding of this study was that the lack of dhsprogram.com/pubs/pdf/FR311/FR311.pdf
+knowledge and the lack of wash facilities and soap/ 10. Snehalatha M, Fonseca C, Rahman M, Uddin R, Ahmed M,
+antiseptic equipment for washing sanitary pads, for bathing Joy Sharif A. School WASH programmes in Bangaldesh: how
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+7
+Research Paper| Population Medicine
+much does it cost? – Applying the life-cycle costs approach in The effect of a school-based educational intervention on
+selected upazilas. Published March 2015. Accessed October menstrual health: an intervention study among adolescent
+23, 2020. https://www.ircwash.org/sites/default/files/ girls in Bangladesh. BMJ Open. 2014;4(7):e004607.
+lcca_methodologyreport_school_wash_clean.pdf doi:10.1136/bmjopen-2013-004607
+11. International Centre for Diarrheal Diseases Research, 21. Torondel B, Sinha S, Mohanty JR, et al. Association between
+Bangladesh (icddr,b), WaterAid Bangladesh, Policy unhygienic menstrual management practices and prevalence
+Support Unit (PSU). Bangladesh National Hygiene Baseline of lower reproductive tract infections: a hospital-based
+Survey: Preliminary Report. Published June 2014. https:// cross-sectional study in Odisha, India. BMC Infect Dis.
+washmatters.wateraid.org/publications/bangladesh- 2018;18(1):473. doi:10.1186/s12879-018-3384-2
+national-hygiene-baseline-survey-preliminary-report-2014 22. Ali TS, Sami N, Khuwaja AK. Are unhygienic practices
+12. Vashisht A, Pathak R, Agarwalla R, Patavegar BN, Panda during the menstrual, partum and postpartum periods
+M. School absenteeism during menstruation amongst risk factors for secondary infertility? J Health Popul Nutr.
+adolescent girls in Delhi, India. J Family Community Med. 2007;25(2):189-194. PMID:17985820.
+2018;25(3):163-168. doi:10.4103/jfcm.JFCM_161_17 23. Hennegan J, Shannon AK, Rubli J, Schwab KJ, Melendez-Torres
+13. House S, Mahon T, Cavill S. Menstrual hygiene matters: GJ. Women's and girls' experiences of menstruation in low-
+A resource for improving menstrual hygiene around the and middle-income countries: A systematic review and
+world. Published 2012. Accessed October 23, 2020. https:// qualitative metasynthesis. PLoS Med. 2019;16(5):e1002803.
+washmatters.wateraid.org/sites/g/files/jkxoof256/files/ doi:10.1371/journal.pmed.1002803
+Menstrual%20hygiene%20matters%20low%20resolution. 24. Das P, Baker KK, Dutta A, et al. Menstrual Hygiene Practices,
+pdf WASH Access and the Risk of Urogenital Infection in Women
+14. Oster E, Thornton R. Menstruation, Sanitary Products, and School from Odisha, India. PLoS One. 2015;10(6):e0130777.
+Attendance: Evidence from a Randomized Evaluation. Am Econ J doi:10.1371/journal.pone.0130777
+Appl Econ. 2011;3(1):91-100. doi:10.1257/app.3.1.91 25. Sivakami M, Maria van Eijk A, Thakur H, et al. Effect of
+15. Miiro G, Rutakumwa R, Nakiyingi-Miiro J, et al. Menstrual menstruation on girls and their schooling, and facilitators
+health and school absenteeism among adolescent girls of menstrual hygiene management in schools: surveys in
+in Uganda (MENISCUS): a feasibility study. BMC Womens government schools in three states in India, 2015. J Glob
+Health. 2018;18(1):4. doi:10.1186/s12905-017-0502-z Health. 2019;9(1):010408. doi:10.7189/jogh.09.010408
+16. Aniebue UU, Aniebue PN, Nwankwo TO. The impact of 26. Khanna A, Goyal RS, Bhawsar R. Menstrual Practices
+pre-menarcheal training on menstrual practices and and Reproductive Problems: A Study of Adolescent
+hygiene of Nigerian school girls. Pan Afr Med J. 2009;2:9. Girls in Rajasthan. J Health Manag. 2005;7(1):91-107.
+PMID:21532905. doi:10.1177/097206340400700103
+17. Thakre SB, Thakre SS, Reddy M, Rathi N, Pathak K, Ughade 27. Su JJ, Lindell D. Promoting the menstrual health of adolescent
+S. Menstrual Hygiene: Knowledge and Practice among girls in China. Nurs Health Sci. 2016;18(4):481-487.
+Adolescent School Girls of Saoner, Nagpur District. J Clin doi:10.1111/nhs.12295
+Diagn Res. 2011;5(5):1027-1033. Accessed October 23, 2020. 28. Zegeye DT, Megabiaw B, Mulu A. Age at menarche and
+https://www.jcdr.net/articles/PDF/1522/30%20-%202941. the menstrual pattern of secondary school adolescents
+pdf in northwest Ethiopia. BMC Womens Health. 2009;9:29.
+18. Asha AC, Karim NB, Bakhtiar M, Rahaman KS. Adolescent doi:10.1186/1472-6874-9-29
+athlete’s knowledge, attitude and practices about menstrual
+hygiene management (MHM) in BKSP, Bangladesh. Asian
+Journal of Medical and Biological Research. 2019;5(2):126-
+137. doi:10.3329/ajmbr.v5i2.42494
+19. Hennegan J, Nansubuga A, Smith C, Redshaw M, Akullo
+A, Schwab KJ. Measuring menstrual hygiene experience:
+development and validation of the Menstrual Practice
+Needs Scale (MPNS-36) in Soroti, Uganda. BMJ Open.
+2020;10(2):e034461. doi:10.1136/bmjopen-2019-034461
+20. Haque SE, Rahman M, Itsuko K, Mutahara M, Sakisaka K.
+CONFLICTS OF INTEREST PROVENANCE AND PEER REVIEW
+The authors have completed and submitted the ICMJE Form for Not commissioned; externally peer reviewed.
+DFUisNclDoIsNurGe of Potential Conflicts of Interest and none was reported.
+There was no source of funding for this research.
+Popul. Med. 2021;3(March):8
+https://doi.org/10.18332/popmed/133641
+8

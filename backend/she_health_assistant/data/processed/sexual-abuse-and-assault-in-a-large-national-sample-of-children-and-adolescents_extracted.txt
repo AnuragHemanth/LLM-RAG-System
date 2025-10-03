@@ -1,0 +1,1103 @@
+SOURCE: sexual-abuse-and-assault-in-a-large-national-sample-of-children-and-adolescents.pdf
+EXTRACTION METHOD: langchain
+============================================================
+
+Original Manuscript
+Sexual Abuse and Assault in a Large
+National Sample of Children
+and Adolescents
+Ateret Gewirtz-Meydan1 and David Finkelhor1
+Abstract
+The present study sought to examine features of sexual abuse cases among a U.S. nationally representative sample of 13,052
+children and adolescents, ages 0–17 years. The National Survey of Children’s Exposure to Violence was collected in three
+different years (2008, 2011, and 2014) via telephone interviews. Information about sexual abuse and assault was obtained
+from youth themselves (ages 10–17) or caregivers (for children ages 0–9) using the Juvenile Victimization Questionnaire.
+Results indicate most offenses are at the hands of other j uveniles (76.7% for males and 70.1% for females), primarily
+acquaintances, and occurring more frequently for adolescents aged 14–17. Whereas girls are mostly abused by males (88.4%),
+boys are abused by both males (45.6%) and females (54.4%). In 15% of cases, penetration is part of the abuse. Victims report being
+very afraid in 37.5% of episodes but not at all afraid in 19.8%. Among 10- to 17-year-olds, 66.3% of episodes are not reported to
+parents or any adult. Police reports occur for 19.1% of all cases. The results in the present study indicate that children and youth
+are exposed to sexual abuse and assault in varied ways, which require moving beyond conventional stereotypes of the problem.
+Keywords
+sexual abuse, sexual assault, national representative sample
+Child sexual abuse (CSA) is a worldwide health problem with
+long-term outcomes on survivors’ mental, psychological, phys-
+ical, and sexual health. While researchers have focused exten-
+sively on estimating the prevalence of CSA (Barth, Bermetz,
+Heim, Trelle, & Tonia, 2013; Pereda, Guilera, Forns, &
+Go´mez-Benito, 2009; Singh, Parsekar, & Nair, 2014; Stolten-
+borgh, Van Ijzendoorn, Euser, & Bakermans-Kranenburg, 2011;
+Vogeltanz et al., 1999) and assessing the long- and short-term
+consequences of the abuse on the survivor (Beitchman et al.,
+2002; Pe´rez-Fuentes et al., 2013), less attention has been given
+to characterizing the diversity of the problem. One element to the
+diversity is the mixture of adult-on-child episodes that comfor-
+tably fit into the term “sexual abuse” and child-on-child episodes
+that may not. To stress that CSA in the present study includes
+offenses conducted by juvenile/peer offenders, the word
+“assault” is added to the term CSA (CSAA).
+The epidemiology of childhood sexual abuse and assault
+(CSAA) is based on agency and clinical samples (e.g., Agya-
+pong et al., 2017), child protection services (e.g., Bailey, Powell,
+& Brubacher, 2017), the police/medical forensic examinations
+(e.g., Aydin et al., 2015), and schools (e.g., Barth et al., 2013).
+These cases show only features that come to professional atten-
+tion. Information about cases unknown to authorities comes
+from community samples, which are comprised overwhelmingly
+of adults and older adolescents recalling the abuse retrospec-
+tively (Barth et al., 2013; Briere & Elliott, 2003; Pereda et al.,
+2009; Pe´rez-Fuentes et al., 2013). The information from these
+retrospective self-reports can be biased as it entails recalling the
+abuse over a long period of time (Langeland et al., 2015). An
+additional needed perspective is from representative community
+samples concerning the full spectrum of current children, asking
+about the recent sexual abuse that has not necessarily been
+revealed to authorities with a sample size large enough to accu-
+rately analyze episode characteristics.
+The National Survey of Children’s Exposure to Violence
+(NatSCEV) offers such an opportunity with several unique
+features: It provides information over the full course of child-
+hood (0–17). It is based on a representative sample of the
+general population using parent and youth self-reports and is
+quite different from the picture obtained from reports to the
+police or child protection services. It also has advantages over
+an adult retrospective study because it does not require a
+respondent to recall events from the distant past.
+1 Crimes Against Children Research Center, University of New Hampshire,
+Durham, NH, USA
+Corresponding Author:
+Ateret Gewirtz-Meydan, Crimes Against Children Research Center, Family
+Research Laboratory, University of New Hampshire, 125 McConnell Hall, 15
+Academic Way, Durham, NH 03824, USA.
+Email: ateret.meydan@gmail.com
+Child Maltreatment
+1-12
+ª The Author(s) 2019
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/1077559519873975
+journals.sagepub.com/home/cmx
+Existing studies with representative national samples
+(Pe´rez-Fuentes et al., 2013; Vogeltanz et al., 1999) and sys-
+tematic reviews/meta-analyse s (Barth et al., 2013; Putnam,
+2003; Stoltenborgh et al., 2011) provide information about the
+characteristics of abused children (sex, age at onset, race,
+socioeconomic status, region, and education level) yet do not
+give a full and detailed picture about the characteristics of the
+abuse itself. National samples that do provide some informa-
+tion about the abuse can still involve some level of bias, as
+these studies are conducted among adult survivors, which are
+not always able to recall different aspects of the abuse (e.g.,
+Pe´rez-Fuentes et al., 2013; Vogeltanz et al., 1999). The NatS-
+CEV provides a unique opportunity to receive a full and
+detailed profile on the features of the abuse as it reported by
+children. Although the NatSCEV data have shown the majority
+of victimized children suffer from various types of abuses (e.g.,
+Finkelhor, Ormrod, Turner, & Hamby, 2005), a detailed profile
+on the features of each type of victimization can help under-
+stand a specific crime.
+The present study sought to address the features of the abuse
+from a gender perspective, including the relationship and the
+identity of the perpetrator, age at onset, the location in which
+the abuse took place, did the abuse include penetration, the
+level of fear during the offense, and whether it was followed
+by missing school, injuries, and/or medical treatment.
+Sex of the Survivor
+Although public awareness regarding CSA is increasing,
+research on the sexual abuse of boys is still scarce. Previous
+surveys tend to focus on women survivors (e.g., Campbell,
+Dworkin, & Cabral, 2009; Coles, Lee, Taft, Mazza, & Loxton,
+2015; Fanslow, Robinson, Crengle, & Perese, 2007; Vogeltanz
+et al., 1999) or not to include enough male survivors to richly
+characterize the diversity and differences between male and
+female survivors. Male survivors of CSA differ in many ways
+from female survivors. For example, male survivors often
+delay disclosure of the abuse for years or even decades (Easton,
+Saltzman, & Willis, 2014; O’Leary & Barber, 2008). The
+impact of the abuse can also differ between men and women
+survivors. For example, the abuse has less of an effect on
+males’ sexual function than it has for female survivors (Dunlop
+et al., 2015; Najman, Dunne, Purdie, Boyle, & Coxeter, 2005).
+However, while the gender differences in long-term conse-
+quences of the abuse are investigated in many studies (e.g.,
+Abajobir, Kisely, Maravilla, Williams, & Najman, 2017;
+Daigneault, Ve´zina-Gagnon, Bourgeois, Esposito, & He´bert,
+2017; Krahe´ & Berger, 2017), little is known about the features
+of the abuse itself and whether boys have a different experience
+of abuse than girls. For example, are there any differences in
+same-sex perpetration, penetration, and level of fear. In the
+present study, all variables and characteristics of the abuse will
+be examined by sex, in an attempt to fill the gap on abused
+males.
+The Relationship to the Perpetrator
+The relationship to the perpetrator is an important factor as it
+has a many impact on the feelings of the child toward the
+abuse (e.g., fear and guilt), the disclosure process, the inter-
+vention needed, and even the prognosis given by professionals
+(Murray, Nguyen, & Cohen, 2014). Studies from the United
+States indicate that the majority (41–68 %) of children are
+sexually abused by an immediate or extended family member
+(e.g., Briere & Elliott, 2003; Robin, Chester, Rasmussen, Jar-
+anson, & Goldman, 1997; Vogeltanz et al., 1999) or by some-
+one known to the child (Finkelhor, Hotaling, & Lewis, 1990;
+Vogeltanz et al., 1999; Young, Grey, & Boyd, 2009). No
+gender differences were found regarding incest cases (abuse
+within the immediate or extended family; Briere & Elliott,
+2003). Similarly, studies conduc ted outside of the United
+States report that in most cases of CSA, the perpetrator is
+an acquaintance (Aydin et al., 2015; Edgardh, 2000;
+Mohler-Kuo et al., 2014) or a family member (Fanslow
+et al., 2007) rather than a total stranger. However, studies are
+inconsistent in the categorization of perpetrators, which can,
+later on, lead to inconsistent findings. Finally, growing under-
+standing of contemporary CSA acknowledges peer assaults.
+Findings from a survey conducted in the UK found that sexual
+victimization by peers is the most prevalent from other types
+of offenders (Radford, Corral, Bradley, & Fisher, 2013), with
+males experiencing more victimization by peers than females.
+High prevalence of peer offenders is also reported later by
+Finkelhor, Shattuck, Turner, and Hamby (2014) and Kloppen,
+Haugland, Svedin, Mæhle, and Breivik (2016).
+The relationship to the perpetrator can predict survivors’
+reaction after the abuse and their mental health. Ullman
+(2007) found that more negative reactions such as disbelief
+were observed for those victimized by relatives compared with
+acquaintance and stranger survivors, especially for those dis-
+closing in childhood. In addition, survivors of relatives had
+more post-traumatic stress disorder (PTSD) symptoms if they
+delayed disclosure, received more negative reactions in child-
+hood, and engaged in self-blame at the time of the abuse.
+Survivors reporting CSA by a family member were at 2.6 odds
+of a current alcohol use disorder, 2 times higher odds of a
+substance use disorder, and 2.7 times higher odds of reporting
+an STI[Please replace “STI” with its expansion, if appropriate.]
+in the past year (Boroughs et al., 2015). Finally, information
+about the identity of the perpetrator can help direct prevention
+measures and education programs more effectively.
+The Sex of the Perpetrator
+Studies in the United States found that males are more likely
+than females to report at least one sexual abuse by a female
+perpetrator (Briere & Elliott, 2003; Finkelhor, Hotaling et al.,
+1990). Also, males are more likely to be abused by a perpe-
+trator from the same sex (Briere & Elliott, 2003). In a U.S.
+national study of adult men and women, only 1% of women
+reported being abused by another female compared to 83% of
+2 Child Maltreatment XX(X)
+men who reported being abused by another male (Finkelhor
+et al., 1990). The sex of the perpetrator is important as it may
+affect the well-being of male survivors and the disclosure pro-
+cess of boys, as they report fearing being labeled as gay or a
+threat to their masculinity (Easton et al., 2014; Kia-Keating,
+Grossman, Sorsoli, & Epstein, 2005). The NatSCEV provides
+information on the relationship and sex of the perpetrator,
+enabling the examination of female perpetration and same-
+sex perpetration, both of which are less known and studied.
+Age at Onset
+Studies from the United States vary widely in estimating the
+age of which a child first experienced CSA. Different distribu-
+tions of age groups, various definitions of CSA, and nonrepre-
+sented or small samples, all make it difficult to draw a solid
+conclusion about the age at first onset. CSA at the period of
+infancy and toddler periods (under the age of 5 or 6) is esti-
+mated in the United States between 10.7% and 14% (Finkelhor,
+Hotaling, Lewis, & Smith, 1989; Vogeltanz et al., 1999).
+Robin, Chester, Rasmussen, Jaranson, and Goldman (1997)
+indicate almost one fifth (17%) of children are first abused
+when toddlers (ages 3–5), 47% between the ages of 6 and 9,
+28% between the ages of 10 and 12, and 8% between the ages
+of 13 and 15. In a 10-year research review, Putnam (2003)
+provided a distribution of the age at first onset, indicating that
+at the time of the abuse 10% of victims are between ages 0 and
+3 years, 28.4% are between ages 4 and 7 years, 25.5% are
+between ages 8 and 11 years, and 36.9% are 12 years and older.
+More recent studies point out that the risk of experiencing CSA
+increases with age, with ad olescence being a period of
+increased risk of CSA for both genders (Finkelhor, Shattuck,
+Turner, & Hamby, 2014; Kloppen, Haugland, Svedin, Mæhle,
+& Breivik, 2016; Radford et al., 2013) probably due to a sig-
+nificant proportion of assaults that occur within the peer con-
+text. The NatSCEV is limited in a way in discussing ages and
+lifetime rates, as most of the children in this sample have not
+completed childhood yet, and particularly the high-risk stage of
+later adolescence. Therefore, the present study focuses on the
+age at earliest abuse.
+Location
+Little is known about the location where sexual abuse occurs.
+In a study conducted among American adolescents on peer
+sexual victimization, the majority reported the abuse occurred
+at school (54.3%) or somewhere else (38.3%), while only a
+small number of assaults were at the victim’s house (7.4%;
+Young et al., 2009). The location of where the assault takes
+place can vary by the age and identity of the perpetrator but
+also by the type of assault. For example, while CSA accompa-
+nied with physical contact but not penetration is likely to occur
+in public places, CSA including penetration is more likely to
+occur in a private domain (e.g., perpetrator’s or victim’s house;
+Mohler-Kuo et al., 2014). The location of where the abuse takes
+place is an important feature to examine, as it can assist in the
+decision of where prevention efforts should be directed.
+Penetration
+Penetrative sexual abuse usuallyrefers to vaginal intercourse,
+oral sex (mouth/genital), and anal intercourse. Studies con-
+ducted in the United States vary widely on the prevalence of
+penetration, estimating penetration occurs between 9.5% and
+80% of abused males and 14.6% and 68.5% of abused females
+(Finkelhor et al., 1990; Robin et al., 1997; Roesler & McKen-
+zie, 1994). In the United States, penetrative sexual abuse is
+more extensive for female youth, with approximately 10 mil-
+lion U.S. females (8.4%) experiencing rape before the age of
+18 years and 1.9 million U.S. males (1.6%)t h a ta r em a d et o
+penetrate someone during youth (Merrick, Basile, Zhang,
+Smith, & Kresnow, 2018). However, according to a world-
+wide systematic review (Barth et al., 2013), and various stud-
+ies from outside the United States (Aydin et al., 2015;
+Kloppen et al., 2016; Najman et al., 2005), the majority of
+CSA cases do not include penetration. Priebe and Svedin
+(2009) found that the prevalence of penetrative CSA declined
+for both genders between 2004 and 2009 in Sweden, yet Klop-
+pen et al. (2016) show this is not the case in Norway, where
+penetrative CSA increased between 2004 and 2007 (Mossige
+& Abrahamsen, 2007).
+In a U.S. sample, no gender differences were found regard-
+ing oral, anal, or vaginal penetration by a penis or other objects
+(Briere & Elliott, 2003; Roesler & McKenzie, 1994). However,
+in studies conducted in Sweden and New Zealand, abuse that
+includes vaginal intercourse was found more likely among
+girls, and anal intercourse was found significantly more com-
+mon for boys (Edgardh, 2000; Najman et al., 2005). Nonethe-
+less, studies show an abuse that involves penetration is
+associated with more significant long-term harm (Beitchman
+et al., 2002), psychopathology (Aydin et al., 2015), sexual
+dysfunctions (Najman et al., 2005), PTSD, sexual risk beha-
+viors (Boroughs et al., 2015), and revictimization in adulthood
+(Merrick et al., 2018). As penetration may have a significant
+effect on the victim’s experience and well-being, further
+research is required to determine the prevalence and gender
+differences in penetrative CSA.
+Level of Fear
+Survivors with intense fear have increased odds for PTSD dur-
+ing adulthood (Boroughs et al., 2015). However, little is known
+of the level of fear during the abuse, possibly due to the chal-
+lenge of recalling the level of fear. Fear is often discussed in
+studies as an outcome of the abuse (e.g., fears and phobias;
+Pe´rez-Fuentes et al., 2013) or as a barrier for disclosure (e.g.,
+fear of not being believed, fear of being judged or blamed;
+Alaggia, Collin-Ve´zina, & Lateef, 2017; Easton, Coohey,
+O’leary, Zhang, & Hua, 2011).
+Gewirtz-Meydan and Finkelhor 3
+Injuries, Harm, and Medical Treatment
+Injuries, harm (e.g., missing school), and medical treatment
+have an important role in understanding the abuse and its com-
+plexity. Previous studies report survivors who suffered a phys-
+ical injury during the abuse have increased odds for PTSD
+during adulthood (Boroughs et al., 2015; Campbell et al.,
+2009). It is possible an injury increases the perceived life threat,
+which is predictive of PTSD (Ozer, Best, Lipsey, & Weiss,
+2003).
+The Present Study
+Various studies show individual-level factors (of the survivors,
+the perpetrator, and the abuse) are associated with the long-
+term effects of CSA. Yet many of the national representative
+studies on CSA do not include all factors. In addition, infor-
+mation about the individual-level factors can be seriously
+biased due to the need to recall the abuse among adult survi-
+vors. The present study offers a unique perspective from a
+national sample of children aged 0–18, which provides a
+detailed picture of their abuse. Children are asked about the
+sexual abuse they experienced and about the relationship to the
+perpetrator, the sex of the perpetrator (examining same-sex
+abuse), the age at onset, the location in which the abuse took
+place, disclosure (and to whom), the level of fear during the
+abuse, and whether the abuse included penetration, physical
+injury, and harm, and followed by receiving medical treatment.
+The information provided in this study can be extremely useful
+for preparing policy makers, physicians, and health-care and
+child-serving professionals to help children, patients, and fam-
+ilies concerning possible needs for protection and counseling
+regarding CSAA.
+Method
+Participants and Procedure
+The data for this analysis come from the aggregation of three
+separate cross-sectional representative samples of U.S. chil-
+dren: NatSCEV, carried out in 2008, 2011, and 2014. At
+2008, 4,549 children participated in the survey. Another
+4,503 children participated in the survey conducted in 2011,
+and 4,000 children participated in the survey of 2014. Response
+rates were relatively high in all three waves yet varied by year.
+In 2008, the cooperation rate for the random digit dialing
+(RDD) was 71%, and the response rate (in households in which
+no one could be contacted) was 54%; the rates for the over-
+sample were 63% and 43%, respectively (Finkelhor, Turner,
+Ormrod, & Hamby, 2009). In 2011, the cooperation rate was
+60%, and the response rate was 40.4% (Finkelhor, Turner,
+Shattuck, & Hamby, 2013). In 2014, response rates differed
+across the four sampling frames: (1) an address-based sample
+of households from which cell phone and residential numbers
+could be dialed, (2) a prescreened sample of households with
+children from recent national RDD surveys, (3) a listed landline
+sample, and (4) cell phone numbers drawn from a targeted
+RDD sample frame. Response rates in the third wave in 2014
+were relatively low compared to the early two samples, ranging
+from 9.7 in the phone RDD to 67% who replied to the study
+mailing (Finkelhor, Turner, Shattuck, & Hamby, 2015).
+All three were telephone surveys conducted about the abuse,
+crime, and victimization experiences of children and youth
+aged 1 month to 17 years. Youth aged 10–17, deemed capable
+of providing information in a phone survey, were interviewed
+directly about their experiences, while information about the
+experiences of children aged 0–9 was obtained through inter-
+views with a caregiver. Respondents were promised complete
+confidentiality and were paid US$20 for their participation.
+Respondents who disclosed a situation of serious threat or
+ongoing victimization were recontacted by a clinical member
+of the research team, trained in telephone crisis counseling,
+whose responsibility was to stay in contact with the respondent
+until the situation was appropriately addressed locally. Human
+subject participation was reviewed and approved by the Uni-
+versity of New Hampshire’s Institutional Review Board.
+Measurement
+All three cross-sectional samples were combined into a single
+sample totaling 13,052 children and youth. In each survey,
+information on children’s exposure to violence was collected
+using the Juvenile Victimization Questionnaire (JVQ; Finkel-
+hor, Hamby, Ormrod, & Turner, 2005; Finkelhor, Ormrod,
+et al., 2005; Hamby, Finkelhor, Ormrod, & Turner, 2004).
+Additional information on sampling methods and procedures
+are available elsewhere (Finkelhor, Turner, et al., 2009, Fin-
+kelhor et al., 2013, 2015).
+For this analysis, we used four sexual abuse and assault
+questions common to all three surveys. If a child experienced
+any of the types of victimizations (as reported by the child
+directly or via proxy by the caregiver), follow-up questions
+were asked to gather information about their relationship with
+the perpetrator, injury, and p enetration (respondents were
+asked the follow-up questions for each JVQ item endorsed).
+The 4 items were as follows: (S1) At any time in your (your
+child’s) life, did a grown-up you know touch your private
+parts when they should not have or make you touch their
+p r i v a t ep a r t s ?O rd i dag r o w n - u py o uk n o wf o r c ey o ut oh a v e
+sex? (S2) At any time in your life, did a grown-up you did not
+know touch your private parts when they should not have,
+make you touch their private parts, or force you to have sex?
+(S3) Now think about other kids, like from school, a boyfriend
+or girlfriend, or even a brother or sister. At any time in your
+life, did another child or teen make you do sexual things? (S4)
+At any time in your life, did anyone try to force you to have
+sex that is sexual intercourse of any kind, even if it did not
+happen?
+The follow-up questions gathered information on the fea-
+tures of the abuse (respondents were requested to refer to the
+most recent if there were multiple episodes) including (1)
+the age of the child at the first incident; (2) the location where
+the abuse occurred (inside/ne ar house/school, day care or
+4 Child Maltreatment XX(X)
+after-school programs/somewhere else/not sure); (3) the rela-
+tionship with the perpetrator (open-ended question, which was
+then coded into one of the following: family/acquaintance/
+stranger and adult or peer); (4) whether penetration was part
+of the victimization (yes/no); (5) whether the incident was
+reported to the police (yes/no); (6) reported to the teacher
+(yes/no); (7) reported to a parent (yes/no); (8) the level of
+fear (not afraid/little afraid/very afraid); and (9) whether the
+child missed school as a result of the incident (yes/no). For
+these questions, CSAA was defined as encompassing forced
+and unwanted contact sexual acts with anyone, including
+inappropriate sexual acts with adults. The study report
+lifetime experiences contact experiences and perpetrators of
+any age. A “not sure” option was available to all these
+questions.
+Data Analysis
+The analysis and results for the current study are reported for
+the 506 exposed to CSAA from the entire sample of 13,052. To
+ensure that the estimates derived from the combined frames
+were representative of the target population of children in the
+United States aged 17 and under, a four-step process, detailed
+elsewhere (Finkelhor et al., 2013), was used to construct the
+analysis weights. These weights were combined into a single
+variable in the pooled data set, and this variable was used to
+conduct the pooled analyses. Rates were reported with 95%
+confidence bounds. To examine differences in the rates by
+various categorical measures (e.g., the occurrence of sexual
+abuse, sex of victim, sex of abuser), we conducted a series of
+weighted w2 tests for independence of measures, with Monte-
+Carlo significance tests, followed by relative risk scores. To
+examine differences in age of the earliest sexual abuse by
+victims’ sex and/or age of abuser, we conducted a series of
+weighted independent samplest tests.
+Results
+Rates of Sexual Abuse and Assault by Sociodemographic
+Characteristics
+Overall rates of lifetime sexualabuse and assault in the pooled
+sample of 0- to 17-year-olds were 5.6% for girls and 1.9% for
+boys (Table 1). However, it should be noted that most of the
+children in this sample have not yet completed childhood. In
+fact, the mean age of children exposed to CSAA at the time of
+the survey (N ¼ 506) was 8.63 (SD ¼ 5.24). The analyses
+indicated that sexually abus ed children were more likely
+female, Black (non-Hispanic), of low socioeconomic status
+(SES), and residing in a large city. They more likely have
+either a single parent, single parent and a stepparent, or other
+adults as their legal guardians (rather than living with both
+biological parents). Table 2 indicates the age of the earliest
+victimization is highest for 14- to 17-year-olds. The mean age
+is lower for male victims and adult-perpetrated abuse.
+Features of Sexual Abuse and Assault
+Incident-level features of sexual abuse and assault are pre-
+sented in Table 3 as percentages of the total sample of abuse
+cases (n ¼ 506). The likelihood of sexual abuse increases by
+age (i.e., 0–1 < 2–9 < 10–13 < 14–17; see Figure 1 for differ-
+ences between males and females). Sexual abuse and assault
+are the least likely to occur in day cares (or in after-school care)
+followed by schools and most likely to occur inside or near
+children’s houses and/or somewhere else. In 15% of cases,
+penetration was part of the abuse. In addition, although more
+than one third of victims felt very afraid during the episode,
+approximately one in five of the victims reported that they were
+not afraid at all. However, the level of fear was significantly
+higher when the abuse included a penetration attempt and
+involved an adult (rather than a peer) or a male (rather than a
+female) perpetrator (Table 4). Finally, 9.7% of victims missed
+school because of the abuse, 9.7% were injured during the
+abuse, and 11.5% received medical treatment.
+Among the 10- to 17-year-olds, 66.3% did not disclose the
+abuse to a parent or any other adult. (The survey only knew
+about abuse for 0- to 9-year-olds if it was reported to the survey
+by a parent.) For the full sample, 19.1% was reported to the
+police and 21.8% to a teacher.
+The relationship between perpetrators and victims is pre-
+sented in Table 5. The majority of offenses were at the hands
+of other juveniles (76.7% for males and 70.1% for females).
+Females were more likely to be abused by boyfriends, male
+juvenile acquaintance, and male adult acquaintance. Males
+were more likely to be abused by their girlfriends or female
+juvenile acquaintances. The sex of the perpetrators and victims
+are presented in Table 6. Females were mostly abused by males
+(88.5%), males were equally abused by males (45.6%)a n d
+females (54.4%).
+Discussion
+The NatSCEV approach to epidemiology offers some unique
+features: It provides information over the full course of child-
+hood (0–17) and includes cases of sexual abuse and assault that
+were not reported to authorities or even, for the 10- to 17-year-
+olds, parents. Therefore, the picture of epidemiology presented
+in this study based on a representative sample of the general
+population is quite different from the picture obtained from
+reports to police or child protection services. It also has advan-
+tages over an adult retrospective study because it does not
+require a respondent to recall events from the distant past, and
+it includes episodes (reported in this case by parents of younger
+children) that might not even be available in an adult victim’s
+retrospective memory. The 506 cases available for analysis
+constitute one of the largest representative samples of cases
+in the literature.
+The demographic analysis found sexually abused and
+assaulted children were more likely to be female, Black (non-
+Hispanic), of low SES, and residing in a large city. These
+features have been highlighted in other studies examining CSA
+Gewirtz-Meydan and Finkelhor 5
+Table 1.Rates of Lifetime Sexual Abuse and Assault Sociodemographic Characteristics.
+Variable
+Rates of Sexually abused (Weighted) All Males Females
+% [95% CI] w2 RR % [95% CI] w2 RR % [95% CI] w2 RR
+Child sex Male 1.9a [1.5, 2.2] 126.57 ***
+Female 5.6b [5.0, 6.1] 2.9 [2.4–3.6]
+Race White, non-Hispanic 3.1a,c [2.7, 3.5] 35.95 *** 1.8 [1.4, 1.8] 11.36*** 4.5 [3.9, 5.3] 37.98***
+Black, non-Hispanic 5.7b [4.7, 6.8] 1.8 [1.4–2.2] 2.7 [1.8, 3.9] 1.5 [1.0–2.4] 8.9 [7.2, 10.9] 1.9 [1.5–2.4]
+Other, non-Hispanic 2.2a [1.3, 3.2] 0.6 [0.4–1.0] 0.8 [0.0, 2.0] 0.5 [0.2–1.3] 3.7 [2.4, 5.9] 0.8 [0.5–1.3]
+Hispanic 4.1c [3.3, 4.9] 1.2 [1.0–1.6] 1.7 [1.2, 2.6] 1.0 [0.6–1.6] 6.6 [5.4, 8.1] 1.4 [1.1–1.8]
+SES Low 4.3a [3.7, 4.9] 12.72 ** 1.1 [0.9–1.4] 2.4 [1.9, 3.1] 6.90* 1.5 [1.0–2.4] 6.3 [5.4, 7.4] 7.67* 1.1 [0.9–1.4]
+Average 3.7 [3.1, 4.2] 1.6 [1.1, 2.2] 5.8 [4.9, 6.9]
+High 2.9b [2.3, 3.4] 0.7 [0.6–0.9] 1.5 [1.1, 2.1] 1.0 [0.6–1.5] 4.4 [3.6, 5.4] 0.8 [0.6–1.0]
+Region in the
+United States
+Northeast 2.8a [2.0, 3.7] 9.66 * 1.7 [1.0, 2.9] 11.08* 3.9 [2.7, 5.5] 8.12*
+Midwest 3.8 [3.0, 4.8] 1.3 [0.9–1.9] 1.2 [0.7, 2.1] 0.8 [0.3–1.6] 6.6 [5.2, 8.4] 1.7 [1.1–2.6]
+South 4.5b [3.8, 5.2] 1.6 [1.1–2.2] 2.4 [1.8, 3.3] 1.4 [0.8–2.7] 6.6 [5.5, 7.9] 1.7 [1.1–2.5]
+West 4.5 [3.6, 5.5] 1.6 [1.1–2.3] 3.2 [2.3, 4.5] 2.0 [1.1–3.7] 5.8 [4.6, 7.4] 1.1 [0.8–1.5]
+Residential area size Large city (300K) 4.5b [3.7, 5.3] 12.08 * 1.7 [1.2, 2.6] 6.7 7.4 [6.1, 8.9] 12.70*
+Suburbs of large city 3.3 [2.6, 4.0] 0.7 [0.5–0.9] 1.4 [0.9, 2.2] 0.8 [0.4–1.5] 5.2 [4.1, 6.6] 0.7 [0.5–1.0]
+Small city (100K–300K) 3.9 [3.1, 4.8] 0.8 [0.6–1.1] 2.2 [1.5, 3.3] 1.3 [0.7–2.2] 5.7 [4.4, 7.3] 0.8 [0.6–1.1]
+Town (20K–100K) 3.4 [2.5, 4.5] 0.7 [0.5–1.0] 2.1 [1.3, 3.4] 1.2 [0.6–2.2] 4.9 [3.5, 6.8] 0.7 [0.5–1.0]
+Small town (2.5K–20K) 3.8 [3.1, 4.6] 0.8 [0.6–1.0] 2.5 [1.8, 3.5] 1.4 [0.8–2.4] 5.1 [4.0, 6.4] 0.7 [0.5–1.0]
+Rural (<2.5K) 2.6a [1.9, 3.5] 0.5 [0.4–0.8] 1.3 [0.7, 2.3] 0.7 [0.4–1.5] 4.1 [2.9, 5.8] 0.6 [0.4–0.9]
+Family structure Two biological or
+adopted parents
+2.3a [2.0, 2.6] 130.47 *** 1.4 [1.1, 1.8] 50.03*** 3.3 [2.8, 3.9] 99.25***
+Parent þ stepparent 5.9b [4.5, 7.5] 2.5 [1.9–3.3] 3.0 [1.9, 4.9] 2.2 [1.3–3.7] 8.8 [6.7, 11.6] 2.5 [1.8–3.5]
+Single parent 5.1b [4.4, 5.8] 2.2 [1.8–2.7] 1.8 [1.3, 2.6] 1.3 [0.9–2.0] 8.5 [7.3, 9.9] 2.5 [1.9–3.1]
+Other adult 9.5c [7.2, 12.2] 4.1 [3.0–5.5] 7.1 [4.6, 10.9] 4.9 [3.0–8.2] 11.9 [8.7, 16.1] 3.3 [2.3–4.8]
+Parent employment
+status
+Unemployed 3.3 [2.1, 4.7] 0.41 0.8 [0.6–1.2] 1.6 [0.8, 3.3] 0.13 0.8 [0.4–1.9] 5.0 [3.3, 7.6] 0.24 0.9 [0.6–1.4]
+Employed 3.7 [3.3, 4.0] 1.9 [1.6, 2.2] 5.6 [5.0, 6.2]
+Note.* p < .05. **p < .01. ***p < .001.Relative risk¼ effect size; SES¼ socioeconomic status. Values with different superscripts are significantly different atp < .05 (a is significantly different from b and c; b is significantly
+different from a and c; c is significantly different from a and b). Values in bold mark the reference group for the relative risk scores.
+6
+and maltreatment (Mohler-Kuo et al., 2014; Pe´rez-Fuentes
+et al., 2013; Singh et al., 2014). Though the overall rates,
+5.6% for girls and 1.9% for boys, 3.9% in total, may appear
+low in the context of other general population surveys, it needs
+to be remembered that most of the children in this sample have
+not completed childhood and particularly, the high-risk stage of
+later adolescence. A previous report based on just the 17-year-
+olds from these three samples combined (Finkelhor et al., 2014)
+showed lifetime rates of 26.6% for girls and 5.1% for boys,
+more typical of adult retrospective samples of those who had
+completed childhood.
+One important conclusion from the analyses in this study is
+that the majority of offenses are at the hands of other juveniles
+(76.7% for males and 70.1% for females). This is far higher
+than the juvenile proportion that appears in most police or child
+protective system samples (Finkelhor, Ormrod, & Chaffin,
+2009). Since many people assume that the term “child sexual
+abuse” implies an adult offender, it is essential to stress how
+much of the child sexual victimization problem stems from
+other juveniles, particularly acquaintances. This is the basis for
+our recommendation to refer to the problem as “child sexual
+abuse and assault” (CSAA), to refute the wrongful perception
+Table 2.Age at Earliest Sexual Abuse and Assault.
+Weighted % [95% CI]
+All Males Females Adult perpetrator Peer perpetrator
+Age at earliest sexual abuse 17.2 [13.9, 21.0] 28.2 [20.5, 37.4] 13.4 [10.0, 17.7] 22.8 [15.9, 31.4] 15.0 [11.4, 19.5]
+0–5
+6–9 14.1 [11.1, 17.7] 18.8 [12.4, 27.3] 12.5 [9.2, 16.6] 17.9 [11.8, 26.0] 12.5 [9.2, 16.8]
+10–13 25.4 [21.4, 29.6] 25.6 [18.2, 34.7] 25.2 [20.7, 30.3] 28.5 [20.9, 37.4] 23.1 [18.7, 28.2]
+14–17 43.4 [38.8, 48.1] 27.4 [19.7, 36.5] 49.0 [43.52, 54.4] 30.9 [23.0, 40.0] 49.4 [43.8, 55.0]
+M 9.59 11.78 10.20 11.65
+SD 4.54 4.23 4.51 4.33
+t (Cohen’sd) /C0 4.74*** (/C0 0.45) 3.13** (0.30)
+Note. N ¼ 506. *p < .05, **p < .01, ***p < .001. Values in bold are significantly different atp < .05.
+Table 3.Features of the Abuse.
+Variable
+All Males Females
+Weighted % [95% CI] Weighted % [95% CI] Weighted % [95% CI] w2
+Location Inside/near house 28.3 [24.3, 32.6] 30.6 [23.2, 39.2] 27.2 [22.8, 32.1] 0.97
+School or daycare/after-school 11.1 [8.6, 14.5] 12.1 [7.5, 19.0] 10.9 [8.0, 14.6]
+Somewhere else 53.8 [49.0, 58.2] 51.6 [42.9, 60.2] 54.7 [49.5, 59.9]
+Not sure 6.8 [4.7, 9.5] 5.6 [2.8, 11.2] 7.2 [4.9, 10.4]
+Penetration 15.0 [11.7, 18.8] 8.3 [4.4, 15.0] 17.4 [13.5, 22.0] 5.61
+Fear level Very afraid 37.5 [33.0, 41.9] 23.9 [17.0, 32.5] 46.0 [40.7, 51.4] 42.58***
+Little afraid 35.7 [31.4, 40.2] 33.6 [25.6, 42.8] 39.9 [34.7, 45.3]
+Not afraid 19.8 [16.4, 23.8] 42.5 [33.8, 51.2] 14.1 [10.8, 18.3]
+Reported to an adult 43.9 [39.5, 48.3] 15.6 [6.9, 31.8] 34.5 [27.7, 42.1] 4.45*
+Police 19.1 [15.6, 22.2] 9.7 [3.4, 24.5] 8.5 [5.2, 13.8] 0.23
+Teacher 21.8 [18.2, 25.8] 9.7 [3.4, 24.5] 11.6 [7.5, 17.4] 0.29
+Parent* 31.0 [25.9, 36.5] 15.6 [6.9, 31.8] 31.7 [25.1, 39.2] 3.63
+Miss school 9.7 [6.6, 13.8] 5.1 [2.0, 12.5] 11.2 [7.7, 16.1] 2.78
+Injury Yes 9.7 [7.3, 13.0] 9.9 [5.8, 16.5] 9.4 [6.7, 13.0] 0.41
+Medical treatment Yes 11.5 [8.3, 16.0] 13.3 [7.4, 22.8] 11.1 [7.6, 15.9] 0.58
+Note. N ¼ 506. *p < .05, **p < .01, ***p < .001. Due to an option to skip a question or report don’t know/not sure, answers that do not sum up to 100%.
+* Reporting to parents was tested only among children aged 10–17 (N ¼ 312).
+0.9
+27.4
+18.8
+25.6
+27.4
+0.3
+13.1 12.5
+25.2
+49
+0-1 2-5 6-9 10-13 14-17
+)%(esubalauxesfosetaR
+Age at onset
+Male Female
+Figure 1.Rates of sexual abuse by victims’ age and gender.
+Gewirtz-Meydan and Finkelhor 7
+that children are only sexually assaulted by adults, and to
+include offenses conducted by juvenile offenders and particu-
+larly peer offenders. In the present study, we found peers rep-
+resent a markedly larger proportion of the perpetrators. This
+finding corresponds with previous studies conducted in the
+United States (Young et al., 2009), the UK (Radford et al.,
+2013), and in Nordic countries (Kloppen et al., 2016) and has
+strong implications for prevention and treatment. The school
+context can be an ideal location to initiate prevention efforts of
+peer-on-peer sexual victimization. Schools should employ sex-
+ual education programs, which also address information about
+sexual offences between peers and stress the importance of
+disclose (Allnock & Atkinson, 2019). Prevention programs can
+also educate youth on the characteristics and warning signs of
+dating violence and describe positive and normal relationship
+behaviors. This is especially important as peer groups set pow-
+erful norms that influence the ability and willingness of chil-
+dren to report sexual offences (Allnock & Atkinson, 2019).
+A second important finding is the differences in the victi-
+mization of boys and girls. Among boys, there was a mix of
+both male and female perpetrators, with female offenders com-
+prising 54.4% of their perpetrators overall and 61.0% of the
+acquaintance perpetrators. Almost half of the boys reported
+being abused by males, and a little more than 10% of girls
+r e p o r t e db e i n ga b u s e db yaf emale. The finding of female
+offending against boys is consistent with other surveys con-
+ducted in the United States (e.g., Dube et al., 2005; Ybarra &
+Mitchell, 2013) and U.S. Federal data (Stemple, Flores, &
+Meyer, 2017) indicating female perpetration is not rare. This
+finding underscores the complexity of boys’ experience facing
+both the stigma of homosexual behavior in episodes with male
+perpetrators and the lack of recognition that boys can be victi-
+mized at the hands of females. Dominant masculinity ideals of
+strength and control and the stigma of homosexuality can delay
+the disclosure of the abuse for years or even decades (Easton
+et al., 2014) and stress the need for a suited therapeutic
+approach and recovery journey (Forde & Duvvury, 2017). In
+the present study, we found boys are reportedly having a high
+rate of being sexually victimized by an acquaintance and espe-
+cially another juvenile (rather than a boyfriend/girlfriend or an
+acquaintance adult) and experience higher rates of same-sex
+perpetration than girls. Same-sex peer sexual victimization
+among boys can possibly be explained by homophobic teasing
+among boys during early adolescence, which turns into sexual
+abuse or harassment in more advanced stages of adolescence
+(Espelage, Basile, De La Rue, & Hamburger, 2015). While
+boys’ victimization is highest in early childhood, girls’ victi-
+mization is at similarly high rates in early adolescence and then
+increases significantly during later adolescence. It is possible
+Table 4.Level of Fear by Penetration, Adult Versus Peer and Female Versus Male Perpetrator.
+Weighted % [95% CI]
+Level of Fear With Penetration No Penetration Adult Perpetrator Peer Perpetrator Female Perpetrator Male Perpetrator
+Very afraid 57.4 [44.1, 69.7] 33.0 [27.9, 38.6] 58.7 [49.6, 67.3] 31.7 [26.7, 37.1] 18.2 [11.4, 27.5] 45.1 [39.7, 50.5]
+Little afraid 27.9 [17.5, 41.0] 41.0 [35.5, 46.6] 29.4 [21.8, 38.3] 40.7 [35.3, 46.3] 31.3 [22.6, 41.5] 39.8 [34.7, 45.2]
+Not afraid 9.8 [0.1, 20.9] 25.1 [20.5, 30.3] 7.1 [0.4, 13.5] 25.8 [21.2, 30.1] 47.5 [37.4, 57.7] 12.8 [9.5, 16.9]
+w2 221.25*** 38.12*** 60.86***
+Note. N ¼ 506. *p < .05. **p < .01. ***p < .001. Values in bold are significantly different atp < .05. Due to an option to skip a question or report don’t know/not
+sure, answers that do not sum up to 100%.
+Table 5.Identity of the Abuser by Relationship.
+Variable
+Weighted % [95% CI]
+Male Victims
+(N ¼ 145)
+Female Victims
+(N ¼ 361)
+Family 20.7 13.6
+Adult 8.6 [4.4,15.6] 9.4 [6.5, 13.1]
+Juvenile 12.1 [7.0, 19.7] 4.2 [2.4, 7.1]
+Acquaintance 65.5 79.1
+Adult 6.9 [3.2, 13.5] 15.4 [11.7, 19.8]
+Juvenile BF/GF 9.5 [5.0, 16.7] 19.6 [15.5, 24.4]
+Juvenile other 49.1 [39.8, 58.5] 44.1 [38.7, 49.6]
+Stranger and other 13.8 7.2
+Adult 5.2 [2.1, 11.3] 4.8 [2.8, 7.8]
+Juvenile 6.0 [2.6, 12.4] 2.1 [0.9, 4.4]
+Unspecified 2.6 [0.6, 7.9] 0.3 [0.0, 1.9]
+Note.B F¼ boyfriend; GF¼ girlfriend.
+Table 6.Same-Sex Perpetration.
+Weighted % [95% CI]
+Male (N ¼ 145) Female ( N ¼ 361)
+% Same-Sex
+Perpetrators [CI]
+% Same-Sex
+Perpetrators [CI]
+Total 45.6 11.6
+Family 66.7 [44.7, 83.6] 20.0 [10.1, 35.1]
+Adult 100 [65.5, 100] 16.1 [7.1, 32.6]
+Juvenile 42.9 [18.8, 70.4] 26.7 [10.1, 52.0]
+Acquaintance 39.0 [28.3, 50.8] 10.3 [7.0, 14.8]
+BF/GF 0.0 [0.0, 32.1] 0.0 [0.0, 6.6]
+Adult 37.5 [10.2, 74.1] 11.8 [5.5, 23.4]
+Juvenile 39.1 [28.5, 50.9] 10.0 [6.6, 14.7]
+Stranger 46.2 [20.4, 73.4] 9.1 [1.6, 30.6]
+Adult 50 [14.0, 86.1] 0.0 [0.0, 19.4]
+Juvenile 42.9 [11.8, 79.8] 33.3 [9.7, 70.0]
+Note.B F¼ boyfriend; GF¼ girlfriend.
+8 Child Maltreatment XX(X)
+these patterns are explained mostly by sexual violence perpe-
+trated in the teen dating context (in the present study, girls were
+2 times more likely to report abuse by their romantic partner:
+boyfriend or girlfriend).
+A third important finding from the study is that only a minor-
+ity (37.5%) of CSAA induced high levels of fear. Low levels of
+fear are more prevalent in peer victimization, female perpetra-
+tors, and when penetration occurs. Low levels of fear can be
+reexplained by the low amount of CSA cases in the study that
+includes physical injury, harm and required medication treat-
+ment. This finding is important as studies show many of the
+cases of CSA are by the hand of peer perpetrators (Finkelhor
+et al., 2014; Kloppen et al., 2016; Radford et al., 2013). Adding
+to this, previous studies have found that the complexity of CSA
+and intense fear during the abuse are associated with increased
+odds for mental health problems (Boroughs et al., 2015). In
+addition, the present study found female survivors felt signifi-
+cantly more fear than male survivors during the abuse. Gender
+differences in the level of fear during the abuse can also reflect
+the wish of boys to try and live up to the normative gender roles
+and masculinity ideals and avoid stigmatization (Easton et al.,
+2014; O’Leary, Easton, & Gould, 2015).
+The findings about the level of fear underline that sexual
+victimization is in many cases an offense that often does not
+occur through physical force but rather by the usage of pressure,
+surprise, and manipulation. This can sometimes contribute to
+guilt, self-blame, and failure to report when victims fail to see
+their encounters as meeting an imagined stereotype (Briere &
+Elliott, 1994). These findings also have implications for treat-
+ment, as sexually abused children are primarily conceptualized
+as suffering from a form of PTSD, whose etiology is thought to
+result from a sense of overwhelming fear and threat to bodily
+integrity (American Psychiatric Association, 2000). In fact, the
+literature suggests that a considerable portion of the harm of
+sexual abuse stems from shame, stigma, and inappropriate sex-
+ual socialization (Finkelhor & Browne, 1985; Kennedy & Prock,
+2018; Mckenzie & Botts, 2018). This should discourage auto-
+matic inferences that episodes with less fear, such as peer perpe-
+trator or nonpenetrative episodes, are less harmful.
+Finally, the findings point to the continuing barriers for
+reporting episodes of victimization. Among the 10–17 years
+age-group, only 31.0% of the episodes were reported to parents,
+and only 33.7% were reported to other adults. Approximately
+one in five (19.1%) abuse cases were reported to the police. The
+literature is full of findings of the burdens children face in the
+wake of disclosures of sexual abuse and assault (Alaggia et al.,
+2017; Easton et al., 2014; Morrison, Bruce, & Wilson, 2018;
+Sivagurunathan, Orchard, MacDermid, & Evans, 2019). In a
+previous analysis, we found evidence that disclosure to author-
+ities has increased over time (Finkelhor, Ormrod, Turner, &
+Hamby, 2011). However, there is much room to improve, sug-
+gesting the need for more making child protection and police
+involvement more child-friendly and providing education and
+anticipatory guidance from educators and health professionals,
+encouraging children to feel confident that they will receive a
+supportive response if they disclose.
+Although this study has many s trengths, including its
+nationally representative sample, it is important to be aware
+of its limitations. There were families in the sample frame
+who could not be reached at home or who refused cooperation
+for themselves or their children, and these may be families in
+which children have discrepant levels of exposure to violence
+or sexual abuse incidents compared with the cooperating fam-
+ilies. Also, while it is highly unlikely that the same participant
+was recruited in more than one wave, given the number of
+children in the United States and the size of the waves, it is
+still a possibility. A few repeat participants cannot affect the
+results that are reported in this article but they can violate
+statistical assumptions of independence of observations.
+Approximately half of the interviews were with children
+themselves (10–17), while theother half was with a caregiver
+(usually a parent) on behalf of the child (0–9). Parents who
+reported on behalf of their children might not have disclosed
+all incidents for various reasons (e.g., they were not aware of
+an abuse that happened, they wanted to be portrayed as good
+and protective parents, or the abuse was by family members
+[or even themselves] whom they are trying to protect or
+feared). This could affect the relatively lower rates for abuse
+among younger children. Children may also fail to disclose all
+incidents for various reasons such as the fear of being blamed
+for the abuse, shame, guilt, or fear of the perpetrator. These
+challenges were addressed by telling the youth to make sure
+they are completing the interview in a private and safe place,
+that if they no longer feel safe they can stop the interview and
+resume later, and that most questions were yes/no which lim-
+its how much someone listening in can determine what’s
+being asked. Some incidents, especially over a longer time
+span, may have been forgotten or may have occurred before
+the memory capacity of victims was well formed, although
+given that the data are about childhood and from children this
+is less of a limitation than in adult retrospective samples.
+Also, while we have detailed information on the exact identity
+of the perpetrator (e.g., brother, girlfriend), these were col-
+lapsed into broader variables dueto statistical reasons. Details
+are only provided on the most recent CSAA episode for each
+victim. Although cases of multiple sexual abuse are not com-
+mon in the NatSCEV data set, it may have changed the results
+somewhat if all episodes were included. Finally, while the
+present study provides a detailed picture of children’s sexual
+abuse incident, further examination of this data is required.
+Further analysis from these data will examine how the spe-
+cific characteristics of the abuse impact children’s mental
+health and self-concept. In addition, build upon these identi-
+fied characteristics of the abuse, we sought to create clusters
+of children who experienced CSA that will assist in the exam-
+ination and treatment of survivors.
+Authors’ Note
+What is known on this topic: Children and youth are exposed to sexual
+abuse and assault in varied and extensive ways
+The study provides health-care professionals, policy makers, and
+parents with a detailed profile on child sexual abuse such as the
+Gewirtz-Meydan and Finkelhor 9
+identity and gender of the perpetrator, location where the offense
+occurred, and other features as child’s level of fear, penetration
+attempts, injury, medical treatment, and school absence.
+The total amount of federal funding involved is US$2,848,809. For
+the purposes of compliance with §507 of Pub. L. No. 104-208 (the
+Stevens Amendment), readers are advised that 100% of the funds for
+this program are derived from federal sources.
+Declaration of Conflicting Interests
+The author(s) declared no potential conflicts of interest with respect to
+the research, authorship, and/or publication of this article.
+Funding
+The author(s) disclosed receipt of the following financial support for
+the research, authorship, and/or publication of this article: This project
+was supported by Grants 2006-JW-BX-0003 and 2009-JW-BX-0018
+from the Office of Juvenile Justice and Delinquency Prevention,
+Office of Justice Programs, and U.S. Department of Justice.
+ORCID iD
+Ateret Gewirtz-Meydan https://orcid.org/0000-0001-8221-9425
+References
+Abajobir, A. A., Kisely, S., Maravilla, J. C., Williams, G., & Najman,
+J. M. (2017). Gender differences in the association between child-
+hood sexual abuse and risky sexual behaviours: A systematic
+review and meta-analysis.Child Abuse & Neglect, 63, 249–260.
+doi:10.1016/j.chiabu.2016.11.023
+Agyapong, V. I. O., Juha´s, M., Ritchie, A., Ogunsina, O., Ambrosano,
+L., & Corbett, S. (2017). Prevalence rate and demographic and
+clinical correlates of child sexual abuse among new psychiatric
+outpatients in a city in Northern Alberta.Journal of Child Sexual
+Abuse, 26, 442–452. doi:10.1080/10538712.2017.1282573
+Alaggia, R., Collin-Ve´zina, D., & Lateef, R. (2017). Facilitators and
+barriers to child sexual abuse (CSA) disclosures: A research update
+(2000–2016). Trauma, Violence, & Abuse, 20, 1–24. doi:10.1177/
+1524838017697312
+Allnock, D., & Atkinson, R. (2019). “Snitches get stitches”: School-
+specific barriers to victim disclosure and peer reporting of sexual
+harm committed by young people in school contexts.Child Abuse
+and Neglect, 89, 7–17. doi:10.1016/j.chiabu.2018.12.025
+American Psychiatric Association. (2000).Diagnostic and statistical
+manual of mental disorders, fourth edition, text revision (DSM-IV-
+TR). Washington, DC: Author.
+Aydin, B., Akbas, S., Turla, A., Dundar, C., Yuce, M., & Karabekir-
+oglu, K. (2015). Child sexual abuse in Turkey: An analysis of 1002
+cases. Journal of Forensic Sciences, 60, 61–65. doi:10.1111/1556-
+4029.12566
+Bailey, C., Powell, M., & Brubacher, S. (2017). Reporting rates of
+child sexual abuse in indigenous communities in two Australian
+jurisdictions. Child Abuse & Neglect, 68, 74–80. doi:10.1016/j.
+chiabu.2017.03.019
+Barth, J., Bermetz, L., Heim, E., Trelle, S., & Tonia, T. (2013). The
+current prevalence of child sexual abuse worldwide: A systematic
+review and meta-analysis.International Journal of Public Health,
+58, 469–483. doi:10.1007/s00038-012-0426-1
+Beitchman, J. H., Zucker, K. J., Hood, J. E., DaCosta, G. A., Akman,
+D., & Cassavia, E. (2002). A review of the long-term effects of
+child sexual abuse.Child Abuse & Neglect, 16, 101–118. doi:10.
+1016/0145-2134(92)90011-f
+Boroughs, M. S., Valentine, S. E., Ironson, G. H., Shipherd, J. C.,
+Safren, S. A., Taylor, S. W.,... O’Cleirigh, C. (2015). Complexity
+of childhood sexual abuse: Predictors of current post-traumatic
+stress disorder, mood disorders, substance use, and sexual risk
+behavior among adult men who have sex with men.Archives of
+Sexual Behavior, 44, 1891–1902. doi:10.1007/s10508-015-0546-9
+Briere, J., & Elliott, D. M. (2003). Prevalence and psychological
+sequelae of self-reported childhood physical and sexual abuse in
+a general population sample of men and women.Child Abuse &
+Neglect, 27, 1205–1222. doi:10.1016/j.chiabu.2003.09.008
+Briere, J. N., & Elliott, D. M. (1994). Immediate and long-term
+impacts of child sexual abuse.The Future of Children, 4, 54–69.
+doi:10.2307/1602523
+Campbell, R., Dworkin, E., & Cabral, G. (2009). An ecological model
+of the impact of sexual assault on women’s mental health.Trauma,
+Violence, and Abuse, 10, 225–246. doi:10.1177/1524838009334456
+Coles, J., Lee, A., Taft, A., Mazza, D., & Loxton, D. (2015). Child-
+hood sexual abuse and its association with adult physical and men-
+tal health: Results from a national cohort of young Australian
+women. Journal of Interpersonal Violence, 30, 1929–1944. doi:
+10.1177/0886260514555270
+Daigneault, I., Ve´zina-Gagnon, P., Bourgeois, C., Esposito, T., &
+He´bert, M. (2017). Physical and mental health of children with
+substantiated sexual abuse: Gender comparisons from a matched-
+control cohort study.Child Abuse & Neglect, 66, 155–165. doi:10.
+1016/j.chiabu.2017.02.038
+Dube, S. R., Anda, R. F., Whitfield, C. L., Brown, D. W., Felitti, V. J.,
+Dong, M., ... Giles, W. H. (2005). Long-term consequences of
+childhood sexual abuse by gender of victim.American Journal of
+Preventive Medicine, 28, 430–438. doi:10.1016/J.AMEPRE.2005.
+01.015
+Dunlop, B. W., Hill, E., Johnson, B. N., Klein, D. N., Gelenberg, A. J.,
+Rothbaum, B. O., ... Kocsis, J. H. (2015). Mediators of sexual
+functioning and marital quality in chronically depressed adults
+with and without a history of childhood sexual abuse.The Journal
+of Sexual Medicine, 12, 813–823. doi:10.1111/jsm.12727
+Easton, S. D., Coohey, C, O’leary, P., Zhang, Y., & Hua, L. (2011).
+The effect of childhood sexual abuse on psychosexual functioning
+during adulthood.Journal of Family Violence, 26, 41–50. doi:10.
+1007/s10896-010-9340-6
+Easton, S. D., Saltzman, L. Y., & Willis, D. G. (2014). “Would you tell
+under circumstances like that?”: Barriers to disclosure of child
+sexual abuse for men. Psychology of Men & Masculinity, 15,
+460–469. doi:10.1037/a0034223
+Edgardh, K. (2000). Prevalence and characteristics of sexual abuse in a
+national sample of Swedish seventeen-year-old boys and girls.Acta
+Paediatrica, 89, 310–319. doi:10.1080/080352500750028456
+Espelage, D. L., Basile, K. C., De La Rue, L., & Hamburger, M. E.
+(2015). Longitudinal associations among bullying, homophobic
+teasing, and sexual violence perpetration among middle school
+students. Journal of Interpersonal Violence, 30, 2541–2561. doi:
+10.1177/0886260514553113
+10 Child Maltreatment XX(X)
+Fanslow, J. L., Robinson, E. M., Crengle, S., & Perese, L. (2007).
+Prevalence of child sexual abuse reported by a cross-sectional
+sample of New Zealand women. Child Abuse & Neglect, 31,
+935–945. doi:10.1016/j.chiabu.2007.02.009
+Finkelhor, D., & Browne, A. (1985). The traumatic impact of child
+sexual abuse: A conceptualization.American Journal of Orthop-
+sychiatry, 55, 530–541. doi:10.1111/j.1939-0025.1985.tb02703.x
+Finkelhor, D., Hamby, S. L., Ormrod, R., & Turner, H. (2005). The
+Juvenile Victimization Questionnaire: Reliability, validity, and
+national norms. Child Abuse & Neglect, 29, 383–412. doi:10.
+1016/j.chiabu.2004.11.001
+Finkelhor, D., Hotaling, G., & Lewis, I. A. (1990). Sexual abuse in a
+national survey of adults men and women: Prevalence, character-
+istics, and risk factors.Child Abuse & Neglect, 14, 19–28.
+Finkelhor, D., Hotaling, G. T., Lewis, I. A., & Smith, C. (1989).
+Sexual abuse and its relationship to later sexual satisfaction, mar-
+ital status, religion and attitues.Journal of Interpersonal Violence,
+4, 379–399. doi:10.1177/088626089004004001
+Finkelhor, D., Ormrod, R., & Chaffin, M. (2009). Juveniles who com-
+mit sex offenses against minors. Retrieved from http://scholars.
+unh.edu/ccrc
+Finkelhor, D., Ormrod, R., Turner, H., & Hamby, S. (2011). School,
+police, and medical authority involvement with children who have
+experienced victimization. Archives of Pediatrics & Adolescent
+Medicine, 165, 9–15. doi:10.1001/archpediatrics.2010.240
+Finkelhor, D., Ormrod, R. K., Turner, H. A., & Hamby, S. L. (2005).
+Measuring poly-victimization u sing the Juvenile Victimization
+Questionnaire. Child Abuse & Neglect, 29, 1297–1312. doi:10.
+1016/j.chiabu.2005.06.005
+Finkelhor, D., Shattuck, A., Turner, H. A., & Hamby, S. L. (2014).
+The lifetime prevalence of child sexual abuse and sexual assault
+assessed in late adolescence. Journal of Adolescent Health, 55,
+329–333. doi:10.1016/j.jadohealth.2013.12.026
+Finkelhor, D., Turner, H. A., Ormrod, R., & Hamby, S. L. (2009).
+Violence, abuse, and crime exposure in a national sample of chil-
+dren and youth. Pediatrics, 124, 1411–1423. doi:10.1542/peds.
+2009-0467
+Finkelhor, D., Turner, H. A., Shattuck, A., & Hamby, S. L. (2013).
+Violence, crime, and abuse exposure in a national sample of chil-
+dren and youth. JAMA Pediatrics, 167, 614–621. doi:10.1001/
+jamapediatrics.2013.42
+F i n k e l h o r ,D . ,T u r n e r ,H .A . ,S h a t t u c k ,A . ,&H a m b y ,S .L .( 2 0 1 5 ) .
+Prevalence of childhood exposure to violence, crime, and abuse.
+JAMA Pediatrics , 169, 746–754. doi:10.1001/jamapediatrics.
+2015.0676
+Forde, C., & Duvvury, N. (2017). Sexual violence, masculinity, and
+the journey of recovery.Psychology of Men and Masculinity, 18,
+301–310. doi:10.1037/men0000054
+H a m b y ,S .L . ,F i n k e l h o r ,D . ,O r m r o d ,R . ,&T u r n e r ,H .( 2 0 0 4 ) .The
+Juvenile Victimization Questionnaire (JVQ): Administration and
+Scoring Manual. Durham, NH: Crimes against Children Research
+Center. Retrieved from http://w ww.unh.edu/ccrc/pdf/CV55_
+2004.pdf
+Kennedy, A. C., & Prock, K. A. (2018). “I still feel like I am not
+normal”: A review of the role of stigma and stigmatization among
+female survivors of child sexual abuse, sexual assault, and intimate
+partner violence.Trauma, Violence, and Abuse, 19, 512–527. doi:
+10.1177/1524838016673601
+Kia-Keating, M., Grossman, F. K., Sorsoli, L., & Epstein, M. (2005).
+Containing and resisting masculinity: Narratives of renegotiation
+among resilient male survivors of childhood sexual abuse.Psy-
+chology of Men and Masculinity, 6, 169–185. doi:10.1037/1524-
+9220.6.3.169
+Kloppen, K., Haugland, S., Svedin, C. G., Mæhle, M., & Breivik, K.
+(2016). Prevalence of child sexual abuse in the Nordic countries: A
+literature review. Journal of Child Sexual Abuse, 25, 37–55. doi:
+10.1080/10538712.2015.1108944
+Krahe´, B., & Berger, A. (2017). Gendered pathways from child sexual
+abuse to sexual aggression victimization and perpetration in ado-
+lescence and young adulthood. Child Abuse and Neglect, 63,
+261–272. doi:10.1016/j.chiabu.2016.10.004
+Langeland, W., Smit, J. H., Merckelbach, H., de Vries, G., Hoogen-
+doorn, A. W., & Draijer, N. (2015). Inconsistent retrospective self-
+reports of childhood sexual abuse and their correlates in the general
+population. Social Psychiatry and Psychiatric Epidemiology, 50,
+603–612. doi:10.1007/s00127-014-0986-x
+Mckenzie, K., & Botts, T. (2018). Evaluating shame; A comparative
+look at sexual and physical abuse.Kentucky Journal of Under-
+graduate Scholarship , 2, 73–83. Retrieved from https://encom
+pass.eku.edu/kjus
+Merrick, M. T., Basile, K. C., Zhang, X., Smith, S. G., & Kresnow, M.
+J. (2018). Characterizing sexual violence victimization in youth:
+2012 national intimate partner and sexual violence survey.Amer-
+ican Journal of Preventive Medicine, 54, 596–599. doi:10.1016/j.
+amepre.2018.01.014
+Mohler-Kuo, M., Landolt, M. A., Maier, T., Meidert, U., Scho¨nbu-
+cher, V., & Schnyder, U. (2014). Child sexual abuse revisited: A
+population-based cross-sectional study among Swiss adolescents.
+Journal of Adolescent Health, 54, 304–311. doi:10.1016/j.jado-
+health.2013.08.020
+Morrison, S. E., Bruce, C., & Wilson, S. (2018). Children’s disclosure
+of sexual abuse: A systematic re view of qualitative research
+exploring barriers and facilitators.Journal of Child Sexual Abuse,
+27, 176–194. doi:10.1080/10538712.2018.1425943
+Mossige, S., & Abrahamsen, S. (2007). National reports: Sexual abuse
+in Norway. In S. Mossige, M. Ainsaar, & (Eds.),The Baltic Sea
+regional study on adolescents’ sexuality(pp. 93–111). Oslo, Nor-
+way: Norwegian Social Research (NOVA).
+Murray, L. K., Nguyen, A., & Cohen, J. A. (2014). Child sexual abuse.
+Child and Adolescent Psychiatric Clinics of North America, 23,
+321–337. doi:10.1016/j.chc.2014.01.003
+Najman, J. M., Dunne, M. P., Purdie, D. M., Boyle, F. M., & Coxeter,
+P. D. (2005). Sexual abuse in childhood and sexual dysfunction in
+adulthood: An Australian population-based study.Archives of Sex-
+ual Behavior, 34, 517–526. doi:10.1007/s10508-005-6277-6
+O’Leary, P., Easton, S., & Gould, N. (2015). The effect of child
+sexual abuse on men: Toward a male sensitive measure.Article
+in Journal of Interpersonal Violence, 32, 423–445. doi:10.1177/
+0886260515586362
+O’Leary, P. J., & Barber, J. (2008). Gender differences in silencing
+following childhood sexual abuse.Journal of Child Sexual Abuse,
+17, 133–143. doi:10.1080/10538710801916416
+Gewirtz-Meydan and Finkelhor 11
+Ozer, E. J., Best, S. R., Lipsey, T. L., & Weiss, D. S. (2003). Predictors
+of posttraumatic stress disorder and symptoms in adults: A meta-
+analysis. Psychological Bulletin , 129, 52–73. Retrieved from
+http://psycnet.apa.org/fulltext/2002-11509-005.pdf
+Pereda, N., Guilera, G., Forns, M., & Go´mez-Benito, J. (2009). The
+prevalence of child sexual abuse in community and student sam-
+ples: A meta-analysis.Clinical Psychology Review, 29, 328–338.
+doi:10.1016/j.cpr.2009.02.007
+Pe´rez-Fuentes, G., Olfson, M., Villegas, L., Morcillo, C., Wang, S., &
+Blanco, C. (2013). Prevalence and correlates of child sexual abuse:
+A national study. Comprehensive Psychiatry, 54, 16–27. doi:10.
+1016/j.comppsych.2012.05.010
+Priebe, G., & Svedin, C. G. (2009). Prevalence, characteristics, and
+associations of sexual abuse with sociodemographics and consen-
+sual sex in a population-based sample of Swedish adolescents.
+Journal of Child Sexual Abuse, 18, 19–39. doi:10.1080/105387
+10802584635
+Putnam, F. W. (2003). Ten-year research update review: Child
+sexual abuse. Journal of the American Academy of Child and
+Adolescent Psychiatry, 42, 269–278. doi:10.1097/01.CHI.00000
+37029.04952.72
+Radford, L., Corral, S., Bradley, C., & Fisher, H. L. (2013). The pre-
+valence and impact of child maltreatment and other types of victi-
+mization in the UK: Findings f rom a population survey of
+caregivers, children and young people and young adults.Child
+Abuse and Neglect, 37, 801–813. doi:10.1016/j.chiabu.2013.02.004
+Robin, R. W., Chester, B., Rasmussen, J. K., Jaranson, J. M., &
+Goldman, D. (1997). Prevalence, characteristics, and impact of
+childhood sexual abuse in a southwestern American Indian tribe.
+Child Abuse and Neglect , 21, 769–787. doi:10.1016/S0145-
+2134(97)00038-0
+Roesler, T., & McKenzie, N. (1994). Effects of childhood trauma on
+psychological functioning in adults sexually abused as children.
+Journal of Nervous and Mental Disease, 182, 145–150. doi:10.
+1097/00005053-199403000-00003
+Singh, M. M., Parsekar, S. S., & Nair, S. N. (2014). An epidemiolo-
+gical overview of child sexual abuse.Journal of Family Medicine
+and Primary Care, 3, 430–435. doi:10.4103/2249-4863.148139
+Sivagurunathan, M., Orchard, T., MacDermid, J. C., & Evans, M. (2019).
+Barriers and facilitators affecting self-disclosure among male survi-
+vors of child sexual abuse: The service providers’ perspective.Child
+Abuse & Neglect, 88, 455–465. doi:10.1016/j.chiabu.2018.08.015
+Stemple, L., Flores, A., & Meyer, I. H. (2017). Sexual victimization
+perpetrated by women: Federal data reveal surprising prevalence.
+Aggression and Violent Behavior, 34, 302–311. doi:10.1016/j.avb.
+2016.09.007
+Stoltenborgh, M., Van Ijzendoorn, M. H., Euser, E. M., & Bakermans-
+Kranenburg, M. J. (2011). A global perspective on child sexual
+abuse: Meta-analysis of prevalence around the world.Child Mal-
+treatment, 16, 79–101. doi:10.1177/1077559511403920
+Ullman, S. E. (2007). Relationship to perpetrator, disclosure, social reac-
+tions, and PTSD symptoms in child sexual abuse survivors.Journal of
+Child Sexual Abuse, 16, 19–36. doi:10.1300/j070v16n01_02
+Vogeltanz, N. D., Wilsnack, S. C., Harris, T. R., Wilsnack, R. W.,
+Wonderlich, S. A., & Kristjanson, A. F. (1999). Prevalence and
+risk factors for childhood sexual abuse in women: National survey
+findings. Child Abuse and Neglect, 23, 579–592. doi:10.1016/
+S0145-2134(99)00026-5
+Ybarra, M. L., & Mitchell, K. J. (2013). Prevalence rates of male and
+female sexual violence perpetrators in a national sample of ado-
+lescents. JAMA Pediatrics, 167, 1125–1134. doi:10.1001/jamape-
+diatrics.2013.2629
+Young, A. M., Grey, M., & Boyd, C. J. (2009). Adolescents’ experi-
+ences of sexual assault by peers: Prevalence and nature of victimi-
+zation occurring within and outside of school.Journal of Youth and
+Adolescence, 38, 1072–1083. doi:10.1007/s10964-008-9363-y
+12 Child Maltreatment XX(X)

@@ -1,0 +1,3414 @@
+SOURCE: Women's nutrition humanitarian guidance-2024-FINAL-Sept2024.pdf.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+PROGRAMME GUIDANCE TO
+PROTECT THE NUTRITION OF
+WOMEN AND ADOLESCENT GIRLS
+IN HUMANITARIAN SETTINGS
+Acknowledgements
+This publication was prepared by the Nutrition and Child Development Group at UNICEF
+Programme Division in New York.
+Authors: Megan Gayford and Emily Mates.
+Technical reviewers and contributors were members of the Global Nutrition Cluster Maternal
+Nutrition Taskforce: Philip James (Co-chair), Eric Anderson, Diane Ashley, Erin Boyd, Rimu Byadyar,
+Adelaide Challier, Kirrily De Polnay, Maggie Holmesheroan, Loulou Kobeissi, Emily LaRose, Natalie
+Sessions, Casie Tesfai, Mija Ververs and Charity Zvandaziva.
+Bridget Fenn and Tamsin Walters developed an early draft of this guidance document, informed by the
+accompanying Evidence Review.
+Further reviews and contributions were gratefully received from (in alphabetical order):
+Hassan Ali Ahmed, Chloe Angood, Victor Aguayo, Cecile Basquin, Andrew Beckingham, Geraldine
+Bellocq, Annalies Borrel, Anne Celine Delinger, Anteneh Dobamo, Lauren Galvin, Christine Heckman,
+Jasinta Hyachits Achen, Claire Johnson, Robert Johnston, Alinane Kamlongera, Kirsten Lange,
+Rowena Merritt, Victoria Mwemba, Louise Mwrigi, Anu Narayan, Rebecca Olson, Naina Qayyum, Neil
+Raw, Omar Robles, Vilma Tyler and Marjorie Volege.
+We appreciate the input of colleagues who contributed their time to a technical workshop in
+Nairobi, Kenya (in alphabetical order): Rashid Abdulai, Jacinta Achen, Linnet Achieng, Olivia Agutu,
+Ubah Ahmed Farah, Robert Ackatia-Armah, Rosalie Asis, Ladidi Bako-Aiyegbusi, Olayinka Chuku,
+Pradiumna Dahal Grace Gichohi, Rita Juan Demetry, Simon Karanja, James Kingori, Ines Lezama,
+Alina Michalska, John Mukisa, Abdulrahim Mure, Victoria Mwenda, Mercy Ndegwa, Arthur Pagiwa,
+Christiane Rudert, Nulna Salpham, Kanvir Singh, Khalid Tahir, Supa Teferi, Yurika Ueda, Marjorie
+Volege, Jesca Wude Murye, David Yuang Apiu and Charity Zvandaziva.
+The workshop was facilitated by Bridget Fenn and Tamsin Walters.
+Special thanks go to World Food Programme staff, who provided valuable insights and
+contributions throughout the document (in alphabetical order): Diane Ashley, Sara Bernadini,
+Saskia De Pee, Gwenaelle Garnier, Hajra Hafezurrehman, Geraldine Honton, Lynnda Keiss, Britta
+Schumacher and Lindsey Wise.
+Editing and Design: Julia D’Aloisio (editing), Nona Reuter (design)
+UNICEF is grateful for the support received from the Bureau of Humanitarian Assistance, United
+States Agency for International Development, for the development of this Evidence Review.
+Suggested citation: United Nations Children’s Fund. UNICEF Programme Guidance to Protect the
+Nutrition of Women and Adolescent Girls in Humanitarian Settings.
+September 2024
+Photography credits: cover: © UNICEF/UN0627278; page 9: © UNICEF/UNI530157/Elfatih;
+page 11: © UNICEF/UN0756003/Fernandez; page 15: © UNICEF/UN0742513/; page 18: © UNICEF/
+UNI396648/Zehbrauskas; page 20: © UNICEF/UN0791857/Mojtba Moawia Mahmoud; page 30:
+© UNICEF/UN0686647/Abdalrasol; page 38: © UNICEF/UNI518155/Franco.
+2 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Contents
+Acronyms 4
+Introduction and purpose 5
+Background 7
+1. Assess the nutrition situation for pregnant and breastfeeding women and adolescent girls in
+humanitarian settings 8
+Step 1.1: Identify existing nutrition situation analysis and needs assessment processes 9
+Step 1.2: Review secondary data to assess risk 10
+1.2.1 Individual indicators 10
+1.2.2 Household and community indicators 11
+Step 1.3: Analyse and summarize secondary data 13
+Step 1.4: Collect new primary data, if needed and feasible 13
+1.4.1 Quantitative primary data 13
+1.4.2 Primary qualitative data 14
+Step 1.5: Finalize the nutrition situation analysis 15
+2. Nutrition interventions for pregnant and breastfeeding women and adolescent girls in
+humanitarian settings 16
+Intervention 2.1: Nutrition screening 19
+Intervention 2.2: Macronutrient supplementation 21
+Intervention 2.3: Micronutrient supplementation: Iron‑containing supplements and
+other measures to prevent anaemia 22
+Intervention 2.4: Nutrition education and counselling 23
+Intervention 2.5: Nutrition‑responsive social protection: Nutrition‑sensitive social assistance programmes,
+including food assistance and/or transfers (cash or vouchers) 25
+Intervention 2.6: Empowerment and gender‑transformative programming 26
+3. Scenario-based response planning 29
+4. Monitoring and learning 33
+4.1 Monitoring 33
+4.2 Learning 34
+5. Important considerations for programming 35
+5.1 Preparedness 35
+5.2 Advocacy 36
+5.3 Disability inclusion 36
+5.4 Accountability to affected populations 37
+5.5 GBV risk mitigation 37
+Annex 1: Table of most useful guidance sources 38
+Annex 2: Generic advocacy messages for pregnant and breastfeeding women and adolescent girls 39
+Annex 3: Sphere Minimum Standards 40
+Endnotes 41
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 3
+Acronyms
+ANC Antenatal care
+BEP Balanced energy-protein (supplementation)
+BMI Body mass index
+CCC Core Commitments for Children in Humanitarian Action
+ERP Emergency response and preparedness
+GBV Gender-based violence
+GNC Global Nutrition Cluster
+HB Haemoglobin
+HNO Humanitarian Needs Overview
+HRP Humanitarian Response Plan
+IFA Iron and folic acid
+IASC Inter-Agency Standing Committee
+IPC-AMN Integrated Food Security Phase Classification Acute Malnutrition
+MMS Multiple micronutrient supplements
+MUAC Mid-upper arm circumference
+SMART Standardized Monitoring and Assessment of Relief and Transitions (Survey)
+UNIMMAP United Nations International Multiple Micronutrient Antenatal Preparation
+WASH Water, sanitation and hygiene
+WFP World Food Programme
+WHO World Health Organization
+4 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Introduction and purpose
+This guidance has been created for nutrition cluster/sectors, programme staff of UNICEF
+and the World Food Programme (WFP), and other practitioners who are designing and/
+or implementing a nutrition response in humanitarian settings. These nutrition responses
+may include assessments and/or interventions for pregnant and breastfeeding women and
+adolescent girls in humanitarian settings.
+This document is structured by five main This guidance is grounded in three documents:
+questions that practitioners involved in designing a (1) the UNICEF Core Commitments for Children in
+Humanitarian Action 2020,1 which commits UNICEF to
+nutrition response will need to answer.
+the prevention of all forms of undernutrition in pregnant
+1. What is the nutrition situation of pregnant and and breastfeeding women and adolescent girls; (2)
+the UNICEF Programming Guidance on Maternal
+breastfeeding women and adolescent girls in this
+Nutrition,2 which outlines UNICEF’s commitment to
+humanitarian context?
+support a minimum package of preventive interventions
+2. What nutrition interventions protect the for pregnant and breastfeeding women and adolescent
+girls in emergencies; and (3) the WFP Food and Nutrition
+nutritional status of vulnerable women and
+Handbook, which describes nutrition-specific and
+adolescent girls in humanitarian contexts?
+nutrition-sensitive interventions for this population.
+3. Which interventions to prioritize for vulnerable
+This guidance document aligns to WHO’s guiding
+women and adolescent girls based on the specific principle3 that mothers/caregivers and their infants are
+humanitarian context? interdependent. Evidence-informed care that meets
+the needs of both mothers/caregivers and their infants
+4. How to monitor nutrition interventions for is therefore vital, as it is recognized that the health and
+vulnerable pregnant and breastfeeding women and well-being of one is intimately linked to the health and
+adolescent girls? well-being of the other. It is critically important that all
+stakeholders recognize the value of both mother/caregiver
+5. What are other important considerations when and infant as individuals and as an interdependent pair.
+programming for this population of vulnerable
+This guidance is informed by current evidence on the
+women and adolescent girls?
+nutrition of pregnant and breastfeeding women and
+adolescent girls in humanitarian contexts.4,5 While certain
+interventions impact a specific objective, such as anaemia
+BOX 1
+reduction, this guidance presents recommendations
+Defining pregnant and
+of interventions for which evidence exists, and which
+breastfeeding women and
+contribute towards the overall aim of protecting the
+adolescent girls nutritional status of pregnant and breastfeeding
+women and adolescent girls during humanitarian
+Throughout the guidance, the term pregnant and
+situations. This guidance is intended to be a living
+breastfeeding women and adolescent girls will be
+document that will be periodically reviewed. With the
+used unless referring to all women/girls aged 15–49
+scarcity of evidence currently available for ‘what works’ for
+years or only adolescent girls aged 15–19 years.
+this population in humanitarian settings, this guidance also
+Pregnant and breastfeeding women and adolescent advocates for ‘best practices’ that practitioners can adopt in
+girls refers to women and adolescent girls between the interim, until more evidence emerges.
+the period of pregnancy through to two years post‑
+partum, regardless of their choice to breastfeed,
+mixed feed, or not breastfeed.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 5
+
+BOX 1
+Defining pregnant and
+breastfeeding women and
+adolescent girls
+
+Throughout the guidance, the term pregnant and
+breastfeeding women and adolescent girls will be
+used unless referring to all women/girls aged 15–49
+years or only adolescent girls aged 15–19 years.
+
+Pregnant and breastfeeding women and adolescent
+girls refers to women and adolescent girls between
+the period of pregnancy through to two years post‑
+partum, regardless of their choice to breastfeed,
+mixed feed, or not breastfeed.
+6 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Background
+More than 1 billion adolescent girls and women suffer from undernutrition, the majority of
+which stems from deficiencies in essential micronutrients and anaemia,6 but also includes
+underweight and short height. Pregnant and breastfeeding women and adolescent girls are
+at heightened nutritional risk, compared to their non-pregnant and non-breastfeeding peers.
+In addition to the physical toll, the additional energy requirements of pregnancy during the
+second and third trimesters are around 300–390 kcal/day,7,8 and the additional energy costs
+of exclusively breastfeeding an infant under 6 months of age are estimated to be around
+630–650 kcal/day.9 Micronutrient needs also increase during pregnancy and breastfeeding,
+which makes women and adolescent girls especially vulnerable to anaemia during this period.
+Anaemia during pregnancy may lead to greater blood loss during delivery, increased risk of
+post-partum haemorrhage, and maternal mortality.10
+In humanitarian or emergencya settings, this situation It is focused on the specific elements that need to be
+may deteriorate further. Women’s existing nutritional integrated or added to address nutrition during pregnancy
+vulnerabilities often reduce their resilience to shocks. and breastfeeding. The guidance assumes that routine/
+Existing undernutrition can be further exacerbated by the standard crisis assessments and analyses are being
+contextual factors that drive – or result from – humanitarian undertaken to assess the food security situation and inform
+crises, including exposure to violence, disruption of services, geographical targeting and household level approaches.
+livelihoods and support, and increasing inequalities.11 In It then describes the additional or focused approaches
+the context of the current global food and nutrition crisis, to be added for pregnant and breastfeeding women and
+UNICEF estimates that the number of malnourished adolescent girls.
+pregnant and breastfeeding women and adolescent girls
+While it is essential that research continues to inform
+increased by 25 per cent between 2020 (5.5 million) and
+tailored approaches, in the absence of clear evidence,
+2022 (6.9 million) in 12 crisis-hit countries.12
+pregnancy and breastfeeding are considered together in
+While some evidence exists for development settings, this guidance, except in places where there is evidence
+there is currently limited evidence on the nutritional status to separate interventions. There is also insufficient
+of pregnant and breastfeeding women and adolescent girls evidence to suggest specific approaches for pregnant
+and effective programmatic responses in humanitarian and breastfeeding adolescents; however, advocacy and
+contexts. Assessments and indicators of women’s and programming that seek to delay early marriage and the age
+adolescent girls’ own nutritional status and well-being of first pregnancy are critical interventions for adolescents
+are often considered secondary to infant and child in humanitarian settings.
+outcomes. Moreover, there is a lack of clear guidance
+In all cultures, a critical consideration for programming
+linking the assessment of nutrition during pregnancy and
+is acknowledging that women and adolescent girls live
+breastfeeding to appropriate response packages for women
+and work within family units and community systems.
+and adolescent girls to address their own nutritional and
+It is therefore essential that interventions are designed
+health needs, in addition to those of their infants.
+to be holistic, functioning at individual, family/household
+This guidance aims to bring together the key elements and community levels. The importance of gaining an
+of existing guidance (Annex 1), which have relevance for understanding of what impact the crisis is having on
+the nutrition of pregnant and breastfeeding women and these systems and how roles, relationships and support
+adolescent girls, and to strengthen this guidance, where systems might have changed, cannot be underestimated.
+possible, using the most recent evidence. The guidance Any suggested interventions must also consider practical
+is intended to be used in conjunction with existing aspects for women, with an understanding of their multiple
+documents, approaches and mechanisms, to assess a roles and responsibilities at home and in the workplace,
+humanitarian context and plan an appropriate response. including forms of unpaid labour.
+a The term ‘emergency’ is used interchangeably with the term ‘humanitarian’. Emergency / humanitarian settings include the acute emergency
+phase, recovery and protracted situation with humanitarian needs.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 7
+1. Assess the nutrition
+situation for pregnant
+and breastfeeding
+women and adolescent
+girls in humanitarian
+settings
+A primary objective of a nutrition response is to protect the nutritional status of women
+and adolescent girls during pregnancy and breastfeeding. To design a context-appropriate
+response, it is important to conduct a nutrition situation analysis. Inclusion of data for pregnant
+and breastfeeding women and adolescent girls will help to ensure that interventions are
+subsequently included in the costed nutrition response plan.
+This section outlines the steps to strengthen a nutrition
+BOX 2.
+Nutrition situation analysis situation analysis for pregnant and breastfeeding women
+and adolescent girls in humanitarian settings to inform the
+nutrition response design. Steps are as follows:
+A robust nutrition situation analysis is
+fundamental to: 1.1 Identify any existing nutrition situation analyses
+and needs assessment processes and products.
+ Identify the problem, its scale and severity
+ Establish the major causes of nutritional risk 1.2 Review secondary data on pregnant and
+breastfeeding women and adolescent girls to assess
+ Identify the groups at highest risk
+risk
+ Understand and prioritize local intervention E 1.2.1 Individual indicators
+needs
+E 1.2.2 Household and community indicators
+ Estimate the number of people needing
+1.3 Analyse and summarize secondary data and decide
+assistance
+if primary data are required
+ Understand the feasibility of implementation
+strategies 1.4 Collect new primary data, if needed and feasible
+ Advocate for support and resources 1.5 Finalize the nutrition situation analysis
+ Act as a baseline to monitor the impact (and
+cost/cost‑effectiveness) of interventions, and/
+or adapt the response to an improving, or
+worsening situation.
+8 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+ | 
+BOX 2. | 
+ | Nutrition situation analysis
+A robust nutrition situation analysis is
+fundamental to: | 
+ | 
+ Identify the problem, its scale and severity | 
+ | 
+ Establish the major causes of nutritional risk | 
+ | 
+ Identify the groups at highest risk | 
+ | 
+ Understand and prioritize local intervention
+needs | 
+ | 
+ Estimate the number of people needing
+assistance | 
+ | 
+ Understand the feasibility of implementation
+strategies | 
+ | 
+ Advocate for support and resources | 
+ | 
+ Act as a baseline to monitor the impact (and
+cost/cost‑effectiveness) of interventions, and/
+or adapt the response to an improving, or
+worsening situation. | 
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+STEP 1.1 It is vitally important that pregnant and breastfeeding
+women and adolescent girls are carefully considered and
+Identify existing nutrition situation
+that all relevant data are included in the cluster nutrition
+analysis and needs assessment
+situation analysis that informs the HNO/HRP, or nutrition
+processes
+sector response plans.
+The first step is to identify what nutrition situation analysis
+and needs assessment processes already exist or are
+Recommendation Assess
+planned. This is because it is preferable to use existing
+the existing nutrition situation
+processes as the entry point rather than undertaking
+a stand-alone situation analysis. Any existing situation analysis processes in your
+analysis, from any source, should be considered and
+context and identify opportunities to
+augmented with available data related to pregnant and
+include and/or strengthen data and
+breastfeeding women and adolescent girls.
+analysis for pregnant and breastfeeding
+In all contexts, governments should be supported pre-
+women and adolescent girls.
+crisis to include data on this population in routine/annual
+planning processes for health and nutrition services, so
+that these services can be both planned for and resourced
+appropriately. The information will then be available to
+inform the most appropriate response when the crisis
+occurs. Emergency preparedness and contingency planning
+processes at the cluster/sector level generally include a
+nutrition situation analysis step.
+In some humanitarian contexts there is an annual
+humanitarian planning cycle. In these countries,
+a Humanitarian Needs Overview (HNO) and
+Humanitarian Response Plan (HRP)13 are developed
+annually, which serve as the interagency response plan
+and usually include the various sectoral priorities, including
+nutrition. The HRP may be updated between annual cycles
+if there are major changes to the humanitarian situation.
+The Nutrition Humanitarian Needs Analysis Guidance14
+developed by the Global Nutrition Cluster (GNC) provides
+detailed guidance on conducting a nutrition situation
+analysis for nutrition clusters/sectors to inform the
+humanitarian planning process. This guidance is useful
+for developing a nutrition situation analysis, regardless of
+whether an HNO and HRP are being developed.
+The Integrated Phase Classification Acute Malnutrition
+(IPC‑AMN) is a nutrition situation analysis tool that
+is deployed in priority humanitarian contexts, where
+resources allow. It provides a common scale for classifying
+the severity and magnitude of acute malnutrition in a given
+population and supports caseload calculations for children
+and for pregnant and breastfeeding women and adolescent
+girls, along with recommended nutrition programmatic
+actions.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 9
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+STEP 1.2
+Review secondary data to assess risk
+In most contexts, it will be necessary to pursue more data sources to strengthen the nutrition situation analysis.
+Indicators and data sources that may be considered in the secondary data review are outlined below, and the
+most recent data should be included in the analysis.
+1.2.1 Individual indicators
+Quantitative individual nutrition indicators
+The main individual nutrition indicators relating to nutritional status during pregnancy and breastfeeding that may
+already be collected in some form or by at least one system are:
+TABLE 1. Indicators and thresholds
+Indicator Threshold information
+Height, weight and body Individual:
+mass index (BMI)a (kg/m2) • <18.5 kg/m2 is considered a low BMI for adult women
+• <-2 standard deviations (SDs) below the WHO growth reference median BMI-for-ageb for
+adolescent girls
+Population:
+• According to WHO, 20–39% is considered a high prevalence of underweight in women
+assessed by BMI; and 40% or higher is considered a very high prevalence15
+Mid-upper arm Individual:
+circumference (MUAC) • <23 cm threshold for risk of undernutritionc
+(cm)
+Population:
+• <20% is considered indicative of low nutritional vulnerability, 20–39% is indicative of medium
+nutritional vulnerability, and >40% is indicative of high nutritional vulnerability (low MUAC <23
+cm) in a population
+Diet diversity/minimum Individual:
+dietary diversity for • 5 out of 10 food groups consumed is minimum dietary diversity
+women
+Population:
+• Proportion of women 15–49 years of age who reach this minimum in a population can be used
+as a proxy indicator for higher micronutrient adequacy, one important dimension of diet quality
+Anaemia; haemoglobin • WHO defines anaemia in pregnant women as a haemoglobin concentration of <110 g/L and
+levels (Hb) (g/L) <120 g/L in non-pregnant women (at sea level)
+Population:d
+• <5%: no public health problem; 5–19%: mild public health problem; 20-39%: moderate public
+health problem; ≥40%: severe public health problem
+While there are no population thresholds established, other individual indicators to consider include:
+• Micronutrient intakes (supplements – vitamin A, iron, • Non-communicable disease risk (including
+folate, zinc, vitamin D, calcium, multiple micronutrient consumption of unhealthy foods, raised blood pressure,
+supplements (MMS), iodized salt) high salt intake, diabetes, obesity)
+• Infectious disease risk (HIV, tuberculosis, parasitic or
+waterborne disease, etc.)
+a BMI may not be a suitable measure of nutrition status in women or girls who are pregnant and/or breastfeeding an infant under 6 months of age.
+b BMI‑for‑age <‑2 SDs below the WHO Growth Reference median. Adolescence is defined by WHO as the period between the ages of 10 and 19
+years. The Lancet Commission on Adolescents (2016) defined it as the period between the ages of 10 and 24 years. For the purpose of this review,
+the age range of interest was 15 to 19 years.
+c Or as per national protocol.
+d Prevalence cut‑off values for public health significance WHO, 2008
+10 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Indicator | Threshold information
+Height, weight and body
+mass index (BMI)a (kg/m2) | Individual:
+• <18.5 kg/m2 is considered a low BMI for adult women
+• <-2 standard deviations (SDs) below the WHO growth reference median BMI-for-ageb for
+adolescent girls
+Population:
+• According to WHO, 20–39% is considered a high prevalence of underweight in women
+assessed by BMI; and 40% or higher is considered a very high prevalence15
+Mid-upper arm
+circumference (MUAC)
+(cm) | Individual:
+• <23 cm threshold for risk of undernutritionc
+Population:
+• <20% is considered indicative of low nutritional vulnerability, 20–39% is indicative of medium
+nutritional vulnerability, and >40% is indicative of high nutritional vulnerability (low MUAC <23
+cm) in a population
+Diet diversity/minimum
+dietary diversity for
+women | Individual:
+• 5 out of 10 food groups consumed is minimum dietary diversity
+Population:
+• Proportion of women 15–49 years of age who reach this minimum in a population can be used
+as a proxy indicator for higher micronutrient adequacy, one important dimension of diet quality
+Anaemia; haemoglobin
+levels (Hb) (g/L) | • WHO defines anaemia in pregnant women as a haemoglobin concentration of <110 g/L and
+<120 g/L in non-pregnant women (at sea level)
+Population:d
+• <5%: no public health problem; 5–19%: mild public health problem; 20-39%: moderate public
+health problem; ≥40%: severe public health problem
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+1.2.2 Household and community indicators
+To complement individual data or in situations where there to determine which at-risk women and adolescent girls need
+are no up-to-date and/or reliable data that are specific support. These kinds of data can serve as information for
+to nutrition outcomes for women during pregnancy and defining the context in which pregnant and breastfeeding
+breastfeeding (such as anthropometrics, micronutrient women and adolescent girls live and can highlight the
+deficiencies or consumption/dietary diversity data), existing/ entry points through which nutrition programmes could be
+secondary household and community level data can be used implemented.
+The type of information needed for this deeper contextual analysis specific to the pregnancy and breastfeeding period,
+while not exhaustive, includes:
+TABLE 2. Household and community information
+Household • Household structure (e.g., single women, women-headed households and socioeconomic status)
+• Household food insecurity using Food Consumption Score; Coping Strategies Index; Food Insecurity
+Experience Scale; information on the affordability of diets for the household; and information on
+intrahousehold food distribution and sharing
+• The health environment, including access to women’s health services more broadly and those specific to
+pregnancy and breastfeeding, such as antenatal care, postnatal care and nutrition counselling; access to safe
+water and sanitation; and access to sexual and reproductive health services
+• Access to nutrition services, social protection programmes and food assistance programmes
+• Access to and availability of affordable nutritious foods that meet the dietary needs of different household
+members (including market information, and trends or changes in cost of nutritious diets)
+• Women’s agency, empowerment and participation in decision-making; prevailing gender norms and
+roles; access to and control over resources; women’s time burden; and access to support networks
+Community • Women’s economic inclusion
+• Population displacement
+• Gender dynamics
+• Gender-based violence (GBV) related risksa
+• Access to appropriate support for pregnant people of diverse sexual orientation, gender identity, gender
+expression and sex characteristics, and women and adolescent girls with disabilities
+• Community health and nutrition service mapping for pregnant and breastfeeding women and adolescent girls
+When examining food security metrics, it is important to use more than one validated indicator to triangulate information, as
+each indicator assesses some but not all dimensions of food insecurity.16
+a Gender‑based violence (GBV) takes many forms, including rape, sexual assault, intimate partner violence, child marriage, and early and
+forced marriage.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 11
+Household | • Household structure (e.g., single women, women-headed households and socioeconomic status)
+• Household food insecurity using Food Consumption Score; Coping Strategies Index; Food Insecurity
+Experience Scale; information on the affordability of diets for the household; and information on
+intrahousehold food distribution and sharing
+• The health environment, including access to women’s health services more broadly and those specific to
+pregnancy and breastfeeding, such as antenatal care, postnatal care and nutrition counselling; access to safe
+water and sanitation; and access to sexual and reproductive health services
+• Access to nutrition services, social protection programmes and food assistance programmes
+• Access to and availability of affordable nutritious foods that meet the dietary needs of different household
+members (including market information, and trends or changes in cost of nutritious diets)
+• Women’s agency, empowerment and participation in decision-making; prevailing gender norms and
+roles; access to and control over resources; women’s time burden; and access to support networks
+Community | • Women’s economic inclusion
+• Population displacement
+• Gender dynamics
+• Gender-based violence (GBV) related risksa
+• Access to appropriate support for pregnant people of diverse sexual orientation, gender identity, gender
+expression and sex characteristics, and women and adolescent girls with disabilities
+• Community health and nutrition service mapping for pregnant and breastfeeding women and adolescent girls
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+Data sources for nutrition indicators (individual and/or Qualitative nutrition data
+household, community) Quantitative data are rarely able to answer the important
+Table 3 describes the main sources of quantitative data on questions around ‘why’ the levels of malnutrition are as
+pregnant and breastfeeding women and adolescent girls they are. Therefore, a combination of quantitative and
+that may already be available and may provide immediate qualitative data is recommended to give a fuller picture of
+entry points, if planned in the near future, as part of primary any situation. Qualitative assessments gather the views
+data collection per the recommendations below. of pregnant and breastfeeding women and adolescent
+girls themselves and those of household and community
+TABLE 3. Data and sources
+members, to tailor contextually-specific, culturally-
+Type of data Source responsive nutrition interventions to optimize their
+Survey data • Large-scale nationally representative nutrition and health. This may be achieved, for example, by
+surveys (e.g., Demographic and exploring women’s accounts and experiences of their own
+Health Surveys, Multiple Indicator nutritional health and well-being through asking about their
+Cluster Surveys, national Standardized
+perceptions of risks and needs in their specific situation.
+Monitoring and Assessment of Relief
+Where possible, the views and perspectives of adolescent
+and Transitions (SMART) surveys, the
+girls should be identified to inform their specific needs in
+Living Standards Measurement Study,
+as well as national micronutrient and the nutrition response.
+national food consumption and dietary
+These data may already be available from qualitative
+intake surveys)
+surveys, such as the Knowledge, Attitudes and Practices
+• Subnational cross-sectional surveys
+Survey, or other ethnographic studies carried out in the
+(e.g., SMART, Rapid SMART,
+Standardized Expanded Nutrition population, such as gender studies. However, in sudden
+Survey, Fill the Nutrient Gap analysis, onset humanitarian settings, the availability of such data
+Cost of the Diet, Comprehensive Food may need to be rapidly assessed.
+Security and Vulnerability Assessments)
+Routine data • Health management information system
+(DHIS2 – formerly District Health Recommendations Broadly
+Information System, clinical antenatal scope what quantitative data
+care visits
+are already available for pregnant and
+Surveillance Surveillance data may come from:
+dataa breastfeeding women and adolescent
+• Repeated cross-sectional representative
+surveys (e.g., National Surveillance girls in your context, looking at individual,
+System, Famine Early Warning Systems
+Network, National Risk and Vulnerability household, and community levels.
+Assessment)
+Where possible, extract disaggregated
+• Recurrent monitoring at selected
+locations (e.g., health facilities, schools data for adult women and adolescent girls,
+and demographic surveillance sites,
+and for breastfeeding and pregnancy.
+such as, the Global School-based
+Student Health Survey)
+Complement quantitative data with any
+Generally, data collected in household surveys do not
+available sources of qualitative information
+distinguish between adolescent girls and adult women, or by
+about pregnant and breastfeeding women
+pregnancy and breastfeeding status. It may be possible to
+extract the data to allow this disaggregation if the indicators and adolescent girls that provides insights
+are within a larger dataset and where questions around
+into their experiences and nutritional risks.
+pregnancy and breastfeeding have been asked, for example
+in assessments of minimum dietary diversity for women.
+a Surveillance is defined here as “the ongoing systematic collection, analysis, and interpretation of health data essential to the planning, imple‑
+mentation, and evaluation of public health practice, closely integrated with the timely dissemination of these data to those who need to know.”
+[Teutsch SM, Thacker SB. Planning a public health surveillance system. Epidemiol. Bull. 1995;16(1):1–6.].
+12 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Type of data | Source
+Survey data | • Large-scale nationally representative
+surveys (e.g., Demographic and
+Health Surveys, Multiple Indicator
+Cluster Surveys, national Standardized
+Monitoring and Assessment of Relief
+and Transitions (SMART) surveys, the
+Living Standards Measurement Study,
+as well as national micronutrient and
+national food consumption and dietary
+intake surveys)
+• Subnational cross-sectional surveys
+(e.g., SMART, Rapid SMART,
+Standardized Expanded Nutrition
+Survey, Fill the Nutrient Gap analysis,
+Cost of the Diet, Comprehensive Food
+Security and Vulnerability Assessments)
+Routine data | • Health management information system
+(DHIS2 – formerly District Health
+Information System, clinical antenatal
+care visits
+Surveillance
+dataa | Surveillance data may come from:
+• Repeated cross-sectional representative
+surveys (e.g., National Surveillance
+System, Famine Early Warning Systems
+Network, National Risk and Vulnerability
+Assessment)
+• Recurrent monitoring at selected
+locations (e.g., health facilities, schools
+and demographic surveillance sites,
+such as, the Global School-based
+Student Health Survey)
+Recommendations Broadly
+scope what quantitative data
+are already available for pregnant and
+breastfeeding women and adolescent
+girls in your context, looking at individual,
+household, and community levels.
+
+Where possible, extract disaggregated
+data for adult women and adolescent girls,
+and for breastfeeding and pregnancy.
+
+Complement quantitative data with any
+available sources of qualitative information
+about pregnant and breastfeeding women
+and adolescent girls that provides insights
+into their experiences and nutritional risks.
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+STEP 1.3 STEP 1.4
+Analyse and summarize secondary Collect new primary data, if needed
+data and feasible
+The secondary data review should provide insights on 1.4.1 Quantitative primary data
+the nutritional situation of women during pregnancy and In any context, surveys and rapid assessments will likely
+breastfeeding and operational information about the be planned in which additional indicators on nutrition during
+humanitarian context. In addition to the nutrition-specific pregnancy and breastfeeding could be included; as such, a
+sources outlined above, consider how other humanitarian- stand-alone survey on this population is not recommended.
+specific information sources can help contextualize the Ideally, the inclusion of nutrition indicators within other
+analysis, for example flash appeals, humanitarian response surveys and assessments should be negotiated before a
+plans, and organizational situation reports, commonly crisis – for example, when clusters/sectors are developing a
+available on ReliefWeb. Other sources of secondary data rapid assessment tool as part of preparedness processes.
+may be available in the specific context.
+Where the situation is a rapid-onset crisis, or is highly fluid,
+Once all available secondary quantitative and qualitative practitioners will need to be opportunistic about where
+data have been collated, the information should be analysed to include questions about pregnant and breastfeeding
+and summarized. The framework for data analysis should women and adolescent girls in other sectoral (i.e., health,
+be guided by what has been used for the broader nutrition food security) or multisector rapid assessments or surveys.
+situation analysis, where possible. Practitioners can then An example of a multisector needs assessment is the
+assess whether there are sufficient data on nutrition status Basic Needs Assessment,17 which can be applied in both
+during pregnancy and breastfeeding and programming sudden onset and protracted emergencies. It can help to
+related to these women, and determine what data and identify and prioritize the demand- and supply-side barriers
+programmatic gaps exist. If analysis reveals that there are to adequate nutrition, and how local communities think
+inadequate secondary data available, primary data should these barriers can be overcome.
+be collected.
+Small-scale cross-sectional household surveys, such
+The period of review for secondary data should be carefully as SMART surveys, are the main source of data for
+considered against the context, especially in situations nutrition during humanitarian emergencies. To measure
+where there are no readily available or current data. undernutrition during pregnancy and breastfeeding, it
+is therefore recommended to include routine MUAC
+Recommendation A secondary measurement in all SMART surveys.
+data review synthesis should be In some humanitarian settings, exhaustive MUAC
+screening for children aged 6–59 months will be conducted
+undertaken to understand the
+to detect and refer children for treatment of wasting. This
+nutrition situation for pregnant and
+presents an opportunity to also collect MUAC for pregnant
+breastfeeding women and adolescent and breastfeeding women and adolescent girls, and if the
+screening data are collected rigorously using the MUAC
+girls and to clarify what critical data
+collection tool,18 these data can also inform a proxy
+gaps exist.
+prevalence of undernutrition in this population.
+In some contexts, it may be necessary to consider how
+monitoring processes can be leveraged. For example,
+inclusion of a single question about pregnant and
+breastfeeding women’s dietary diversity, social assistance
+or other post-distribution monitoring can provide critical
+information about nutritional risk in an acute crisis, when
+other sources of data are not feasible to collect.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 13
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+1.4.2 Primary qualitative data
+Qualitative data collection must involve discussions (either • The Cost of the Diet: A mixed method assessment
+key informant interviews or focus group discussions) with that determines how much a nutritious diet costs and
+pregnant and breastfeeding women and adolescent girls whether people affected by a crisis can afford it. For
+themselves, as well as with other family and community vulnerable women and adolescent girls, it can help to
+members (i.e., husbands/partners, mothers/mothers- identify gaps in basic needs and nutritional requirements
+in-law, female community leaders and local women’s (presuming local foods are available).
+organizations). Other routes for the collection of qualitative
+• Knowledge, Attitudes and Practices survey: A survey
+data may be through youth groups or civil society support
+examining knowledge, attitudes and practices; it may
+groups, those who support people of diverse sexual
+focus on specific issues, such as water, sanitation and
+orientation, gender identity and expression, and sex
+hygiene (WASH), or cultural norms, food preferences
+characteristics, as well as people with disabilities. This will
+and/or taboos around care of infants and/or pregnancy
+help to illuminate and understand the different community
+and breastfeeding.
+and household dynamics and roles.
+• The GBV risk mitigation menu of measures adapted
+Knowing that it may not be possible to collect exhaustive
+to the nutrition sector. This menu of qualitative and
+data (either quantitative or qualitative) in fast moving or
+quantitative questions can be used as a resource to
+insecure contexts, rapid information to inform programming
+identify specific questions about service availability,
+responses can be obtained through a minimal number of
+accessibility, acceptability, quality, coping strategies,
+focused questions that target the most pressing needs in
+and GBV risk mitigation to include in other surveys or
+the given situation. Consider how one to two questions
+assessments.
+about women’s needs during pregnancy and breastfeeding
+can be asked at transit or distribution points, at health
+Recommendation Identify
+facilities, and at other contact points, depending on what is
+feasible in the context. where focused questions on
+pregnant and breastfeeding women
+Other assessment methodologies/resources to consider
+include: and adolescent girls can be included
+in other surveys, assessments and
+• Rapid Gender Analysis: A tool to understand gender
+and cultural norms, women’s agency,a and the barriers monitoring processes, rather than
+and enablers to nutrition practices during pregnancy and
+creating a stand‑alone survey.
+breastfeeding, including the role of influential others in
+the community/household.b
+• The Availability, Accessibility, Acceptability, Quality
+framework: The framework helps to identify barriers
+faced by pregnant and breastfeeding women and
+adolescent girls in accessing humanitarian aid and
+services, including health and nutrition services.
+a The capacity of women and adolescent girls to take purposeful action and pursue goals, free from the threat of violence or retribution. The
+three core expressions of agency are: decision‑making, leadership, and collective action. These are not simply ingredients for agency; rather, they
+are ways that women and adolescent girls can exercise agency in their lives.
+b Bridging Research & Action in Conflict Settings for the Health of Women and Children (BRANCH) consortium’s paper ‘Investigating the deliv‑
+ery of health and nutrition interventions for women and children in conflict settings: a collection of case studies from the BRANCH Consortium’
+provides some examples of both quantitative and qualitative questions, as well as data sources.
+14 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+1. Assess the nutrition situation
+for pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+STEP 1.5
+Finalize the nutrition situation analysis
+The objective of the nutrition situation analysis is to inform impact, and that this process can serve as an entry point for
+a context specific nutrition response, including for women strengthening the analysis for pregnant and breastfeeding
+and adolescent girls who are pregnant or breastfeeding. women and adolescent girls. Where this is not the case, a
+By identifying secondary data (individual, household and short summary of available data and interpretation of the
+community) and where necessary, collecting primary different risks this group is facing should be developed
+data, and including this in the situation analysis, a stronger to inform the rationale for including interventions for this
+rationale will be established for including interventions that population (section 2). This summary can also be useful for
+protect the nutritional status of pregnant and breastfeeding funding proposals and advocacy messages.
+women and adolescent girls in the nutrition response.
+Section 3 of this guidance (page 29) describes how to use
+This guidance assumes that in most situations, there will be this situation analysis to determine the nutritional risk at
+a nutrition situation analysis process that covers both the population level and how to prioritize interventions for the
+nutrition situation and the broader humanitarian context/ pregnancy and breastfeeding period in a given context.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 15
+2. Nutrition
+interventions for
+pregnant and
+breastfeeding women
+and adolescent girls in
+humanitarian settings
+This section provides an overview
+o
+i
+b
+n
+f
+re
+t
+e
+a
+e
+v
+s
+r
+i
+t
+d
+v
+f
+e
+e
+e
+n
+e
+n
+c
+d
+t
+e
+i
+i
+n
+-
+o
+i
+g
+n
+n
+f
+w
+o
+s
+r
+o
+f
+m
+m
+or
+e
+e
+d
+p
+n
+r
+n
+e
+a
+g
+u
+n
+n
+d
+t
+a
+r
+a
+n
+it
+d
+t
+i
+o
+o
+a
+l
+n
+e
+n
+d
+s cent
+E
+QUITY-FOCUSED •
+RIGHTS-BASED • GENDER-RESPONSIVE
+• EMPOWERM
+ENT
+• EQ
+g
+ho
+irl
+w
+s i
+t
+n
+h e
+h u
+n
+m
+ut
+a
+r
+n
+it
+i
+i
+t
+o
+a
+n
+ri a
+in
+n
+t e
+s
+r
+e
+v
+t
+e
+ti
+n
+n
+t
+g
+io
+s
+n
+,
+s
+a n
+a
+d
+re W E R
+ME
+NT • U ITY-FO
+C U S
+p
+ap
+o
+p
+si
+r
+t
+o
+io
+a
+n
+c
+e
+h
+d
+t o
+w
+m
+ith
+a
+i
+t
+n
+e r
+U
+n
+N
+al
+I C
+an
+E
+d
+F ’
+c
+s
+h
+s
+il
+y
+d
+s tems
+E
+• E
+M
+P O E D
+•
+R IG
+H
+V T
+nutrition. It describes the evidence N
+SI S
+-B
+O A
+P S
+for each nutrition intervention and E S E D
+R- R • G
+outlines the recommendations for its E E
+D N
+N D
+use, based on current evidence. A E G R E
+•
+D E
+R-
+comprehensive evidence review can E S P S
+A O
+B N
+b
+Th
+e
+e
+f
+U
+o
+N
+u
+I
+n
+CE
+d
+F
+h
+N
+e
+u
+r
+tr
+e
+it
+.
+io n Strategy 2020–2030
+-S
+T
+H G IR
+• D ES W O P M
+E • E
+VI
+S
+recognizes the role of five systems – food, U C
+O M
+RE
+h
+s
+o
+A
+th
+o
+e
+u
+a
+s
+c
+t
+a
+t
+c
+y
+i
+l
+a
+t
+s
+o
+s
+h
+l
+t
+t
+m
+,
+e
+p
+a
+w
+m
+k
+r
+e
+o
+e
+s
+a
+s
+t
+h
+e
+t
+f
+o
+e
+a
+o
+c
+p
+r
+l
+r
+t
+d
+i
+p
+a
+o
+a
+e
+n
+r
+l
+n
+r
+o
+l
+d
+s
+w
+a
+–
+a
+s
+c
+o
+i
+c
+a
+h
+n
+m
+r
+n
+o
+i
+s
+i
+s
+e
+t
+s
+e
+a
+n
+d
+s
+c
+t
+e
+i
+u
+a
+t
+o
+s
+h
+r
+n
+n
+i
+i
+e
+n
+d
+g
+,
+s
+g
+n
+e
+a
+e
+e
+d
+p
+d
+d
+s
+u
+o
+o
+y
+c
+s
+l
+t
+e
+s
+o
+a
+it
+s
+t
+t
+i
+e
+e
+v
+i
+c
+o
+m
+e
+n
+e
+n
+s
+n
+s
+n
+,
+u
+t
+u
+a
+a
+r
+g
+n
+t
+e
+r
+r
+i
+e
+d
+r
+it
+l s
+io
+.
+n
+F-Y
+TIU
+Q E
+• TNEM
+REWOPME
+• EVISNOPSER-REDNEG
+•
+DESAB-STHGIR •
+DESUCOF-YTIUQE •
+T
+NE
+more accountable for improving maternal
+nutrition in all contexts, including during
+FIGURE 1. UNICEF’s Systems Approach to Maternal
+humanitarian crises. Interventions should focus
+and Child Nutrition
+on utilizing a systems-strengthening approach in
+humanitarian contexts, wherever feasible.
+16 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+The UNICEF Programming Guidance on Maternal Following the systems approach, governments and other
+Nutrition describes UNICEF’s commitment to support a actors doing programme delivery should seek to deliver
+minimum package of preventive nutrition interventions these interventions by leveraging the food, health, water
+during pregnancy and breastfeeding in all contexts. and sanitation, education and social protection systems
+WHO has placed substantial emphasis on nutrition (Figure 1). Using the water and sanitation system as an
+assessment and provision of a set of integrated nutrition example, this would include efforts to improve the provision
+interventions in the WHO Recommendations on of, and access to, appropriate and safe water and sanitation
+Antenatal Care for a Positive Pregnancy Experience.19 facilities. See Table 4 below for priority interventions for
+The interventions outlined in both of these documents are women and adolescent girls in humanitarian contexts
+listed in Table 4 below. across the various systems.
+TABLE 4. Sectoral interventions for pregnant and breastfeeding women and adolescent girls in humanitarian contexts
+Sector Priority interventions in humanitarian contexts
+Health • Scheduled quality antenatal care, including healthy weight gain monitoring, in line with the recommended
+coverage of four or more antenatal care visits
+• Support of quality skilled birth attendants
+• Early routine postnatal care within two days following birth
+• Routine vaccinations (per national protocols), including in hard-to-reach areas
+• Deworming and malaria control measures
+• Safe and uninterrupted access to quality health services through functional health facilities, household-,
+school- and community-based activities, including post-partum family planning
+• Quality, age- and gender-appropriate prevention, diagnosis and treatment for common causes of illness,
+access to HIV care and treatment services, and clinical care for sexual violence and intimate partner
+violence
+• Access to screening for mental health services and psychosocial support
+Water and • Access to at least minimum standards of potable water and other water for washing, cooking, and access
+Sanitation to soap
+• Access to latrines and appropriate menstrual hygiene items, including a collection and disposal
+mechanism
+• Access to social and behaviour change for hygiene knowledge, behaviour and practices
+Food • Access to adequate food assistance and/or social transfers that meet their increased nutrient
+requirements
+• Staple food fortification and home food fortification
+Protection • GBV case management and referral systems
+• Safe spaces for women and adolescent girls
+• Safety planning, including temporary accommodation options for survivors facing ongoing safety risks
+• Community engagement to provide information on available GBV response services and contribute to
+prevention
+• Protection from sexual exploitation and abuse
+• Mental health and psychosocial support
+Social • Access to social transfers, with linkages to interventions for improved nutritious foods, practices and
+Protection access to services
+• Linkages to other social protection interventions/programmes, including insurance, income generation etc.
+Education • Continued access to education for all adolescent girls, as well as pregnant and breastfeeding girls
+• Education for adolescent girls and boys to avoid early pregnancy
+• Access to school meal programmes
+• Gender, age-appropriate and inclusive mental health and psychosocial support programmes delivered in
+schools and learning environments
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 17
+Sector | Priority interventions in humanitarian contexts
+Health | • Scheduled quality antenatal care, including healthy weight gain monitoring, in line with the recommended
+coverage of four or more antenatal care visits
+• Support of quality skilled birth attendants
+• Early routine postnatal care within two days following birth
+• Routine vaccinations (per national protocols), including in hard-to-reach areas
+• Deworming and malaria control measures
+• Safe and uninterrupted access to quality health services through functional health facilities, household-,
+school- and community-based activities, including post-partum family planning
+• Quality, age- and gender-appropriate prevention, diagnosis and treatment for common causes of illness,
+access to HIV care and treatment services, and clinical care for sexual violence and intimate partner
+violence
+• Access to screening for mental health services and psychosocial support
+Water and
+Sanitation | • Access to at least minimum standards of potable water and other water for washing, cooking, and access
+to soap
+• Access to latrines and appropriate menstrual hygiene items, including a collection and disposal
+mechanism
+• Access to social and behaviour change for hygiene knowledge, behaviour and practices
+Food | • Access to adequate food assistance and/or social transfers that meet their increased nutrient
+requirements
+• Staple food fortification and home food fortification
+Protection | • GBV case management and referral systems
+• Safe spaces for women and adolescent girls
+• Safety planning, including temporary accommodation options for survivors facing ongoing safety risks
+• Community engagement to provide information on available GBV response services and contribute to
+prevention
+• Protection from sexual exploitation and abuse
+• Mental health and psychosocial support
+Social
+Protection | • Access to social transfers, with linkages to interventions for improved nutritious foods, practices and
+access to services
+• Linkages to other social protection interventions/programmes, including insurance, income generation etc.
+Education | • Continued access to education for all adolescent girls, as well as pregnant and breastfeeding girls
+• Education for adolescent girls and boys to avoid early pregnancy
+• Access to school meal programmes
+• Gender, age-appropriate and inclusive mental health and psychosocial support programmes delivered in
+schools and learning environments
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+It is recommended that sectoral interventions be packaged
+together to meet the needs of pregnant and breastfeeding
+women and adolescent girls according to the context, and
+targeted to the individual, household, and community levels
+simultaneously.
+A critical consideration for programming is that in all
+cultures, women and adolescent girls are embedded within
+community systems and “family systems that determine
+roles, relationships, patterns of communication and power
+dynamics-thinking.”20 Interventions therefore need to be
+holistic, acting at individual, family/household and community
+levels. It is also important to gain an understanding of what
+impact the crisis/humanitarian situation is having on these
+systems and how roles, relationships and support systems
+might have changed. Programming of interventions also
+needs to consider aspects of convenience for women, taking
+into consideration their multiple roles and responsibilities,
+both in the home and the workplace, combined with the care
+of children.
+BOX 3.
+The importance of being inclusive
+The concept of ‘inclusion’ recognizes that
+some women and adolescent girls face additional
+risks and barriers to accessing nutrition interven‑
+tions during pregnancy and breastfeeding due to the
+intersections between gender, age and other diversity
+factors, such as disability, ethnicity, migration status
+and others. An inclusive approach seeks to proactive‑
+ly understand these differing experiences, identify
+these barriers and address them, which may require
+adapting the way nutrition interventions are designed
+and delivered.
+In terms of defining ‘family’, an inclusive definition
+encompasses any group of individuals forming a
+household based on mutual respect, love, and sup‑
+port for each other’s welfare. This definition acknowl‑
+edges the complexity and richness of family, which
+can include single‑parent households, households
+with both resident and non‑resident family members,
+same‑gender parents, as well as those with co‑par‑
+ents, foster parents, stepparents, and grandparents.
+It is also important to recognize the diverse nature of
+parenthood and the varied ways in which individuals
+may fulfill these roles. Acknowledging and embracing
+the variety of experiences in parenthood and fami‑
+ly structures is crucial for fostering inclusivity and
+understanding.
+18 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+ |  |  | 
+BOX 3. |  |  | 
+ | The importance of being inclusive |  | 
+ |  |  | 
+The concept of ‘inclusion’ recognizes that
+some women and adolescent girls face additional
+risks and barriers to accessing nutrition interven‑
+tions during pregnancy and breastfeeding due to the
+intersections between gender, age and other diversity
+factors, such as disability, ethnicity, migration status
+and others. An inclusive approach seeks to proactive‑
+ly understand these differing experiences, identify
+these barriers and address them, which may require
+adapting the way nutrition interventions are designed
+and delivered. |  |  | 
+ |  |  | 
+In terms of defining ‘family’, an inclusive definition
+encompasses any group of individuals forming a
+household based on mutual respect, love, and sup‑
+port for each other’s welfare. This definition acknowl‑
+edges the complexity and richness of family, which
+can include single‑parent households, households
+with both resident and non‑resident family members,
+same‑gender parents, as well as those with co‑par‑
+ents, foster parents, stepparents, and grandparents. |  |  | 
+ |  |  | 
+It is also important to recognize the diverse nature of
+parenthood and the varied ways in which individuals
+may fulfill these roles. Acknowledging and embracing
+the variety of experiences in parenthood and fami‑
+ly structures is crucial for fostering inclusivity and
+understanding. |  |  | 
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+FIGURE 2. Response Framework
+Nutrition
+Response Evidence informed nutrition
+Vision Objective Systems* interventions for PBWGs
+A world where all To protect the Micronutrient and
+w re o a m liz e e n t h a e n i d r r g ig ir h ls t to n o u f t p r r it e i g o n n a a n l t s t a a n tu d s H Sy e s a t l e t m h anemia prevention
+adequate nutrition breastfeeding Nutrition
+women and girls Macronutrient education and
+in a humanitarian supplementation counselling
+crisis.
+and SBC
+Nutrition screening
+intervention
+Food
+System
+Women’s
+Social assistance empowerment
+programs including and gender
+HH food assistance transformative
+and cash programming
+Social
+Protection
+System
+Figure 2 describes the link between the objectives of a In humanitarian contexts, nutrition screening can be
+nutrition response and the six main nutrition interventions conducted at health care facilities, or as part of outreach
+for pregnant and breastfeeding women and adolescent girls services and mass screenings, in conjunction with nutrition
+in humanitarian settings. screening for children up to 5 years of age.
+1. Nutrition screening The anthropometry of women and adolescent girls (aged
+15–49 years) has traditionally been assessed through BMI
+2. Macronutrient supplementation: balanced energy-
+kg/m2 and/or BMI-for-age.a However, BMI may not be
+protein (BEP) supplements
+a suitable measure of nutrition status in women or girls
+3. Micronutrient supplementation: iron-containing who are pregnant and/or breastfeeding an infant under 6
+supplements and other measures to prevent months of age.b Rather, mid-upper arm circumference
+anaemia and micronutrient deficiencies (MUAC) is used in humanitarian settings, as it is a
+convenient, feasible and efficient way to assess nutritional
+4. Nutrition education and counselling
+status. MUAC is strongly correlated with BMI, both in
+5. Nutrition-responsive social protection non-pregnant and pregnant women, and regardless of
+gestational age.21,22
+6. Empowerment and gender-transformative
+programming
+While much of the research on MUAC to date has been
+operational rather than formative, and with relatively low
+INTERVENTION 2.1 sample sizes, evidence indicates that a low MUAC has
+been associated with anaemia in pregnant women,23,24
+Nutrition screening
+anaemia in newborns,25 depression in women26 and low
+Nutrition screening is the process that identifies women birthweight in infants.27,28 Recent research from a variety of
+and adolescent girls at risk of undernutrition during countries in Africa and Asia has led to a consensus that a
+pregnancy and breastfeeding so they can be referred MUAC of <23 cm in a pregnant woman is associated with
+and admitted to services or programmes for nutritional increased risk of low birthweight in the newborn.
+recovery.
+a BMI‑for‑age <‑2 SDs below the WHO Growth Reference median. Adolescence is defined by the WHO as the period between the ages of 10
+and 19 years. The Lancet Commission on Adolescents (2016) defined it as the period between the ages of 10 and 24 years. For the purpose of this
+review, the age range of interest was 15–19 years
+b According to WHO, BMI can be used for breastfeeding women from 6 months post‑partum onwards. Technical Report Series 854 p.110. World
+Health Organization (1995) Physical Status: The Use and Interpretation of Anthropometry. Report of a WHO Expert Committee, WHO Technical
+Report Series 854, World Health Organization, Geneva.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 19
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+Recommendations: The interim
+recommendation is to use a
+MUAC of <23 cm to identify all pregnant
+and breastfeeding women at risk of
+undernutrition and for referral/admission
+to nutritional recovery programmes.a,b
+All pregnant or breastfeeding adolescent
+girls (defined as <19 years of age) should
+be included in contextually‑appropriate
+interventions, regardless of their MUAC
+measurement.
+MUAC screening for pregnant and
+breastfeeding women and adolescent BOX 4.
+girls should be integrated into health Gestational weight gain29
+services, community outreach, and any To ensure healthy foetal growth during
+mass screening efforts conducted through pregnancy, adequate weight gain is essential.
+The latest antenatal care guidelines from WHO
+health and nutrition services and/or by
+(2016) reference the Institute of Medicine’s
+other actors/sectors, where feasible.
+recommendations for healthy gestational weight
+gain, as follows:
+There is limited evidence on MUAC cut-offs • Women who are underweight at the start of
+beyond pregnancy in adult women; for example, for pregnancy: gain 12.5–18 kg
+breastfeeding women and for pregnant adolescents.
+• Women who are normal weight at the start of
+Noting the increased nutritional needs of pregnant
+pregnancy: gain 11.5–16 kg
+and breastfeeding adolescents to cover their own
+growth at the same time as the growth of an infant, • Women who are overweight at the start of
+combined with their heightened vulnerability in most pregnancy: gain 7–11.5 kg
+contexts, this guidance recommends that all pregnant
+• Women who are obese at the start of pregnancy:
+and breastfeeding adolescents be considered for
+gain 5–9 kg
+interventions to protect their nutritional status, regardless
+of their MUAC measurement. Of note, there is currently a Technical Advisory
+Group led by WHO examining whether these
+standards need to be updated.
+Of critical importance during humanitarian contexts
+is regular monitoring for gestational weight gain
+at each antenatal care contact point throughout
+the pregnancy, and the provision of nutrition
+information and counselling.
+a Note that some countries have developed national guidelines for MUAC cut‑offs in various settings, and these should be consulted, where
+available.
+b Until further robust evidence becomes available that can distinguish differentiated cut‑offs for adolescents and breastfeeding women.
+20 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Recommendations: The interim
+recommendation is to use a
+MUAC of <23 cm to identify all pregnant
+and breastfeeding women at risk of
+undernutrition and for referral/admission
+to nutritional recovery programmes.a,b
+
+All pregnant or breastfeeding adolescent
+girls (defined as <19 years of age) should
+be included in contextually‑appropriate
+interventions, regardless of their MUAC
+measurement.
+
+MUAC screening for pregnant and
+breastfeeding women and adolescent
+girls should be integrated into health
+services, community outreach, and any
+mass screening efforts conducted through
+health and nutrition services and/or by
+other actors/sectors, where feasible.
+ |  |  | 
+BOX 4. |  |  | 
+ | Gestational weight gain29 |  | 
+ |  |  | 
+To ensure healthy foetal growth during
+pregnancy, adequate weight gain is essential.
+The latest antenatal care guidelines from WHO
+(2016) reference the Institute of Medicine’s
+recommendations for healthy gestational weight
+gain, as follows: |  |  | 
+ |  |  | 
+• Women who are underweight at the start of
+pregnancy: gain 12.5–18 kg |  |  | 
+ |  |  | 
+• Women who are normal weight at the start of
+pregnancy: gain 11.5–16 kg |  |  | 
+ |  |  | 
+• Women who are overweight at the start of
+pregnancy: gain 7–11.5 kg |  |  | 
+ |  |  | 
+• Women who are obese at the start of pregnancy:
+gain 5–9 kg |  |  | 
+ |  |  | 
+Of note, there is currently a Technical Advisory
+Group led by WHO examining whether these
+standards need to be updated. |  |  | 
+ |  |  | 
+Of critical importance during humanitarian contexts
+is regular monitoring for gestational weight gain
+at each antenatal care contact point throughout
+the pregnancy, and the provision of nutrition
+information and counselling. |  |  | 
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+INTERVENTION 2.2 The trials used to inform the WHO recommendation on
+the use of BEP in malnourished populations defined BEP
+Macronutrient supplementation
+supplements as those where the protein provides less than
+For macronutrient supplementation, BEP supplements may 25 per cent of the total energy content. BEP are typically
+be given to women and adolescent girls who are at risk of (though not necessarily) fortified with micronutrients and/or
+undernutrition during pregnancy and breastfeeding in food- administered along with iron and folic acid (IFA) or MMSa.
+insecure settings. BEP supplements are also recommended
+The evidence of BEP impact on maternal outcomes, such
+in the Lancet 2021 Maternal and Child Nutrition Series
+as maternal anaemia and gestational weight gain, is mixed
+update,30 and are included as a key intervention in the joint
+but promising. BEPs can, however, provide a valuable
+United Nations Global Action Plan on Child Wasting.31
+source of supplementation that can not only help to meet
+Their objective is to supplement the diet with calories and
+the additional nutritional requirements of pregnancy
+micronutrients to protect nutritional status and/or to aid
+and breastfeeding, but also help to reduce the negative
+nutritional recovery (see Box 5).
+experiences of hunger and stress in extremely difficult
+situations.
+BOX 5.
+In section 3, various scenarios to inform recommended
+Balanced energy-protein
+interventions are outlined based on the existing level of
+supplements32,33
+nutritional vulnerability at population level. The below
+BEP is a generic term for supplements that exist recommendation for BEP supplementation references
+in various forms, including fortified cereals, these scenarios.
+biscuits, dairy products, beverages, or powdered
+supplements in sachets, or can be made using
+Recommendations:
+locally sourced ingredients.
+ Lipid-based nutrient supplements provide >50% • BEP should be provided to all pregnant
+of energy from fat (including essential fatty and breastfeeding women and
+acids). When these supplements are provided adolescent girls in contexts of high
+in medium‑ and large‑quantity, they can be
+nutrition vulnerability.
+considered a BEP.
+• BEP should be targeted to women and
+ A lipid-based nutrient supplement formulated to
+adolescent girls with low MUAC (<23 cm)
+provide micronutrients in the same quantities as
+UNIMAPP MMS. during pregnancy and breastfeeding to
+support nutritional recovery in contexts
+ Fortified blended foods, including Corn/Wheat
+of medium nutrition vulnerability.
+Soya Blend Plus, which are commonly used in
+supplementary feeding programmes are also
+• All pregnant or breastfeeding adolescent
+BEP.
+girls (defined as <19 years of age)
+should be included in macronutrient
+supplementation interventions,
+regardless of their MUAC measurement,
+until further robust evidence becomes
+available.
+a MMS is formulated to contain the Recommended Daily Allowance of 15 micronutrients. The standardized formula that should be used is the
+United Nations International Multiple Micronutrient Antenatal Preparation (UNIMMAP). It contains the following doses of micronutrients: Iron 30
+mg, Zinc 15 mg, Copper 2 mg, Selenium 65 μg, Iodine 150 μg; Vitamin A 800 μg retinol equivalent; Vitamin B1 1.4 mg, Vitamin B2 1.4 mg, Vitamin
+B3 (niacin) 18 mg, Vitamin B6 1.9 mg, Vitamin B9 (folic acid) 400 μg, Vitamin B12 2.6 μg, Vitamin C 70 mg, Vitamin D 200 IU, Vitamin E 10 mg.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 21
+
+BOX 5.
+Balanced energy-protein
+supplements32,33
+
+BEP is a generic term for supplements that exist
+in various forms, including fortified cereals,
+biscuits, dairy products, beverages, or powdered
+supplements in sachets, or can be made using
+locally sourced ingredients.
+
+ Lipid-based nutrient supplements provide >50%
+of energy from fat (including essential fatty
+acids). When these supplements are provided
+in medium‑ and large‑quantity, they can be
+considered a BEP.
+
+ A lipid-based nutrient supplement formulated to
+provide micronutrients in the same quantities as
+UNIMAPP MMS.
+
+ Fortified blended foods, including Corn/Wheat
+Soya Blend Plus, which are commonly used in
+supplementary feeding programmes are also
+BEP.
+Recommendations:
+
+• BEP should be provided to all pregnant
+and breastfeeding women and
+adolescent girls in contexts of high
+nutrition vulnerability.
+
+• BEP should be targeted to women and
+adolescent girls with low MUAC (<23 cm)
+during pregnancy and breastfeeding to
+support nutritional recovery in contexts
+of medium nutrition vulnerability.
+
+• All pregnant or breastfeeding adolescent
+girls (defined as <19 years of age)
+should be included in macronutrient
+supplementation interventions,
+regardless of their MUAC measurement,
+until further robust evidence becomes
+available.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+INTERVENTION 2.3
+Micronutrient supplementation: WHO stresses that health educators need to understand
+Iron-containing supplements and other micronutrient needs and metabolism as well as any
+measures to prevent anaemia potential adverse effects of supplementation such as
+toxicity. It is also important to understand regional and
+The provision of micronutrient supplements aims to fill the
+local variations in diet, different cultural practices, various
+gap between the higher micronutrient requirements of
+methods of food processing and meal preparation, and
+pregnancy and breastfeeding and the low dietary intakes
+economic constraints, when seeking to manage anaemia
+frequently observed in humanitarian settings, due to
+and implement micronutrient interventions.37
+reduced access to healthy, diverse, and balanced diets.
+It is also important to ensure good coverage, uptake and
+A 2007 joint United Nations (WHO, WFP, UNICEF)
+adherence to supplementation protocols. Poor coverage
+statement advises that, due to the increased risk of multiple
+and compliance have been identified as major challenges in
+micronutrient deficiencies in humanitarian emergencies,
+iron supplementation programmes.
+pregnant and breastfeeding women and adolescent girls
+should take a daily MMS to meet their recommended
+nutrient intakes.34 This supplement should be taken in
+addition to any fortified foods received.
+Recommendations:
+Additional relevant WHO recommendations35 for
+• Iron‑containing supplements
+micronutrient supplementation during pregnancy and
+breastfeeding include:a should be given to all women and
+adolescent girls during pregnancy
+• Daily oral IFA supplementation as part of antenatal
+care, containing 30–60 mg of elemental iron and 400 and breastfeeding.
+μg of folic acid to prevent maternal anaemia, puerperal
+sepsis, low birthweight, and preterm birth. (Note: this • MMS are recommended for all
+recommendation is not applicable if MMS are provided pregnant and breastfeeding women
+instead).
+and adolescent girls in humanitarian
+• Daily calcium supplementation (1.5–2.0 g oral
+contexts.
+elemental calcium) to be given for pregnant women and
+adolescent girls in populations with low dietary intake, • Where MMS are not available, IFA
+for the prevention of pre-eclampsia.36
+should be given. If IFA is already
+• In contexts where vitamin A is a severe public health
+being successfully provided, it should
+problem, vitamin A supplementation is recommended
+be continued.
+for the prevention of night blindness in pregnant
+women and adolescent girls, according to WHO
+recommendations, to a maximum dosage of 10,000 IU
+per day or a weekly dose of up to 25 000 IU.b Vitamin
+A has also been associated with a reduction in anaemia
+during pregnancy. Vitamin A supplementation is not
+recommended for post-partum women or adolescent girls,
+as the available evidence does not support a reduction in
+either maternal or infant morbidity or mortality.
+a In addition, WHO recommends weekly IFA supplementation as a public health intervention in menstruating women and adolescent girls living
+in settings where the prevalence of anaemia is 20 per cent or higher, to improve their haemoglobin concentrations and iron status and reduce
+their risk of anaemia. In settings where anaemia is highly prevalent (40 per cent or higher), daily iron supplementation is recommended. Weekly
+IFA supplementation can be implemented in malaria‑endemic areas but should be conducted only in conjunction with measures to prevent,
+diagnose and treat malaria. Actors are encouraged to include it as part of nutrition in emergencies interventions, and while preparing HRPs, to
+develop a procurement catalogue and facilitate the immediate response, including logistics of supplement provision.
+b A single dose of a vitamin A supplement greater than 25,000 IU is not recommended as its safety is uncertain.
+22 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Recommendations:
+
+• Iron‑containing supplements
+should be given to all women and
+adolescent girls during pregnancy
+and breastfeeding.
+
+• MMS are recommended for all
+pregnant and breastfeeding women
+and adolescent girls in humanitarian
+contexts.
+
+• Where MMS are not available, IFA
+should be given. If IFA is already
+being successfully provided, it should
+be continued.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+INTERVENTION 2.4 BOX 6.
+Nutrition education, counselling
+Nutrition education and counselling
+and social and behaviour
+Nutrition ‘counselling’ is often used interchangeably with change40,41,42
+‘information’ and ‘education’, but counselling should do
+more than inform and educate. Nutrition counselling Nutrition education and counselling
+during pregnancy and breastfeeding is an interactive
+Nutrition education presents general information
+process between a service provider and a woman and
+related to health and nutrition, often to groups in
+other key family members, during which information is
+clinic waiting rooms or community settings.
+exchanged and support is provided so that she can make
+decisions, with the support of her family, and take action Nutrition counselling is a two‑way interaction
+to improve her nutrition. through which a client and a trained counsellor
+interpret the results of nutrition assessment, identify
+WHO recommends that counselling on healthy eating individual nutrition needs and goals, discuss ways to
+should be integral to antenatal care.38 One of UNICEF’s meet those goals, and agree on next steps.
+programmatic priorities is to improve the coverage and
+Nutrition education and counselling are widely used
+quality of nutrition counselling before and during
+strategies for improving the nutritional status of
+pregnancy and while breastfeeding.39
+women during pregnancy. These strategies focus
+In humanitarian contexts, it can be particularly challenging primarily on:
+to deliver nutrition counselling that has good coverage,
+• Promoting a healthy diet by increasing the
+quality and equity. However, as part of wider social
+diversity and amount of foods consumed
+and behaviour change interventions, the use of a set
+of approaches that strengthen nutrition counselling • Promoting adequate weight gain through
+begins with an understanding of the context, including sufficient and balanced protein and energy intake
+the barriers and enablers to nutrition counselling
+• Promoting consistent and continued use of
+services and the adoption of optimal nutrition practices.
+micronutrient supplements, food supplements or
+Consideration must also be given to approaches that
+fortified foods.
+strengthen and improve the enabling environment for
+nutrition counselling, the design of counselling services, Social and behaviour change
+strategies for strengthening service delivery platforms,
+Social and behaviour change is fundamentally
+and the capacity of health workers and community health
+centered on understanding people. It delves into
+workers.
+the intricacies of how and why individuals make
+Designing behaviour change interventions requires decisions and leverages this knowledge to positively
+consultative engagement with the target population, transform social norms and change behaviors. By
+understanding their barriers and motivation to change, drawing on insights from the social and behavioural
+and adapting interventions to the contexts that facilitate sciences, it plays a crucial role in shaping policies
+change, including the environment and social networks. and programmes, making them more in tune with
+It is important to note that nutrition counselling must go actual human behaviour and the functioning of
+beyond simply providing information; instead, it must give societies, and ensuring they are contextualized and
+women the tools to make decisions, even in the face of resonate with the communities they aim to serve.
+challenges.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 23
+
+BOX 6.
+Nutrition education, counselling
+and social and behaviour
+change40,41,42
+
+Nutrition education and counselling
+
+Nutrition education presents general information
+related to health and nutrition, often to groups in
+clinic waiting rooms or community settings.
+
+Nutrition counselling is a two‑way interaction
+through which a client and a trained counsellor
+interpret the results of nutrition assessment, identify
+individual nutrition needs and goals, discuss ways to
+meet those goals, and agree on next steps.
+
+Nutrition education and counselling are widely used
+strategies for improving the nutritional status of
+women during pregnancy. These strategies focus
+primarily on:
+
+• Promoting a healthy diet by increasing the
+diversity and amount of foods consumed
+
+• Promoting adequate weight gain through
+sufficient and balanced protein and energy intake
+
+• Promoting consistent and continued use of
+micronutrient supplements, food supplements or
+fortified foods.
+
+Social and behaviour change
+
+Social and behaviour change is fundamentally
+centered on understanding people. It delves into
+the intricacies of how and why individuals make
+decisions and leverages this knowledge to positively
+transform social norms and change behaviors. By
+drawing on insights from the social and behavioural
+sciences, it plays a crucial role in shaping policies
+and programmes, making them more in tune with
+actual human behaviour and the functioning of
+societies, and ensuring they are contextualized and
+resonate with the communities they aim to serve.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+To design and implement effective nutrition counselling or Recommendations:
+wider social and behaviour change interventions, qualitative
+data should be collected during assessments to better • Include nutrition education and
+understand women’s lived realities during pregnancy
+counselling during pregnancy and
+and breastfeeding, given the constraints of humanitarian
+breastfeeding as a core nutrition
+contexts. This includes considering the complex roots
+or underlying causes of their nutrition practices, the way intervention in every humanitarian
+people interact and make decisions, and how to engage and
+response and ensure it is prioritized
+empower communities to co-create solutions for improving
+from the start.
+their health, well-being and food-related behaviours. It can
+help to focus on small doable actions that a woman and her
+• Ensure regular supervision to support
+family members can take, as well as concrete actions that
+other individuals (e.g., partners/husbands, grandmothers, community and facility based health
+etc.) can take to support the woman’s actions. workers in the delivery of quality
+Although there may be limited time and opportunity nutrition education and counselling.
+for nutrition education and counselling activities in
+• Integrate social and behaviour
+humanitarian settings, counselling and support are
+even more critical in situations where normal services change approaches that seek to
+and support structures have been disrupted. Wherever
+improve the nutrition of pregnant and
+possible, attempts should be made to offer safe spaces
+breastfeeding women and adolescent
+where pregnant and breastfeeding women can discuss
+their concerns and receive counselling and support to girls within community level action in
+improve their nutrition and well-being. These spaces may
+humanitarian contexts.
+be integrated spaces with multiple objectives; for example,
+supportive spaces for infant and young child feeding43 • Consider alternative approaches to
+(mother baby areas, infant and young child feeding
+providing counselling and advice
+corners, etc.) or multi-service hubs (i.e., Blue Dots), where
+counselling and other priority needs can be addressed. where restrictions on movement
+Nutrition counselling should be integrated with other interrupt routine services.
+supportive health services, including psychosocial care and
+GBV support, where they exist. • Provide safe spaces for women and
+adolescent girls to discuss concerns
+and receive nutrition counselling and
+well‑being support during pregnancy
+and breastfeeding.
+24 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Recommendations:
+• Include nutrition education and
+counselling during pregnancy and
+breastfeeding as a core nutrition
+intervention in every humanitarian
+response and ensure it is prioritized
+from the start.
+
+• Ensure regular supervision to support
+community and facility based health
+workers in the delivery of quality
+nutrition education and counselling.
+
+• Integrate social and behaviour
+change approaches that seek to
+improve the nutrition of pregnant and
+breastfeeding women and adolescent
+girls within community level action in
+humanitarian contexts.
+
+• Consider alternative approaches to
+providing counselling and advice
+where restrictions on movement
+interrupt routine services.
+
+• Provide safe spaces for women and
+adolescent girls to discuss concerns
+and receive nutrition counselling and
+well‑being support during pregnancy
+and breastfeeding.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+INTERVENTION 2.5 Recommendations:
+Nutrition-responsive social protection:
+• Social assistance programmes must
+Nutrition-sensitive social assistance
+programmes, including food assistance be deliberately designed to address
+and/or transfers (cash or vouchers) maternal nutrition, with tailored
+Women and adolescent girls are especially vulnerable activities to achieve this goal.
+to the negative impacts of food insecurity44 due to their
+• Nutrition response design and
+increased nutritional requirements during pregnancy45
+and for breastfeeding.46 Food insecurity can be a risk implementation strategies should
+factor for depression, anxiety, stress and poor-quality
+include linkages with contextually
+diets during pregnancy, as well as for breastfeeding
+relevant and appropriate social
+interruption. It also increases the physical and psychosocial
+vulnerability of pregnant and post-partum women and assistance programmes, where
+adolescent girls during these periods.47 Addressing
+available.
+household food insecurity is important to ensure the
+nutritional requirements of women are met; for example, in • Targeting of social assistance
+households with higher food security it is less likely there
+programmes should consider
+will be sharing of any supplementation given to pregnant
+and breastfeeding women and adolescent girls with other including pregnant and breastfeeding
+members of the household. Evidence shows that nutritional women and adolescent girls from
+impact is greater when the cash transfer or other form of
+vulnerable households (with ‘top‑up’
+assistance is delivered in a predictable, regular, and timely
+manner.48 support continuing until their child
+reaches 2 years of age).
+There is clear evidence of the positive impacts of nutrition-
+sensitive social assistance programmes – such as food
+• Transfers should be designed to
+assistance and cash/voucher transfers – on maternal
+promote access to a quality diet.
+diet-related outcomes. However, the evidence on how they
+lead to improvements in maternal nutrition outcomes is not This may include complementing
+yet clear.
+the household transfer with
+Social assistance programme interventions are more likely to individual supplementation
+improve maternal nutrition when they include a strong social
+specifically designed for pregnancy
+and behaviour change component. Including pregnant and
+and breastfeeding, in the form of
+breastfeeding women and adolescent girls in humanitarian
+cash/voucher transfer interventions is likely to increase their cash and/or in‑kind assistance,
+access to services and improve the quality of their diets via
+including the provision of BEP,
+enhanced purchasing power. It is important to foster linkages
+where appropriate.
+between social assistance programmes and other health and
+nutrition-specific programmes, such as the management
+of acute malnutrition and the provision of micronutrient
+supplements, to comprehensively protect nutritional
+status. The transfer provided through social assistance can
+increase the consumption of a more nutritious diet, but to
+ensure improvements in the access, affordability, availability
+and stability of nutritious foods, linkages must be forged
+with food system activities. For example, with agricultural
+programmes to improve nutritious food availability, or
+national efforts on food fortification.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 25
+Recommendations:
+• Social assistance programmes must
+be deliberately designed to address
+maternal nutrition, with tailored
+activities to achieve this goal.
+
+• Nutrition response design and
+implementation strategies should
+include linkages with contextually
+relevant and appropriate social
+assistance programmes, where
+available.
+
+• Targeting of social assistance
+programmes should consider
+including pregnant and breastfeeding
+women and adolescent girls from
+vulnerable households (with ‘top‑up’
+support continuing until their child
+reaches 2 years of age).
+
+• Transfers should be designed to
+promote access to a quality diet.
+This may include complementing
+the household transfer with
+individual supplementation
+specifically designed for pregnancy
+and breastfeeding, in the form of
+cash and/or in‑kind assistance,
+including the provision of BEP,
+where appropriate.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+INTERVENTION 2.6 cultural, policy and legal environments that often restrict
+women’s empowerment in many contexts and that will
+Women’s empowerment and gender-
+need to be addressed simultaneously.
+transformative programming
+Although rapid-onset emergencies may not be the ideal
+Promoting the empowerment of women, girls and people
+time to engage in stand-alone empowerment activities,
+of diverse gender identities is a core aspect of gender-
+it is important to ensure that the multisectoral nutrition
+transformative programming. A useful definition of
+interventions described above (i.e., those related to water
+empowerment is “the expansion in people’s ability to make
+and sanitation, health, food) should be gender-responsive
+strategic life choices in a context where this ability was
+and inclusive in their design to meet the unique needs
+previously denied to them”.49
+of women and adolescent girls and ensure they benefit
+Figure 3 illustrates how approaches that foster women’s equally from programme activities. Moreover, the disruption
+empowerment can result in improved nutrition outcomes to systems, processes and conventions in humanitarian
+for women.50 The first column, ‘elements of approach’, settings may present new opportunities for gender-
+describes the ingredients required to achieve these transformative programming that address underlying
+outcomes. Nutrition interventions need to be designed to gender norms and roles within the household. The decision
+foster agency and to support opportunities for women, to meaningfully engage women and adolescent girls in
+to ensure maximum benefit. If either of these are absent, decision-making regarding programming, risk mitigation,
+improvements in nutrition outcomes are likely be limited. and partnerships, can also help to promote women’s and
+Cross-cutting contextual factors include the all-important adolescent girls’ leadership and resilience.
+Elements of Shorter-term
+Outputs Intermediate outcomes Longer-term outcomes
+approach outcomes
+CHOICE ACTION RESULTS
+Agency-related Implementation Increased
+e.g., participatory factors: motivation and
+learning action capacity to make
+women's groups, Recruitment and act on
+social cognitive informed decisions
+theory-based Retention to improve
+counselling Attrition nutritional status Increased: Im to p a r n o v a e d d e a q c u c a e t s e s Improved dietary
+Reach diet intake
+Opportunity Dose Decision-making
+structure-related Fidelity Supportive home power Increased use of Reduced risk of Improved
+activities, e.g., and community essential health disease, infection, health and
+Cash transfer Adaptability environment to Access to and services injury, and early nutrition
+program, Delivery enable choice and control over pregnancy outcomes
+partner/in-law platform action resources Improved health
+engagement Setting behaviours (e.g., Adverse effects
+Provider Protection and WASH, physical
+Nutr a it c io ti n v - i s te p s ecific Quality a I w m a p r r e o n v e e s d s , wo fu m lfi e l n m a e n n d t g o i f r ls activity)
+e.g., nutrition Cultural knowledge and human rights
+education, appropriateness skills for the
+micronutrient Contamination adoption of a
+supplementation, Cointervention healthy diet and
+su o p r p fo le r f m t o i o fi e d c n a t t a i t o i n on e P n a g r a t g ic e ip m a e n n t t po b s e it h i a v v e i h o e u a rs lth
+Contextual factors
+Individual-level: e.g., Race/language/ethnicity/caste, education level, age, religion, social capital, marital status, number of children
+Household/community-level: e.g., Household food security, community gender norms, household socioeconomic status, health
+service availability, geographic location, freedom of movement
+Macro-level: e.g., Food security and food environment, national nutrition and gender policies, political stability
+FIGURE 3. Logic model: Empowerment-based nutrition interventions to improve women’s nutritional status
+Source: Riddle, A. et al. (2021). PROTOCOL: The effects of empowerment-based nutrition interventions on the nutritional status of women of reproductive age in low- and middle-in-
+come countries. Campbell Systematic Review, 17(3).
+26 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+There are several tools that have been developed to More recently there has been greater acknowledgement
+measure women’s empowerment, agency and inclusion, that it is essential to advance gender-responsive
+and identify barriers that need to be addressed. See humanitarian action, and that gender-transformative
+section 3 in the evidence review for a list of these tools. approaches in humanitarian settings should be
+considered, wherever possible (Figure 4). Within the
+BOX 7. nutrition community, there is a growing recognition that
+Gender-transformative gender-based approaches do not focus only on women
+and adolescent girls; rather, they also seek to examine
+approaches
+and shift norms, roles and responsibilities for boys and
+A gender transformative approach can help to men and address the structural and social root causes of
+promote gender equality by: gender inequality.
+• Fostering critical examination of inequalities and The Gender‑Transformative Framework for Nutrition51
+gender roles, norms and power dynamics is another reference tool that offers a framework
+• Recognizing and strengthening positive for improved gender analysis, solutions design, and
+norms that support equality and an enabling monitoring and evaluation of nutrition approaches, as well
+environment as interventions promoting women and adolescent girls’
+empowerment. The Inter‑Agency Standing Committee
+• Promoting the relative position of women, girls
+(IASC) Gender with Age Marker52 has a specific tip
+and marginalized groups
+sheet for nutrition that provides examples of good gender
+• Challenging and transforming the underlying equality programming in nutrition.
+social structures, policies, systems and broadly
+held social norms that perpetuate and legitimize
+gender inequalities.
+THE GENDER CONTINUUM AND HUMANITARIAN ACTION
+UNICEF applies the Gender Continuum diagnostic tool to evaluate the effectiveness of a
+development or humanitarian intervention in addressing gender inequalities in program design,
+implementation, monitoring or evaluation
+Gender Gender Gender Gender Gender
+Discriminatory Blind Sensitive Responsive Transformative
+Favors either gender, Ignores gender in Acknowledges but does Identifies and addresses Explicitly seeks to redress
+leading to deepening of program design, not robustly address different needs of girls and root causes of gender
+gender inequities perpetuates status quo gender inequalities boys, women and men, inequalities, remove
+or potentially worsens promoting equal outcomes strucural barriers and shift
+inequalities for all – critical to every core harmful, discriminatory
+commitment to children norms
+FIGURE 4. Gender continuum and humanitarian action
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 27
+
+BOX 7.
+Gender-transformative
+approaches
+
+A gender transformative approach can help to
+promote gender equality by:
+
+• Fostering critical examination of inequalities and
+gender roles, norms and power dynamics
+
+• Recognizing and strengthening positive
+norms that support equality and an enabling
+environment
+
+• Promoting the relative position of women, girls
+and marginalized groups
+
+• Challenging and transforming the underlying
+social structures, policies, systems and broadly
+held social norms that perpetuate and legitimize
+gender inequalities.
+2. Nutrition interventions for
+pregnant and breastfeeding
+women and adolescent girls in
+humanitarian settings
+Recommendations:
+• Nutrition interventions in humanitarian settings should aim to foster women’s
+agency, as well as support new and existing opportunities for women and
+adolescent girls, to ensure maximum benefit.
+• Multisectoral interventions should be designed as gender‑responsive, at a
+minimum. Where possible, gender‑transformative interventions should be
+considered.
+• Programme design should consider the concerns and suggestions of women and
+adolescent girls themselves.
+• Gender approaches must consider the roles and responsibilities of men and boys,
+as well as women and adolescent girls.
+BOX 8.
+Overweight and obesity in pregnant and breastfeeding women and
+adolescent girls53,54,55
+The focus of this guidance is on protecting In these contexts, it is essential to ensure there
+pregnant and breastfeeding women and are policies and regulations in place, such as
+adolescent girls from undernutrition and those that:
+micronutrient deficiencies in humanitarian
+1. Regulate food assistance to ensure the food
+contexts. However, many low‑ and middle‑
+and/or cash/voucher assistance programmes
+income countries are now experiencing high
+exclude ultraprocessed foods and beverages
+levels of overweight and obesity that generally
+high in fat, sugar and salt.
+affect more women than men, due to unhealthy
+and unregulated food environments, low 2. Consider the existing food environment,
+physical activity levels, constrained economic including providing protection from the
+circumstances, and sociocultural factors, or a marketing of unhealthy foods and beverages
+combination of these. and/or setting standards for what can be sold
+in and around areas where pregnant and
+During pregnancy and breastfeeding in particular,
+breastfeeding women and adolescent girls
+the risk of associated morbidity and complications
+are living, such as in camps for refugees or
+increase for women and adolescent girls, such as
+internally displaced persons.
+gestational diabetes, pre‑eclampsia, pregnancy‑
+related hypertension and caesarean deliveries, as 3. Include social and behaviour change
+well as postpartum weight retention, obesity and interventions that support policy and regulation
+non‑communicable diseases in later life. to address overweight and obesity in a given
+setting.
+Countries experiencing a humanitarian crisis may
+also have a high prevalence of overweight and
+obesity in women and adolescent girls who are
+pregnant or breastfeeding. This may necessitate
+different/altered responses to the crisis.
+28 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Recommendations:
+• Nutrition interventions in humanitarian settings should aim to foster women’s
+agency, as well as support new and existing opportunities for women and
+adolescent girls, to ensure maximum benefit.
+
+• Multisectoral interventions should be designed as gender‑responsive, at a
+minimum. Where possible, gender‑transformative interventions should be
+considered.
+
+• Programme design should consider the concerns and suggestions of women and
+adolescent girls themselves.
+
+• Gender approaches must consider the roles and responsibilities of men and boys,
+as well as women and adolescent girls.
+3. Scenario-based
+response planning
+This section describes the recommended vulnerability) and the level at which these interventions
+are being delivered within the population (i.e., individual,
+nutrition interventions for pregnant and
+household and community).
+breastfeeding women and adolescent girls in
+humanitarian contexts (Figure 5). The level of nutrition vulnerability is assessed by the
+prevalence of low MUAC (<23 cm) in pregnant and
+Considering the wide range of humanitarian situations, breastfeeding women and adolescent girls.a Where these
+Figure 5 guides practitioners by illustrating a variety data are not available, other data sources should be
+of scenarios (based on existing levels of nutritional considered, such as IPC Acute Malnutrition and IPC Acute
+Summary of recommended interventions at individual, household and community levels,
+based on underlying nutrition context
+FIGURE 5. Summary of recommended interventions at individual, household and community levels, based on underlying
+nutrition context.
+Population High Medium Low
+level of (fullfilling 1 or more of these crteria) (fullfilling 1 or more of these crteria) (fullfilling 1 or more of these
+nutritional crteria)
+• PBWGs low MUAC ≥ 40% • PBWGs low MUAC ≥20–39%
+vulnerability PBWGs low MUAC <20%
+• BMI <18.5 kg/m2 among women • BMI <18.5 kg/m2 among women
+of reproductive age ≥40% of reproductive age ≥20–39% • BMI <18.5 kg/m2 among
+women of reproductive age
+• IPC Acute Malnutrition 4-5 • IPC Acute Malnutrition 2 or 3
+<20%
+• IPC Acute Food Insecurity (AFI) • IPC Acute Food Insecurity 3
+• GAM prevalence 0–9% m2 in
+4–5
+• GAM prevalence ≥10–15% in children 6–59 months
+• GAM prevalence ≥15% in children children 6–59 months
+6–59 months
+MUAC screening MUAC screening MMS/IFA
+Balanced energy protein Targeted BEP (MUAC <23 cm Nutrition counselling
+supplementation for all PBWGs and all PBGs <19 years
+MMS/IFA MMS/IFA
+Individual
+Nutrition counselling Nutrition counselling
+Household food assistance Household food assistance
+and/or cash and/or cash
+Household
+Social Behaviour Change Social Behaviour Change Social Behaviour Change
+Women’s empowerment Women’s empowerment Women’s empowerment
+Community
+BEP: Balanced energy protein; BMI: Body Mass Index; GAM: Global Accute Malnutrition; IFA: Iron and Folic Acid; IPC: Integrated Food Security Phase Classification;
+MMS: Multiple Micronutrient Supplementation; MUAC: Mid-upper Arm Circumference
+a When considering population level risk, according to WHO, for underweight in women assessed by low BMI (kg/ m2) a prevalence of 20–39%
+is considered high; and 40% or higher is considered a very high prevalence. While this guidance is addressing pregnant and breastfeeding wom‑
+en and adolescent girls rather than the wider population of women, these thresholds have been applied for MUAC as the recommended tool for
+screening and targeting for macronutrient supplementation in this population in humanitarian settings.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 29
+MUAC screening
+Balanced energy protein
+supplementation for all PBWGs
+MMS/IFA
+Nutrition counselling | MUAC screening
+Targeted BEP (MUAC <23 cm
+and all PBGs <19 years
+MMS/IFA
+Nutrition counselling
+Household food assistance
+and/or cash | Household food assistance
+and/or cash
+3. Scenario-based response
+planning
+Food Insecurity severity classification, and/or The differences in the recommended interventions between the
+prevalence of global acute malnutrition (Figure three contexts of nutritional vulnerability are:
+5), along with other contextual considerations
+1. Whether BEP supplementation is recommended for all pregnant
+that impact nutrition, such as disease outbreaks
+and breastfeeding women and adolescent girls (high); or targeted
+and/or population displacement. Completion of
+only to those with low MUAC (medium); or not given at all (low);
+the nutrition situation analysis, as described in
+and
+section 1, will help practitioners piece together
+the various factors that may be contributing 2. Whether household food assistance and/or cash transfers are
+to nutrition vulnerability in pregnant and recommended (high and medium only).
+breastfeeding women and adolescent girls.
+All other interventions across the three different levels (individual,
+In most contexts, it is unlikely that the severity household and community) should be implemented, regardless of the
+of the situation fits neatly into one single existing nutritional vulnerability within the population.
+category of high, medium or low, so a ‘best
+estimation’ will be needed. As such, partners This guidance acknowledges the wide variety of emergency
+should come together to discuss the available contexts that practitioners face and offers some considerations for
+evidence and determine the level of vulnerability implementing interventions for pregnant and breastfeeding women
+of the population as best they can. and adolescent girls in four different response contexts: complex,
+protracted, transit, and public health emergencies.
+30 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+3. Scenario-based response
+planning
+Complex context – Considerations
+where an acute humanitarian
+• If antenatal care and access to basic health care at static sites is disrupted,
+situation has occurred and alternative ways to reach women and adolescent girls will need to be
+multiple systems have been explored, such as mobile health and nutrition teams. Consider how to
+disrupted. There may be conflict, strengthen mobile teams to deliver the package of interventions.
+displacement, disruption to basic
+• Scheduling of IFA/MMS should be adapted according to the context.
+service availability and access. In
+In some complex contexts a three-month (or six-month) supply may be
+this context, it is assumed that preferable to a one-month supply, to ensure that the population receives the
+access to antenatal care and other recommended amounts.
+maternal services are interrupted
+• General food assistance and other distributions may be organized to reach
+and/or very limited.
+pregnant and breastfeeding women and adolescent girls, particularly with
+BEP, where indicated.
+• In the context of conflict and displacement, GBV and psychosocial support
+will be essential. Prioritize establishment of safe spaces and referrals to
+protection and other services, where available.
+• Nutrition education and counselling should be adapted to the specific
+context of food security and the level of stress that the population is facing.
+In some contexts, counselling will need to focus on supporting women and
+adolescent girls to meet their basic needs for safety and lifesaving support.
+• Routine data collection is likely very difficult, so where feasible, include
+pregnant and breastfeeding women and adolescent girls in MUAC screening
+when children’s MUAC is collected.
+Protracted context – Considerations
+where the humanitarian situation • This situation offers the best opportunity to implement the full package of
+is no longer acute, and camps interventions, including targeted BEP, if indicated.
+and settlements have been
+• Focus on linking with other sectoral responses (refer to Table 4, page 17) and
+established. At least a minimal
+ensuring effective coordination between the various services.
+level of health and nutrition
+response services are in place. • Consider how a systems-strengthening approach can be applied in the
+delivery of all services (see section 2).
+• Consider how support for pregnant and breastfeeding women and
+adolescent girls can be strengthened across services for child wasting and
+infant and young child nutrition, such as increasing access to counselling,
+referrals, GBV risk mitigation, etc.
+• Advocate for strong linkages with any social assistance programming,
+including cash transfers.
+• Advocate and coordinate across sectors for the inclusion of indicators for
+pregnant and breastfeeding women and adolescent girls in routine surveys
+and assessments and ensure that the population is reflected in any nutrition
+situation analysis updates.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 31
+Complex context –
+where an acute humanitarian
+situation has occurred and
+multiple systems have been
+disrupted. There may be conflict,
+displacement, disruption to basic
+service availability and access. In
+this context, it is assumed that
+access to antenatal care and other
+maternal services are interrupted
+and/or very limited. | Considerations
+• If antenatal care and access to basic health care at static sites is disrupted,
+alternative ways to reach women and adolescent girls will need to be
+explored, such as mobile health and nutrition teams. Consider how to
+strengthen mobile teams to deliver the package of interventions.
+• Scheduling of IFA/MMS should be adapted according to the context.
+In some complex contexts a three-month (or six-month) supply may be
+preferable to a one-month supply, to ensure that the population receives the
+recommended amounts.
+• General food assistance and other distributions may be organized to reach
+pregnant and breastfeeding women and adolescent girls, particularly with
+BEP, where indicated.
+• In the context of conflict and displacement, GBV and psychosocial support
+will be essential. Prioritize establishment of safe spaces and referrals to
+protection and other services, where available.
+• Nutrition education and counselling should be adapted to the specific
+context of food security and the level of stress that the population is facing.
+In some contexts, counselling will need to focus on supporting women and
+adolescent girls to meet their basic needs for safety and lifesaving support.
+• Routine data collection is likely very difficult, so where feasible, include
+pregnant and breastfeeding women and adolescent girls in MUAC screening
+when children’s MUAC is collected.
+Protracted context –
+where the humanitarian situation
+is no longer acute, and camps
+and settlements have been
+established. At least a minimal
+level of health and nutrition
+response services are in place. | Considerations
+• This situation offers the best opportunity to implement the full package of
+interventions, including targeted BEP, if indicated.
+• Focus on linking with other sectoral responses (refer to Table 4, page 17) and
+ensuring effective coordination between the various services.
+• Consider how a systems-strengthening approach can be applied in the
+delivery of all services (see section 2).
+• Consider how support for pregnant and breastfeeding women and
+adolescent girls can be strengthened across services for child wasting and
+infant and young child nutrition, such as increasing access to counselling,
+referrals, GBV risk mitigation, etc.
+• Advocate for strong linkages with any social assistance programming,
+including cash transfers.
+• Advocate and coordinate across sectors for the inclusion of indicators for
+pregnant and breastfeeding women and adolescent girls in routine surveys
+and assessments and ensure that the population is reflected in any nutrition
+situation analysis updates.
+3. Scenario-based response
+planning
+Transit context in high- or Considerations
+middle-income country –
+• The primary consideration is how to utilize the short contact time to provide
+usually an acute situation, where the the most essential support, especially considering that women are likely to
+population, including women and be under considerable stress as they undertake a journey, particularly those
+adolescent girls, is on the move. The who are pregnant and/or have children in their care.
+particular feature of this response
+• Where possible, integrate and position support for pregnant and
+platform is the short contact time breastfeeding women in girls in locations where they are seeking support
+at the various transit points, and and services for their children.
+limited or no access to routine
+• Ask women and adolescent girls what they need most at this point in their
+services. Transit contexts can be
+journey. This can inform the package of support and may fall outside of the
+chaotic and highly challenging,
+interventions outlined above. For example, a safe space might include hot
+especially at the onset and during
+tea, snacks, access to charging points, counselling, referrals and information
+the first weeks of a crisis. about what services are available on their journey ahead.
+• Transit sites can be crowded with different actors and volunteers providing
+services and assistance. Effective coordination is essential to maximize
+support and avoid duplication in the response.
+• MUAC screening is not indicated in middle- and/or high-income settings,
+given that this is assumed to be a low nutrition vulnerability context. Any
+data collected should focus on qualitative information about women’s and
+adolescent girls’ needs.
+Public health crisis – Considerations
+usually an acute situation involving • There are likely to be significant operational constraints to effectively
+a disease outbreak or epidemic, delivering an appropriate response to pregnant and breastfeeding women
+which severely constrains or even and adolescent girls, so careful assessment of delivery opportunities is
+overwhelms existing health and required, tailored to the context.
+nutrition services. Depending
+• When pregnant and breastfeeding women and adolescent girls are admitted
+on the nature of the disease, the to a treatment facility, consider whether there is access to nutritious and
+health and nutrition workforce adequate food and whether supplementation is needed to avoid weight loss
+may be affected, compromising and nutritional deterioration.
+their ability to respond. Different
+• In situations that require quarantine, consider how this affects a woman’s
+diseases will have varying effects on
+ability to care for herself, her family and meet her basic needs. Highly
+nutritional status. In high or medium
+specific contextualization may be required in this instance.
+nutritional vulnerability contexts,
+• In public health crises, when a pregnant and breastfeeding woman or girl is
+pregnant and breastfeeding
+sick, there is likely to be impact on her appetite and a marked increase in her
+women and adolescent girls may
+nutritional vulnerability, particularly if the illness is prolonged.
+be rapidly affected and experience
+deteriorating nutrition status and • Mental health and psychosocial support should be linked to the nutrition
+outcomes. response.
+• Unless there is a specific clinical reason, infants and young children should
+not be separated from their mothers.
+• Guidance for public health crisis response is generally focused on (1) infant
+outcomes of the pregnant woman; or (2) the infant feeding practices of the
+mother (i.e., continued breastfeeding support) and omits actions to support
+the needs of the mother herself. When applying other guidance, consider
+how the needs of pregnant and breastfeeding women and adolescent girls
+can be considered in a meaningful way.
+32 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Transit context in high- or
+middle-income country –
+usually an acute situation, where the
+population, including women and
+adolescent girls, is on the move. The
+particular feature of this response
+platform is the short contact time
+at the various transit points, and
+limited or no access to routine
+services. Transit contexts can be
+chaotic and highly challenging,
+especially at the onset and during
+the first weeks of a crisis. | Considerations
+• The primary consideration is how to utilize the short contact time to provide
+the most essential support, especially considering that women are likely to
+be under considerable stress as they undertake a journey, particularly those
+who are pregnant and/or have children in their care.
+• Where possible, integrate and position support for pregnant and
+breastfeeding women in girls in locations where they are seeking support
+and services for their children.
+• Ask women and adolescent girls what they need most at this point in their
+journey. This can inform the package of support and may fall outside of the
+interventions outlined above. For example, a safe space might include hot
+tea, snacks, access to charging points, counselling, referrals and information
+about what services are available on their journey ahead.
+• Transit sites can be crowded with different actors and volunteers providing
+services and assistance. Effective coordination is essential to maximize
+support and avoid duplication in the response.
+• MUAC screening is not indicated in middle- and/or high-income settings,
+given that this is assumed to be a low nutrition vulnerability context. Any
+data collected should focus on qualitative information about women’s and
+adolescent girls’ needs.
+Public health crisis –
+usually an acute situation involving
+a disease outbreak or epidemic,
+which severely constrains or even
+overwhelms existing health and
+nutrition services. Depending
+on the nature of the disease, the
+health and nutrition workforce
+may be affected, compromising
+their ability to respond. Different
+diseases will have varying effects on
+nutritional status. In high or medium
+nutritional vulnerability contexts,
+pregnant and breastfeeding
+women and adolescent girls may
+be rapidly affected and experience
+deteriorating nutrition status and
+outcomes. | Considerations
+• There are likely to be significant operational constraints to effectively
+delivering an appropriate response to pregnant and breastfeeding women
+and adolescent girls, so careful assessment of delivery opportunities is
+required, tailored to the context.
+• When pregnant and breastfeeding women and adolescent girls are admitted
+to a treatment facility, consider whether there is access to nutritious and
+adequate food and whether supplementation is needed to avoid weight loss
+and nutritional deterioration.
+• In situations that require quarantine, consider how this affects a woman’s
+ability to care for herself, her family and meet her basic needs. Highly
+specific contextualization may be required in this instance.
+• In public health crises, when a pregnant and breastfeeding woman or girl is
+sick, there is likely to be impact on her appetite and a marked increase in her
+nutritional vulnerability, particularly if the illness is prolonged.
+• Mental health and psychosocial support should be linked to the nutrition
+response.
+• Unless there is a specific clinical reason, infants and young children should
+not be separated from their mothers.
+• Guidance for public health crisis response is generally focused on (1) infant
+outcomes of the pregnant woman; or (2) the infant feeding practices of the
+mother (i.e., continued breastfeeding support) and omits actions to support
+the needs of the mother herself. When applying other guidance, consider
+how the needs of pregnant and breastfeeding women and adolescent girls
+can be considered in a meaningful way.
+4. Monitoring
+and learning
+Monitoring and learning are critical aspects of Simple management and information systems can reduce the
+programming. These processes can help to: burden on programme staff, while offering sufficient and useful
+information to ensure programme effectiveness. It is therefore
+ Track progress towards objectives and recommended that practitioners carefully consider what information
+determine whether aims and goals are being they collect, and only collect information that will be used to report
+achieved as planned. on and improve programme performance.
+ Assess programme performance, identify
+4.1 Monitoring
+obstacles and challenges, and help identify
+where adjustments are needed.
+Table 5 below provides some examples of programme monitoring
+ Provide feedback to government and relevant information that may be collected, for each of the five areas of
+partners. intervention described above in this guidance. The GNC has
+compiled a comprehensive list of indicators56 that may be a useful
+ Understand the efficiency and effectiveness
+reference for additional indicators. Where possible disaggregation
+of interventions.
+is advised between pregnant and breastfeeding, and women and
+ Make decisions regarding when to close adolescent girls.
+interventions.
+TABLE 5. Interventions and example indicators for monitoring
+Intervention area Intervention Example monitoring indicators
+ Existence of a policy/guidance document for pregnant and
+breastfeeding women and adolescent girls in humanitarian settings
+(yes/no)
+Example indicators that could be included in national policy/guidelines
+ # pregnant and breastfeeding women and adolescent girls screened for
+General
+underweight
+ Entry and exit criteria for eligible pregnant and breastfeeding women
+and adolescent girls established (yes/no)
+ Package of interventions for pregnant and breastfeeding women and
+adolescent girls defined (yes/no)
+ # of pregnant and breastfeeding women and adolescent girls receiving
+Macronutrient BEP supplementation
+BEP supplementation
+supplementation  Proportion of pregnant and breastfeeding women and adolescent girls
+receiving BEP supplementation
+ # of pregnant and breastfeeding women and adolescent girls who
+receive IFA or MMS for 90+ days (disaggregated between IFA and
+MMS, where possible)
+IFA/MMS programming
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who receive IFA or MMS for 90+ days (disaggregated between IFA and
+Micronutrient MMS, where possible)
+supplementation  # of pregnant and breastfeeding women and adolescent girls who
+received the recommended number of calcium supplements in their
+pregnancy
+Calcium supplementation
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who received the recommended number of calcium supplements in
+their pregnancy
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 33
+Intervention area | Intervention | Example monitoring indicators
+General |  |  Existence of a policy/guidance document for pregnant and
+breastfeeding women and adolescent girls in humanitarian settings
+(yes/no)
+Example indicators that could be included in national policy/guidelines
+ # pregnant and breastfeeding women and adolescent girls screened for
+underweight
+ Entry and exit criteria for eligible pregnant and breastfeeding women
+and adolescent girls established (yes/no)
+ Package of interventions for pregnant and breastfeeding women and
+adolescent girls defined (yes/no)
+Macronutrient
+supplementation | BEP supplementation |  # of pregnant and breastfeeding women and adolescent girls receiving
+BEP supplementation
+ Proportion of pregnant and breastfeeding women and adolescent girls
+receiving BEP supplementation
+Micronutrient
+supplementation | IFA/MMS programming |  # of pregnant and breastfeeding women and adolescent girls who
+receive IFA or MMS for 90+ days (disaggregated between IFA and
+MMS, where possible)
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who receive IFA or MMS for 90+ days (disaggregated between IFA and
+MMS, where possible)
+ | Calcium supplementation |  # of pregnant and breastfeeding women and adolescent girls who
+received the recommended number of calcium supplements in their
+pregnancy
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who received the recommended number of calcium supplements in
+their pregnancy
+4. Monitoring and learning
+Intervention area Intervention Example monitoring indicators
+ # of pregnant women and adolescent girls that received vitamin A
+supplementation
+Vitamin A
+supplementation  Proportion of pregnant women and adolescent girls that received
+Micronutrient
+vitamin A supplementation
+supplementation
+ # of pregnant and breastfeeding women and adolescent girls who
+(cont.)
+received deworming medication
+Deworming prophylaxis
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who received deworming medication
+ # of contacts where pregnant and breastfeeding women and
+adolescent girls received nutrition counselling on healthy eating,
+physical activity, rest, and appropriate weight gain during pregnancy
+Nutrition education  Proportion of ANC contacts in a facility during which pregnant women
+Nutrition counselling
+and counselling and adolescent girls received nutrition counselling on healthy eating,
+physical activity and appropriate weight gain during pregnancy
+ # of safe spaces established for pregnant and breastfeeding women
+and adolescent girls
+Social transfers  # of targeted pregnant and breastfeeding women and adolescent girls
+for pregnant and receiving social transfers
+Social protection breastfeeding women
+and adolescent girls (cash  Proportion of targeted pregnant and breastfeeding women and
+transfer, vouchers, food) adolescent girls receiving social transfers
+ # of interventions that considered gender-responsive actions in their
+Empowerment and design
+gender-responsive
+All interventions  # of interventions that considered gender-transformative actions in their
+and transformative
+design
+programming
+ # of interventions collecting sex and age disaggregated data
+34 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Intervention area | Intervention | Example monitoring indicators
+Micronutrient
+supplementation
+(cont.) | Vitamin A
+supplementation |  # of pregnant women and adolescent girls that received vitamin A
+supplementation
+ Proportion of pregnant women and adolescent girls that received
+vitamin A supplementation
+ | Deworming prophylaxis |  # of pregnant and breastfeeding women and adolescent girls who
+received deworming medication
+ Proportion of pregnant and breastfeeding women and adolescent girls
+who received deworming medication
+Nutrition education
+and counselling | Nutrition counselling |  # of contacts where pregnant and breastfeeding women and
+adolescent girls received nutrition counselling on healthy eating,
+physical activity, rest, and appropriate weight gain during pregnancy
+ Proportion of ANC contacts in a facility during which pregnant women
+and adolescent girls received nutrition counselling on healthy eating,
+physical activity and appropriate weight gain during pregnancy
+ # of safe spaces established for pregnant and breastfeeding women
+and adolescent girls
+Social protection | Social transfers
+for pregnant and
+breastfeeding women
+and adolescent girls (cash
+transfer, vouchers, food) |  # of targeted pregnant and breastfeeding women and adolescent girls
+receiving social transfers
+ Proportion of targeted pregnant and breastfeeding women and
+adolescent girls receiving social transfers
+Empowerment and
+gender-responsive
+and transformative
+programming | All interventions |  # of interventions that considered gender-responsive actions in their
+design
+ # of interventions that considered gender-transformative actions in their
+design
+ # of interventions collecting sex and age disaggregated data
+4. Monitoring and learning
+BOX 9. BOX 10.
+Sphere minimum standards Research gaps for pregnant
+and breastfeeding women
+The Sphere minimum standards are based
+and adolescent girls, relevant to
+on the Humanitarian Charter, which outlines the
+ethical and legal principles underpinning the Sphere humanitarian programming
+project. Started in 1997, Sphere aims to improve
+• Evidence on women’s health and nutritional
+the quality and accountability of humanitarian
+status as outcomes of interventions (as opposed
+assistance across four main lifesaving areas: WASH;
+to infant/child outcomes (e.g., low birthweight).
+food security and nutrition; shelter and settlement;
+and health. Its minimum standards and indicators, • Research examining intervention outcomes on
+which can be used to track progress, are outlined in women’s nutritional status (e.g., MUAC, weight or
+the Sphere Handbook, which is regularly updated BMI) and/or anaemia.
+and reflects Sphere’s commitment to a principled
+• Evidence coming from humanitarian contexts;
+and rights‑based humanitarian response. It is based
+a body of evidence around ‘what works’ in
+on fundamental respect for people’s right to be fully
+humanitarian situations.
+involved in decisions regarding their recovery.
+• Studies that follow comparable/standard design
+The handbook can be found online in English,
+and modality (including ration sizes where
+French, Spanish and Arabic.
+supplements are provided) so that intervention
+The specific recommendations relevant for women’s results can be compared and contrasted and
+nutrition are detailed in Annex 3. studies can contribute to a body of evidence.
+At present, the heterogeneity between studies
+makes it difficult to draw compelling conclusions.
+4.2 Learning • Separate studies and/or analysis of pregnant
+adolescents versus pregnant women.
+As described above in each of the sections of this
+guidance, there are large gaps in our understanding of • Studies specific to breastfeeding women.
+how to accurately assess and identify undernutrition
+• Studies that examine how outcomes can
+in pregnant and breastfeeding women and adolescent
+be amplified by implementing a package of
+girls. Without routine inclusion in nutritional situational
+interventions that targets communities, at the
+analyses, the needs of this population will continue to be
+same time as households and individuals.
+excluded from the planning, financing and appropriate
+programmatic response. It is therefore essential to not
+only include pregnant and breastfeeding women and
+adolescent girls in any nutritional assessments that will be
+conducted in your area, but also to invest in documenting
+the practice, to help with knowledge generation and
+learning. A summary of the key research gaps are outlined
+in Box 10.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 35
+ |  |  | 
+BOX 9. |  |  | 
+ | Sphere minimum standards |  | 
+ |  |  | 
+The Sphere minimum standards are based
+on the Humanitarian Charter, which outlines the
+ethical and legal principles underpinning the Sphere
+project. Started in 1997, Sphere aims to improve
+the quality and accountability of humanitarian
+assistance across four main lifesaving areas: WASH;
+food security and nutrition; shelter and settlement;
+and health. Its minimum standards and indicators,
+which can be used to track progress, are outlined in
+the Sphere Handbook, which is regularly updated
+and reflects Sphere’s commitment to a principled
+and rights‑based humanitarian response. It is based
+on fundamental respect for people’s right to be fully
+involved in decisions regarding their recovery. |  |  | 
+ |  |  | 
+The handbook can be found online in English,
+French, Spanish and Arabic. |  |  | 
+ |  |  | 
+The specific recommendations relevant for women’s
+nutrition are detailed in Annex 3. |  |  | 
+
+BOX 10.
+Research gaps for pregnant
+and breastfeeding women
+and adolescent girls, relevant to
+humanitarian programming
+
+• Evidence on women’s health and nutritional
+status as outcomes of interventions (as opposed
+to infant/child outcomes (e.g., low birthweight).
+
+• Research examining intervention outcomes on
+women’s nutritional status (e.g., MUAC, weight or
+BMI) and/or anaemia.
+
+• Evidence coming from humanitarian contexts;
+a body of evidence around ‘what works’ in
+humanitarian situations.
+
+• Studies that follow comparable/standard design
+and modality (including ration sizes where
+supplements are provided) so that intervention
+results can be compared and contrasted and
+studies can contribute to a body of evidence.
+At present, the heterogeneity between studies
+makes it difficult to draw compelling conclusions.
+
+• Separate studies and/or analysis of pregnant
+adolescents versus pregnant women.
+
+• Studies specific to breastfeeding women.
+
+• Studies that examine how outcomes can
+be amplified by implementing a package of
+interventions that targets communities, at the
+same time as households and individuals.
+5. Important
+considerations
+for programming
+5.1 Preparedness secondary information and triangulation of data from
+different sources.
+Preparedness is essential to promote a timely, effective and
+efficient nutrition response. Where there is a cluster/sector • Ensure sex and age disaggregated data are available for
+for nutrition at country level, there is also likely to be an mapping nutrition vulnerabilities, for people in need and
+emergency response preparedness (ERP) plan, developed calculations of target numbers, and any prioritization
+in collaboration with the government and partners. methodologies (as per HNO/HRP).
+• Consult women and adolescent girls on preferred
+In countries with no cluster/sector, practitioners need to
+modalities of assistance (service-based, in-kind or cash/
+investigate where the emergency preparedness planning
+voucher).
+processes are supported. This may be the Ministry of
+Health, the National Disaster Management Authority or an • Consider evaluating risks associated with GBV
+equivalent body. and physical safety when accessing services and
+humanitarian assistance.
+The GNC has developed a toolkit that outlines an ERP
+process to support nutrition clusters/sectors in developing • Ensure nutrition practitioners and first responders are
+an actionable ERP plan. This includes eight steps, from sensitized, as part of capacity building plans, on how to
+risk analysis and monitoring through to operational receive disclosures of GBV safely and supportively, and
+arrangements and preparedness actions. be able to provide up-to-date information on available
+GBV services (i.e., use referral pathways).
+It is important to consider and include pregnant and
+breastfeeding women and adolescent girls throughout this
+Plan for operational arrangements to coordinate and
+structured ERP process. Key steps where it is important to
+deliver response:
+factor in these special needs include:
+• Ensure necessary guidelines, protocol and training
+Scenario definition:
+materialsa are available to guide a response to identified
+• Anticipate the plausible chain of events following a needs.
+predictable shock that will negatively impact and/
+• Identify where there are capacity gaps in programming
+or affect pregnant and breastfeeding women and
+for pregnant and breastfeeding women and adolescent
+adolescent girls (e.g., population displacement during
+girls and inform a capacity strengthening plan.
+which decision-making power may shift, access to
+markets may change, or access to and demand for • Ensure that assessment methodologies and tools
+health and nutrition services may be affected). include an evaluation of the needs of pregnant and
+breastfeeding women and adolescent girls, and that
+Response analysis and response design: these needs are addressed in nutrition advocacy
+strategies and activities.
+• Map nutrition vulnerabilities with focus on pregnant and
+breastfeeding women and adolescent girls, layered with • Map the necessary supplies and stocks, and identify and
+disaster risks, to identify areas of greatest vulnerability. accelerate procedures for procurement and delivery.
+• Ensure needs of this population are taken into • Seek engagement with women-led/women’s rights
+consideration (see section 1) through the review of organizations in all steps of ERP planning. In the
+preparedness phase, identify and build partnerships with
+women-led civil society and organizations.
+a A short training course on maternal nutrition is available on Agora.
+36 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+5. Important considerations for
+programming
+BOX 11. between inaccessible environments and a person who
+How to access technical support has long-term impairments. Inclusion can be achieved
+from the GNC when people work to break down physical barriers, when
+services are accessible to everyone, when policies equally
+If specific technical questions arise related to
+benefit all individuals, and when communications reach
+preparedness or at any phase of a nutrition
+every person, regardless of the disability that they are
+response, the Global Nutrition Cluster can be
+living with. Below are some specific actions to consider
+contacted for technical support through the GNC
+in designing a nutrition response for pregnant and
+webpage.
+breastfeeding women and adolescent girls:
+5.2 Advocacy • Ensure that needs assessments are inclusive of women
+and adolescent girls with disabilities, who commonly
+Improving maternal nutrition status is foundational for
+face barriers accessing nutrition interventions in
+healthy and strong families and communities. It also
+emergencies. This includes disaggregating household
+helps countries develop their human capital and become
+survey data using the Washington Group questions,a
+economically self-reliant. Historically, collective efforts
+and including women and adolescent girls with
+within the global humanitarian and development sectors
+disabilities in any qualitative approaches (such as key
+have been mostly directed towards child nutrition.
+informant interviews or focus group discussions). In
+However, in humanitarian settings, women and adolescent
+some cases, this may require dedicated outreach to
+girls often bear the brunt of the crisis, with serious impacts
+engage with more marginalized women and adolescent
+for their own nutritional status as well as their ability to
+girls, such as those who have more severe physical or
+support healthy pregnancies and maintain optimal infant
+intellectual disabilities.
+feeding practices and caregiving roles. Female-headed
+households are often especially vulnerable. • Conduct accessibility audits of all nutrition programming
+for pregnant and breastfeeding women and adolescent
+As mentioned throughout this guidance document, it
+girls to identify physical, communication and other
+is imperative that the needs of vulnerable women and
+barriers to access. These audits should ideally be done
+adolescent girls, particularly those who are pregnant or
+in a participatory way, engaging women and adolescent
+breastfeeding, are properly assessed. Without a clear
+girls with disabilities in identifying barriers to access,
+understanding of what their needs are, it is unlikely
+and potential solutions. Routine monitoring of the
+that they will subsequently be included in planning and
+accessibility of nutrition interventions, including through
+service provision. Consistent advocacy messaging is
+disaggregating indicators on access by disability, is also
+essential, directed towards increasing investments and
+encouraged.
+triggering policy change to adopt and scale maternal
+nutrition interventions so that pregnant and breastfeeding • Recognizing the potential barriers in humanitarian
+women and adolescent girls can be effectively targeted contexts, work towards nutrition education and
+and reached with appropriate services, across multiple counselling being delivered in accessible and inclusive
+humanitarian contexts. Once a nutrition cluster is activated, formats, including for women and adolescent girls with
+an advocacy brief is usually developed to help bring hearing, visual and intellectual disabilities.
+attention to the needs. Annex 2 outlines some generic
+• Work towards nutrition interventions that address the
+advocacy messages that may be adapted for inclusion in
+specific nutrition needs of women and adolescent girls
+these advocacy briefs and advocacy opportunities, as well
+with disabilities. This may include addressing eating
+as funding proposals.
+difficulties or specific dietary requirements.
+5.3 Disability inclusion • Engage with local organizations for persons with
+disabilities, particularly those led by women, in the
+Fifteen per cent of the world’s population – at least 1 billion
+planning, implementation and monitoring of nutrition
+people – have some form of disability, whether present
+interventions for pregnant and breastfeeding women
+at birth or acquired later in life. Inclusion starts with the
+and girls.
+understanding that disability is the result of interactions
+a See: https://www.washingtongroup‑disability.com/question‑sets/
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 37
+
+BOX 11.
+How to access technical support
+from the GNC
+
+If specific technical questions arise related to
+preparedness or at any phase of a nutrition
+response, the Global Nutrition Cluster can be
+contacted for technical support through the GNC
+webpage.
+5.5 GBV risk mitigation
+IASC has clearly stated: “All humanitarian actors must
+be aware of the risks of GBV and – acting collectively to
+ensure a comprehensive response – prevent and mitigate
+these risks as quickly as possible within their areas of
+operation. Failure to take action against GBV represents
+a failure by humanitarian actors to meet their most basic
+responsibilities for promoting and protecting the rights of
+affected populations.”59
+In most settings, women and adolescent girls are the
+primary users of nutrition services, meaning that –
+based on global statistics – one in three individuals
+who come into contact with nutrition programming has
+experienced GBV at some point in their lifetime. Because
+nutrition services tend to be highly valued and trusted
+within communities, they are also a place where GBV
+survivors seek support to address the consequences
+of violence, particularly in locations where specialized
+GBV response services are not available. As such,
+proactively identifying and addressing GBV-related risks
+within nutrition programming is critical, both from a do
+no harm perspective, but also as a means of improving
+the efficiency and effectiveness of nutrition programmes.
+Some basic GBV risk mitigation actions that can be
+implemented by nutrition staff include:
+5.4 Accountability to affected
+populations • Utilizing safety audits (sample tool from South Sudan
+available here) to identify/implement necessary
+Accountability to affected populations is defined as an
+structural changes and/or service delivery adaptations.
+active commitment to use power responsibly by taking
+account of, giving account to, and being held to account by • Increasing the proportion of female staff and
+the people humanitarian organizations seek to assist.57 community nutrition volunteers.
+It is strongly recommended that pregnant and • Training frontline nutrition staff on how to safely and
+breastfeeding women and adolescent girls be consulted, appropriately respond to GBV disclosures (GBV Pocket
+given their unique roles in family, household, and Guide)
+community structures. This ensures their knowledge and
+• Making consultations with women and adolescent
+desires are reflected in programme design and that the
+girls a standard component of programmatic
+nutrition response does not cause any unintentional harm.
+monitoring and evaluation.
+The GNC has developed the Operational Framework on • Other specific recommendations are available in the
+Accountability to Affected Populations58 for nutrition IASC GBV Guidelines, Nutrition Thematic Area
+clusters. The framework offers practical examples of Guide.
+what accountability looks like when applied in a nutrition
+response and ideas for performance indicators to measure
+progress. The framework outlines actions for the domains
+of transparency/information sharing, participation, and
+feedback and complaints.
+38 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Annex 1
+Table of most useful guidance sources
+Year Author Title Link
+2023 WHO Guideline on the prevention WHO guideline on the prevention and
+and management of wasting management of wasting and nutritional oedema
+and nutritional oedema (acute (acute malnutrition)in infants and children under
+malnutrition) in infants and children 5 years
+under 5 years
+2022 WHO Guideline for integration of WHO guide for integration of perinatal mental
+perinatal mental health in maternal health in maternal and child health services
+and child health services
+2022 UNICEF UNICEF Programming Guidance: Programme Guidance on Maternal Nutrition |
+Prevention of malnutrition UNICEF
+in women before and during
+pregnancy and while breastfeeding
+2022 WHO WHO recommendations on WHO recommendations on maternal and
+maternal and newborn care for a newborn care for a positive postnatal
+positive postnatal experience experience
+2022 Interagency working Success Depends on Collaboration Success Depends on Collaboration: Cross‑
+group on reproductive Cross‑Sector: Technical Brief on Sector Technical Brief on Maternal and Newborn
+health in crises Maternal and Newborn Health and Health and Nutrition in Humanitarian Settings
+Nutrition in Humanitarian Settings | Inter‑Agency Working Group on Reproductive
+Health in Crises (iawg.net)
+2018 Sphere Association Sphere Handbook: Humanitarian The Sphere Handbook: Humanitarian Charter
+charter and Minimum Standards in and Minimum Standards in Humanitarian
+Humanitarian Response Response (Fourth Edition) (spherestandards.org)
+2018 Interagency working Field Manual on Reproductive IAWG | Inter‑Agency Working Group on
+group on reproductive Health in Humanitarian Settings Reproduction Health in Crises (iawgfieldmanual.
+health in crises com)
+2019 WHO Essential Nutrition Actions Essential nutrition actions: mainstreaming
+nutrition through the life‑course (who.int)
+2016 WHO WHO recommendations on WHO recommendations on antenatal care for a
+antenatal care for a positive positive pregnancy experience
+pregnancy experience
+2011 United Nations High Guidelines for selective feeding: UNHCR Guidelines for Selective Feeding.pdf
+Commissioner for The management of malnutrition in (inee.org)
+Refugees (UNHCR)/WFP emergencies
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 39
+Annex 2
+Generic advocacy messages for
+pregnant and breastfeeding women and
+adolescent girls
+• No women or girl should be denied their right to the • Anaemia is the leading cause of maternal mortality
+highest possible standard of health and nutrition, and globally, the prevalence of anaemia in pregnant
+especially during pregnancy and breastfeeding. For women has remained persistently high at 30 percent
+women and adolescent girls living in fragile settings since 2000. Almost 1 in 3 adolescent girls and women
+the needs are compounded. Women and adolescent (571 million) between the ages of 15 and 49 years
+girls right to nutrition must be prioritized in humanitarian suffer from anaemia, a preventable condition commonly
+responses. caused by iron deficiency. No region is on track to meet
+the global targets to reduce anaemia by half, and low
+• To protect the rights of pregnant women and their
+birth weight by 30 percent by 2030.
+children, there is an urgent need to scale up investment
+in adequate nutrition and quality antenatal services for • Multiple micronutrient supplements (MMS) containing
+women and adolescent girls, especially in fragile and 15 essential vitamins and minerals in a single tablet - are
+vulnerable settings. a safe and cost-effective way to prevent anaemia and
+improve the nutritional status of pregnant women and
+• Globally, nearly 1.2 billion women and adolescent
+should be accessible to all pregnant individuals as part
+girls suffer from deficiencies in vitamins and other
+of improved antenatal care services. MMS has been
+essential nutrients such as iron, zinc, folate, and iodine.
+shown to reduce low birthweight by 14%, pre-term birth
+Malnutrition before and during pregnancy affects both
+by 7%, and stillbirth by 8%.
+the mother and child by increasing the mother’s risk of
+life-threatening conditions such as high blood pressure, • Prioritizing women and adolescent girls in humanitarian
+eclampsia, and severe anaemia as well as increasing the responses is not just a matter of equity, it is essential
+infant’s risk of stillbirth or premature birth. for the success of interventions. Women and
+adolescent girls often face disproportionate risks during
+• Undernutrition weakens adolescent girls’ and women’s
+crises, including increased violence, health risks, and
+immunity to infections and other life-threatening
+economic instability. By focusing on women’s and
+complications. Poor nutrition also hinders girls’ and
+adolescent girls specific needs, the response addresses
+women’s ability to learn, earn, and thrive.
+the vulnerabilities and barriers that prevent them from
+• At least 49 million adolescent girls (10 - 19 years) and accessing essential services and resources.
+154 million women (20 - 49 years) are underweight
+• There is an urgent need to increase investments to
+due to the lack of access to nutritious and diverse diets
+scale up efforts for the reduction of malnutrition in
+required to maintain a healthy body weight. South Asia,
+women and adolescent girls, primarily in vulnerable
+West and Central Africa, and Eastern and Southern
+settings marked by extreme poverty, humanitarian
+Africa are the three regions with the highest proportion
+crises, and climate-related risks.
+of underweight and anaemia among adolescent girls
+and women. • Governments and partners must prioritize the collection
+of data to assess the nutritional needs of women and
+• Passed down through generations from mother to child,
+adolescent girls and mobilize funding for effective
+malnutrition has lifelong consequences for women and
+programming across multiple systems, including health
+their children. For girls that survive and go on to have
+and social protection.
+children, they are more likely to give birth to infants
+more vulnerable to stunting and/or wasting, prolonging
+a vicious cycle of inter-generational poverty and
+undernutrition.
+40 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Annex 3
+Sphere Minimum Standards
+– Specific recommendations for women and adolescent girls
+Standard 2 on food security and nutrition: • If the needs of pregnant and breastfeeding women
+are not met in food, or cash or voucher assistance
+• Developing an appropriate food response requires a
+programmes, target pregnant and breastfeeding women
+full understanding of the unique nutritional needs of
+with fortified food. Give micronutrient supplements in
+pregnant and breastfeeding women, infants and children,
+accordance with WHO recommendations.
+older people and persons with disabilities. Improving
+food security at the household level also requires an • Organise psychosocial support for distressed mothers,
+understanding of different roles. Women, for instance, including referral to mental health services as
+often play a greater role in the planning and preparation necessary. Arrange appropriate support for mothers
+of food for their households. with disabilities. Create safe places in camp and other
+collective settings for women to breastfeed, such as
+• Provide clear information on the importance of
+baby friendly spaces with exclusive breastfeeding areas.
+exclusive breastfeeding in children up to six months,
+and continued breastfeeding for children from 6 to 24 • Mothers living with HIV should be supported to
+months, for both the physical and psychological health of breastfeed for at least 12 months and up to 24 months
+mother and child. or longer while receiving anti-retroviral therapy. If anti-
+retroviral drugs are not available, choose the strategy
+• Admit breastfeeding mothers of acutely malnourished
+that gives infants the greatest chance of HIV-free
+infants under six months to supplementary feeding
+survival.
+programmes, independent of maternal nutrition status.
+• Gender-based violence, gender inequality and nutrition
+• Protect, promote and support exclusive breastfeeding in
+are often inter-related. Domestic violence can pose a
+infants aged 0–5 months, and continued breastfeeding
+threat to the health and well-being of women and their
+in children aged six months to two years.
+children. Nutrition staff should provide supportive and
+• Provide access to skilled breastfeeding counselling for confidential referral for caregivers or children exposed to
+pregnant and breastfeeding mothers. gender-based violence or child abuse.
+• Target mothers of all newborns with support for early • Much other guidance for treatment of wasting and
+initiation of exclusive breastfeeding. micronutrient deficiencies, as well as food distribution
+programmes, will be relevant for all the population.
+• Provide simple guidance for exclusive breastfeeding in
+maternity services. • Use community-based risk assessments and other
+participatory monitoring to counter any patterns that
+• Where mixed feeding is practised in infants aged 0–5
+endanger particular groups or individuals. For example,
+months, support transitioning to exclusive breastfeeding.
+distributing fuel and/or fuel-efficient stoves may reduce
+• Provide daily supplements to pregnant and breastfeeding the risks of physical and sexual assault for women and
+women, including one daily requirement of multiple adolescent girls.
+micronutrients to protect maternal stores and breastmilk
+• Supplemental cash transfers, especially to vulnerable
+content, whether the women receive fortified rations or
+households or individuals, such as women- and child
+not.
+headed households or households with people with
+• If multiple micronutrient products containing iron are not disabilities, can reduce the risk of sexual exploitation and
+available, provide daily iron and folic acid supplements to child labour.
+pregnant women and those who have given birth in the
+past 45 days. Continue iron and folic acid supplements
+Food Assistance Standard 6.1
+when already provided.
+• Ensure that children aged 6-24 months have access
+• Prioritise pregnant and breastfeeding women for access
+to complementary foods and that pregnant and
+to food, cash or voucher transfers and other supportive
+breastfeeding women have access to additional
+interventions.
+nutritional support.
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 41
+Annex 3. Minimum Sphere
+Standards
+• While nutritional value is the primary consideration in • Where there is high to moderate malaria transmission,
+providing food assistance, the commodities should be provide LLINs to severely malnourished people and
+familiar to the recipients. They should also be consistent households, pregnant women, children under age five
+with religious and cultural traditions, including any food years, unaccompanied children and people living with
+taboos for pregnant or breastfeeding women. HIV. Then prioritise people in supplementary feeding
+programmes, households with children under age five
+• Children aged 6–59 months, pregnant and lactating
+and households of pregnant women. Give pregnant
+women, people living with HIV and other vulnerable
+women chemoprophylaxis according to national
+groups may be targeted for supplementary foods, or
+protocols and resistance patterns. In areas with high
+they may be linked to nutrition treatment and prevention
+malnutrition and measles mortality, consider targeted
+strategies.
+seasonal malaria chemoprophylaxis.
+• Specific support may be needed to ensure that older
+• Provide all visibly pregnant women with clean delivery
+people, pregnant and breastfeeding women, separated
+packages when access to skilled health providers and
+and unaccompanied children, and persons with
+healthcare facilities cannot be guaranteed.
+disabilities can collect and retain their entitlements.
+Consider having other community members assist • Coordinate with the nutrition sector to ensure that
+them, or provide them with more frequent, smaller pregnant and breastfeeding women are referred to
+rations. nutrition services as appropriate, such as for targeted
+supplementary feeding.
+• MUAC may be used as a screening tool for pregnant
+women, for example as a criterion for entry into a
+feeding programme. Given their additional nutritional
+needs, pregnant women may be at greater risk than
+other groups in the population. MUAC does not change
+significantly through pregnancy.
+42 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings
+Endnotes https://www.unicef.org/media/136876/file/ 25 Budiono, N., Dewi, D. and Dewi, S. (2022).
+Full%20report%20(English).pdf Association Between Third Trimester
+13 Inter-Agency Standing Committee. Hu- Mid-Upper Arm Circumfrence (MUAC) and
+1 United Nations Children’s Fund (2020). Core manitarian Planning. Available at: https:// Anemia in Neonatus. Journal of Widya Medi-
+commitments for children in humanitarian interagencystandingcommittee.org/humani- ka Junior, 205–209. Available at: https://doi.
+action. New York : UNICEF. tarian-planning org/10.33508/jwmj.v4i3.4097.
+2 United Nations Children’s Fund (2023). Ma- 14 Global Nutrition Cluster (2021). Nutrition 26 Madeghe, B.A., Kogi-Makau, W., Ngala, S.,
+ternal Nutrition Programming Guidance. New Humanitarian Needs Analysis Guidance. & Kumar, M. (2021). Nutritional Factors As-
+York: UNICEF. Available at: https://www. Available at: https://www.nutritioncluster. sociated With Maternal Depression Among
+unicef.org/media/115361/file/Maternal%20 net/sites/nutritioncluster.com/files/2021-06/ Pregnant Women in Urban Low-Income
+Nutrition%20Programming%20Guidance. NC_Nutrition%20Humanitarian%20 Settlements in Nairobi, Kenya. Food and
+pdf Needs%20Analysis%20Guidance_V2_0.pdf Nutrition Bulletin. 42(3), 334-346. Available
+at: doi:10.1177/03795721211025123
+3 World Health Organization (‎2023)‎. WHO 15 World Health Organization (1995). Phys-
+guideline on the prevention and manage- ical status: the use and interpretation of 27 Ververs, M.T., Antierens, A., Sackl, A.,
+ment of wasting and nutritional oedema anthropometry: report of a WHO Expert Staderini, N., & Captier, V. (2013). Which
+(‎acute malnutrition)‎ in infants and children Committee. Technical Report Series No. anthropometric indicators identify a pregnant
+under 5 years. Geneva: World Health Orga- 854. Geneva: WHO. Available at: http://wh- woman as acutely malnourished and predict
+nization. Available at: https://iris.who.int/ qlibdoc.who.int/trs/WHO_TRS_854. pdf. adverse birth outcomes in the humanitarian
+context? PLoS Currents, 5 10.1371/currents.
+handle/10665/376075 16 DataDent (2023). Linking food security and
+dis.54a8b618c1bc031ea140e3f2934599c8
+4 Lelijveld, N., Brennan, E., Wrottesley, S.V., nutrition through data: Metrics to use and
+Akwanyi, B, & James, P.T. (2022). Nutrition core competencies needed for food and 28 Kapil, S. (2022). Maternal Anthropometry
+of women and adolescent girls in humani- nutrition data literacy. Available at: https:// and Current Nutritional Interventions to
+tarian contexts: Current state of play. Emer- datadent.org/2023/07/19/linking-food-se- Prevent Adverse Birth Outcomes in the Hu-
+gency Nutrition Network (ENN): Kidlington, curity-and-nutrition-through-data-metrics- manitarian Context: A Systematic Review.
+Oxford, UK. Available at: www.ennonline. to-use-and-core-competencies-needed-for- Emory University. Available at: https://etd.li-
+net/humanitariannutritionforwomen food-and-nutrition-data-literacy/ brary.emory.edu/concern/etds/st74cr77s?lo-
+cale=en
+5 United Nations Children’s Fund (UNICEF) 17 Save the Children and Okular Analytics
+(2023). Undernourished and Overlooked: A (2018). Basic Needs Assessment Guidance 29 World Health Organization (2016). WHO
+global nutrition crisis in adolescent girls and and Toolbox Part 1. Available at: https:// recommendations on antenatal care for
+women. New York: UNICEF. Available at: reliefweb.int/report/world/basic-needs-as- a positive pregnancy experience. WHO:
+https://www.unicef.org/media/136876/file/ sessment-guidance-and-toolbox Geneva. Available at: https://www.who.int/
+publications/i/item/9789241549912
+Full%20report%20(English).pdf 18 SMART. MUAC Data Collection Tool.
+6 United Nations Children’s Fund (UNICEF) Availablea at: https://smartmethodolo‑ 30 Keats, E.C. et al. (2021). Effective interven-
+(2023). Undernourished and Overlooked: A gy.org/survey‑planning‑tools/updat‑ tions to address maternal and child malnutri-
+global nutrition crisis in adolescent girls and ed‑muac‑tool/ tion: an update of the evidence. The Lancet.
+Child & Adolescent Health, 5(5), 367–384.
+women. New York: UNICEF. Available at: 19 World Health Organization (2016). WHO
+Available at: https://doi.org/10.1016/S2352-
+https://www.unicef.org/media/136876/file/ recommendations on antenatal care for a
+4642(20)30274-1
+Full%20report%20(English).pdf positive pregnancy experience. WHO: Ge-
+7 Hytten, F.E. 1980. Nutrition. Pp. 163–192 neva. Available at: https://www.who.int/ 31 Food and Agriculture Organization, United
+in F. Hytten, editor; and G. Chamberlain, publications/i/item/9789241549912 Nations High Commissioner for Refugees,
+United Nations Children’s Fund, World Food
+editor, eds. Clinical Physiology in Obstetrics. 20 Aubel, J., Martin, S.L., & Cunningham,
+Programme, World Health Organization
+Blackwell Scientific Publications, Oxford. K. (2021). Introduction: A family systems
+(2020). Global action plan on child wasting: a
+8 Most, J., Dervis, S., Haman, F., Adamo, K. approach to promote maternal, child and framework for action to accelerate progress
+B., & Redman, L. M. (2019). Energy Intake adolescent nutrition. Maternal and Child in preventing and managing child wasting
+Requirements in Pregnancy. Nutrients, 11(8), Nutrition, 17,13228. Available at: https://doi. and the achievement of the Sustainable
+1812. Available at: https://www.ncbi.nlm. org/10.1111/mcn.13228 Development Goals. Available at: https://
+nih.gov/pmc/articles/PMC6723706/ 21 Mishra K.G., Bhatia V., & Nayak, R. (2020). cdn.who.int/media/docs/default-source/
+9 van Raaij, J., Schonk, C.M., Vermaat-Miede- Association between mid-upper arm circum- nutritionlibrary/publications/malnutrition/
+ma, S.H., Peek, M., & Hautvast, J. (1991). ference and body mass index in pregnant global-action-plan-child-wasting_58c36b82-
+Energy cost of lactation, and energy balanc- women to assess their nutritional status. d381-41c8-96f8-19332a8ea168.pdf?s-
+es of well-nourished Dutch lactating women: Journal of Family Medicine and Primary fvrsn=79760143_3&download=true
+Reappraisal of the extra energy require- Care, 9(7), 3321-3327. Available at: 10.4103/ 32 Ciulei, M.A. et al. (2023). Nutritious supple-
+ments of lactation. The American Journal jfmpc.jfmpc_57_20. mental foods for pregnant women from food
+of Clinical Nutrition, 53, 612-9. Available at: 22 Fakier, A., Petro, G., & Fawcus, S. Mi-upper insecure settings: Types, nutritional compo-
+10.1093/ajcn/53.3.612. arm circumference: A surrogate for body sition, and relationships to health outcomes.
+10 Brabin, B.J., Hakimi, M., & Pelletier D. mass index in pregnant women. South Afri- Current Developments in Nutrition, 7, 6.
+(2001). An analysis of anemia and pregnan- can Medical Journal. 107. 606. Available at: https://www.sciencedirect.com/science/
+cy-related maternal mortality. Journal of https://pubmed.ncbi.nlm.nih.gov/29025451/ article/pii/S2475299123247678
+Nutrition 131(2S-2),604S-14S; discussion 23 Widyantari, K., Dayani, T., & Hidayati, R. 33 Bill and Melinda Gates Foundation. (2017).
+614S-5S. (2023). Anemia And Associated Risk Factors Framework and specifications for the nutri-
+11 James, P. Wrottesley, S., Lelijveld, N., Among Pregnant Women: A Systematic tional composition of a food supplement for
+Brennan, E., Fenn, B., Menezes, R. &Mates, Literature Review. International Health pregnant and lactating women (PLW) in un-
+E. (2022). Women’s nutrition: A summary of Conference STIKes Panca Bhakti (IHCPB), dernourished and low-income settings. Avail-
+evidence, policy and practice including ado- 1(1), 1-27. Available at: http://ejournal.pan‑ able at: https://dqo52087pnd5x.cloudfront.
+lescent and maternal life stages. Emergency cabhakti.ac.id/index.php/ihcpb/article/ net/posters/docs/gatesopenres-187946.pdf
+Nutrition Network (ENN): Kidlington, Oxford, view/244 34 WHO, WFP, UNICEF. (2007). Preventing
+UK. 24 Berhe, B. et al. (2018). Prevalence of anemia and controlling micronutrient deficiencies
+12 United Nations Children’s Fund (UNICEF) and associated factors among pregnant in populations affected by an emergency:
+(2023). Undernourished and Overlooked: A women in Adigrat General Hospital, Tigrai, multiple vitamin and mineral supplements
+global nutrition crisis in adolescent girls and northern Ethiopia. BMC Research Notes, for pregnant and lactating women, and for
+women. New York: UNICEF. Available at: 12(1):310. Available at: https://www.ncbi. children aged 6 to 59 months. https://www.
+nlm.nih.gov/pmc/articles/PMC6544916/ who.int/publications/m/ item/WHO-WFP-
+Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings | 43
+UNICEF-statement- micronutrients-deficien- Available at: https://www.mdpi.com/2072- ability to Affected Population. Available at:
+cies-emergency 6643/13/6/1766 https://www.nutritioncluster.net/sites/nutri-
+35 World Health Organization (2016). WHO 47 Augusto, A.L.P. et al. (2020). Household tioncluster.com/files/2020-04/15153_v04_
+recommendations on antenatal care for a food insecurity associated with gestation- NutritionFramework_AAP_PRINT.pdf
+positive pregnancy experience. Geneva: al and neonatal outcomes: a systematic 59 Inter-Agency Standing Committee (2021).
+WHO. Available at: https://www.who.int/ review. BMC Pregnancy Childbirth, 20, 229. Guidelines for Integrating Gender-Based Vi-
+publications/i/item/9789241549912 Available at: https://bmcpregnancychildbirth. olence Interventions in Humanitarian Action
+36 World Health Organization (2016). WHO biomedcentral.com/articles/10.1186/s12884- Camp Coordination and Camp Management
+recommendations on antenatal care for a 020-02917-9 Food Security and Agriculture Reducing risk,
+positive pregnancy experience. Geneva: 48 Ecker, O., Maystadt, J.F. & Guo, Z. (2019). promoting resilience and aiding recovery.
+WHO. Available at: https://www.who.int/ Can Unconditional Cash Transfers Mitigate Nutrition thematic area guide, page 21. Avail-
+publications/i/item/9789241549912 the Impact of Civil Conflict on Acute Child able at: https://interagencystandingcommit-
+37 World Health Organization (2017). Nutritional Malnutrition in Yemen? Evidence from the tee.org/sites/default/files/migrated/2021-03/
+Anaemias: Tools for Effective Prevention and National Social Protection Monitoring Sur- IASC%20Guidelines%20for%20Integrat-
+Control. Geneva: WHO. Available at: http:// vey. MENA working papers 17, International ing%20Gender-Based%20Violence%20
+apps.who.int/iris/bitstream/handle/106 Food Policy Research Institute (IFPRI). Interventions%20in%20Humanitarian%20
+65/259425/9789241513067‑eng.pdf?se‑ Available at: https://ebrary.ifpri.org/utils/ Action%2C%202015.pdf
+quence=1 getfile/collection/p15738coll2/id/133055/
+filename/133264.pdf
+38 World Health Organization (2016). WHO
+recommendations on antenatal care for a 49 Kabeer, N. (1999). Resources, agency,
+positive pregnancy experience. Geneva: achievements: Reflections on the measure-
+WHO. Available at: https://www.who.int/ ment of women’s empowerment. Develop-
+publications/i/item/9789241549912 ment and Change. Available at: https://doi.
+org/10.1111/1467‑7660.00125
+39 United Nations Children’s Fund (2021).
+UNICEF Technical Brief. Counselling to Im- 50 Riddle, A. et al. (2021). PROTOCOL: The ef-
+prove Maternal Nutrition. Considerations for fects of empowerment-based nutrition inter-
+programming with quality, equity and scale. ventions on the nutritional status of women
+New York: UNICEF. https://www.unicef. of reproductive age in low- and middle-in-
+org/media/114566/file/Maternal%20Nutri‑ come countries. Campbell Systematic Re-
+tion%20Counselling%20Brief.pdf view, 17(3). Available at: https://www.ncbi.
+nlm.nih.gov/pmc/articles/PMC8988768/
+40 FANTA (2016). MODULE 3: Nutrition Edu-
+cation and Counseling. Available at: https:// 51 World Vision (2020). A Gender-Transfor-
+www.fantaproject.org/sites/default/files/ mative Framework for Nutrition Advancing
+resources/NACS-Module-3-Counseling- Nutrition and Gender Equality Together.
+May2016.pdf World Vision Canada 2020. Available at:
+https://www.gendernutritionframework.
+41 World Health Organization. Nutrition Coun-
+org/_files/ugd/c632d7_a7d415dcfd8b‑
+selling During Pregnancy. Last updated 9 Au-
+483288c8de14fa3d4744.pdf
+gust 20213. Available at: https://www.who.
+int/tools/elena/interventions/nutrition-coun- 52 Inter-Agency Standing Committee (2021).
+selling-pregnancy#:~:text=Nutrition%20ed- Gender With Age Marker: Nutrition Tip
+ucation%20and%20counselling%20is%20 Sheet. Available at: https://www.iascgen-
+a%20widely%20used,through%20suffi- derwithagemarker.com/wp-content/up-
+cient%20and%20balanced%20protein%20 loads/2021/02/Nutrition-Tipsheet.pdf
+and%20energy%20intake 53 Lelijveld, N., Brennan, E., Akwanyi, B.,
+42 United Nations Children’s Fund. Social and Wrottesley, S.V., &. James, P.T. (2022).
+Behavior Change. Available at: https://www. Nutrition of women and adolescent girls
+unicef.org/social-and-behaviour-change in humanitarian contexts: current state of
+play. Emergency Nutrition Network (ENN):
+43 Global Technical Assistance Mechanism
+Kidlington, Oxford, UK. October 2022.
+for Nutrition (2020). Supportive Spaces for
+Infant and Young Child Feeding in Emergen- 54 World Health Organization (2022). WHO
+cies Technical Brief. Available at: https:// recommendations on maternal and newborn
+www.ennonline.net/attachments/3639/ care for a positive postnatal experience. Ge-
+Supportive‑Spaces‑for‑Infant‑and‑ neva: WHO. Available at: https://www.who.
+Young‑Child‑Feeding‑in‑Emergencies.‑ int/ publications/i/item/9789240045989
+Technical‑Brief‑September‑2020..pdf 55 Sphere Association. (2018). Sphere Hand-
+44 McKay, F.H. et al. (2022). Systematic Review book: Humanitarian Charter and Minimum
+of Interventions Addressing Food Insecurity Standards in Humanitarian Response,
+in Pregnant Women and New Mothers. fourth edition. Geneva: Sphere. Available at:
+Current Nutrition Reports, 11(3), 486-499. https://spherestandards.org/wp-content/
+Available at: https://www.ncbi.nlm.nih.gov/ uploads/Sphere-Handbook-2018-EN.pdf
+pmc/articles/PMC9381473/ 56 Global Nutrition Cluster (2020). Indicators
+45 Augusto, A.L.P. et al. (2020). Household registry (nutrition cluster). Available at:
+food insecurity associated with gestation- https://www.nutritioncluster.net/resources/
+al and neonatal outcomes: a systematic indicators-registry-nutrition-cluster
+review. BMC Pregnancy Childbirth, 20, 229. 57 Food and Agriculture Organization. FAO in
+Available at: https://bmcpregnancychildbirth. Emergencies Guidance Note: Accountabil-
+biomedcentral.com/articles/10.1186/s12884- ity to Affected Populations. Available at:
+020-02917-9 https://www.fao.org/fileadmin/user_upload/
+46 Gila-Díaz A, et al. (2021). Multidimensional emergencies/docs/Guidance%20Note_Ac-
+approach to assess nutrition and lifestyle countability_Publi.pdf
+in breastfeeding women during the first 58 Global Nutrition Cluster (2020). Nutrition
+month of lactation. Nutrients, 13(6), 1766. Cluster Operational Framework on Account-
+44 | Guidance on Protecting the Nutrition of Pregnant and Breastfeeding Women and Girls in Humanitarian Settings

@@ -1,0 +1,57 @@
+# ========================
+# Python / FastAPI backend
+# ========================
+
+# Cache and compiled files
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/*.pyd
+
+# Virtual environment
+digibull_rag/venv/
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+
+# Coverage / testing
+.coverage
+.tox/
+.mypy_cache/
+pytest_cache/
+htmlcov/
+
+# ========================
+# Frontend (Vite + Tailwind)
+# ========================
+
+# Node modules
+frontend/vite-project/node_modules/
+
+# Build output
+frontend/vite-project/dist/
+
+# Logs
+frontend/vite-project/npm-debug.log*
+frontend/vite-project/yarn-debug.log*
+frontend/vite-project/pnpm-debug.log*
+
+# ========================
+# Editor / OS
+# ========================
+
+# IDEs
+.vscode/
+.idea/
+
+# Swap files
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "total_chunks": 9146,
+  "total_words": 600088,
+  "total_characters": 3721997,
+  "categories": {
+    "pregnancy": 5591,
+    "mental_health": 1733,
+    "emergency_care": 834,
+    "postnatal_care": 899,
+    "nutrition": 62,
+    "general_health": 27
+  },
+  "chunk_size": 500,
+  "chunk_overlap": 100,
+  "files_processed": 29
+}

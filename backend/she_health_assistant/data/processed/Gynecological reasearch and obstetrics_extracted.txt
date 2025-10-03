@@ -1,0 +1,985 @@
+SOURCE: Gynecological reasearch and obstetrics.pdf
+EXTRACTION METHOD: pdfplumber
+============================================================
+
+vv
+ISSN: 2581-5288 DOI: https://dx.doi.org/10.17352/jgro
+014
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+PUORG
+LACINILC
+Received: 09 August, 2022
+Research Article Accepted: 27 August, 2022
+Published: 29 August, 2022
+Factors infl uencing period
+*Corresponding author: Opeyemi Oladunni,
+Adeleke University, Ede Osun State, Nigeria, Tel:
+poverty among female +2348055185294; E-mail:
+adolescent students in public Keywords: Period poverty; Menstrual-hygiene; Adoles-
+cents; Osun State
+secondary schools in EDE North, Copyright License: © 2022 Oladunni O, et al. This
+is an open-access article distributed under the
+terms of the Creative Commons Attribution License,
+Osun State which permits unrestricted use, distribution, and
+reproduction in any medium, provided the original
+author and source are credited.
+Opeyemi Oladunni*, Emmanuel-Ufuah Astril, Okenwe Great,
+https://www.peertechzpublications.com
+Abiodun Adedoyin Victoria, Omirenyi Ofi eh Chigozirim and
+Ajagbe Tijesunimi Favour
+Adeleke University, Ede Osun State, Nigeria
+Abstract
+Background: Period poverty, which includes a lack of access to menstrual products, can lead to poor menstrual hygiene by wearing pads or tampons for too long to
+manage what they have, absorbing menstrual blood with newspapers or dirty clothes, and not washing or washing the vagina with dirty water these unhealthy practices
+can lead to things like fungal infection, bacterial infection, yeast infection and Urinary Tract Infections (UTIs). Period poverty is a serious issue in Nigeria but is overlooked
+and understudied. The study assessed the level of period poverty among the respondents and the factors infl uencing period poverty.
+Methods: This study adopted a descriptive design to describe the factors associated with period poverty among public secondary school students in Ede, Osun state.
+A multistage sampling technique was used for the study. Descriptive and bivariate statistics were used to analyze the quantitative data, and the level of signifi cance was
+α .
+0.05
+Results: The mean age was 14.2 ± 3.8 years. 29.8% were from JSS1, 25.3% were from JSS2, 25.0% were from SSS1, and 19.9% were from SSS2. Results revealed
+that the majority 79.5% experienced intense period poverty, 14.1% were rated average, and 6.4% experienced less intense period poverty. 72.4% had personal factors that
+can infl uence period poverty, while 27.6% had personal factors that might not infl uence period poverty. 70.6% gave responses that show the school having conditions that
+can contribute to period poverty while 29.4% gave responses that show the school having conditions that would not contribute to period poverty. 76.6% had background
+factors that could infl uence Period Poverty, while 23.4% had background factors that might not infl uence period poverty.
+Conclusion: Curbing these factors that infl uence (increase) the rate of period poverty would reduce its effects.
+Abbreviations 10 - 15 years old and every 28 days, a female’s period lasts 3-7
+days on average which means 468 periods over 39 years/2,340
+UTIs: Urinary Tract Infections; GEM: Global Education days of menstruating/over 7 years of her life [1].
+Monitoring; UNESCO: United Nations Educational, Scientifi c
+and Cultural Organization; IBM: International Business For such an important stage of a woman’s life, she should
+Machines Corporation; SPSS: Statistical Package for the Social have access to everything she needs (information, materials,
+Sciences and resources) to manage herself during this period, regrettably,
+this is not the case. More than 1.2 billion women lack access
+Introduction
+to elementary amenities during their periods. Period poverty
+One of the natural occurrences in a woman’s life is has been linked to problems that women experience during
+menstruation. The average woman starts her period between menstruation [2,3].
+vv
+PUORG
+LACINILC
+ISSN: 2581-5288 DOI: https://dx.doi.org/10.17352/jgro
+Received: 09 August, 2022
+Research Article Accepted: 27 August, 2022
+Published: 29 August, 2022
+Factors infl uencing period
+*Corresponding author: Opeyemi Oladunni,
+Adeleke University, Ede Osun State, Nigeria, Tel:
+poverty among female +2348055185294; E-mail:
+adolescent students in public Keywords: Period poverty; Menstrual-hygiene; Adoles-
+cents; Osun State
+secondary schools in EDE North, Copyright License: © 2022 Oladunni O, et al. This
+is an open-access article distributed under the
+terms of the Creative Commons Attribution License,
+Osun State which permits unrestricted use, distribution, and
+reproduction in any medium, provided the original
+author and source are credited.
+Opeyemi Oladunni*, Emmanuel-Ufuah Astril, Okenwe Great,
+https://www.peertechzpublications.com
+Abiodun Adedoyin Victoria, Omirenyi Ofi eh Chigozirim and
+Ajagbe Tijesunimi Favour
+Adeleke University, Ede Osun State, Nigeria
+Abstract
+Background: Period poverty, which includes a lack of access to menstrual products, can lead to poor menstrual hygiene by wearing pads or tampons for too long to
+manage what they have, absorbing menstrual blood with newspapers or dirty clothes, and not washing or washing the vagina with dirty water these unhealthy practices
+can lead to things like fungal infection, bacterial infection, yeast infection and Urinary Tract Infections (UTIs). Period poverty is a serious issue in Nigeria but is overlooked
+and understudied. The study assessed the level of period poverty among the respondents and the factors infl uencing period poverty.
+Methods: This study adopted a descriptive design to describe the factors associated with period poverty among public secondary school students in Ede, Osun state.
+A multistage sampling technique was used for the study. Descriptive and bivariate statistics were used to analyze the quantitative data, and the level of signifi cance was
+α .
+0.05
+Results: The mean age was 14.2 ± 3.8 years. 29.8% were from JSS1, 25.3% were from JSS2, 25.0% were from SSS1, and 19.9% were from SSS2. Results revealed
+that the majority 79.5% experienced intense period poverty, 14.1% were rated average, and 6.4% experienced less intense period poverty. 72.4% had personal factors that
+can infl uence period poverty, while 27.6% had personal factors that might not infl uence period poverty. 70.6% gave responses that show the school having conditions that
+can contribute to period poverty while 29.4% gave responses that show the school having conditions that would not contribute to period poverty. 76.6% had background
+factors that could infl uence Period Poverty, while 23.4% had background factors that might not infl uence period poverty.
+Conclusion: Curbing these factors that infl uence (increase) the rate of period poverty would reduce its effects.
+Abbreviations 10 - 15 years old and every 28 days, a female’s period lasts 3-7
+days on average which means 468 periods over 39 years/2,340
+UTIs: Urinary Tract Infections; GEM: Global Education days of menstruating/over 7 years of her life [1].
+Monitoring; UNESCO: United Nations Educational, Scientifi c
+and Cultural Organization; IBM: International Business For such an important stage of a woman’s life, she should
+Machines Corporation; SPSS: Statistical Package for the Social have access to everything she needs (information, materials,
+Sciences and resources) to manage herself during this period, regrettably,
+this is not the case. More than 1.2 billion women lack access
+Introduction
+to elementary amenities during their periods. Period poverty
+One of the natural occurrences in a woman’s life is has been linked to problems that women experience during
+menstruation. The average woman starts her period between menstruation [2,3].
+014
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+PUORG
+LACINILC | ISSN: 2581-5288 DOI: https://dx.doi.org/10.17352/jgro | 
+ISSN: | 2581-5288
+OI: | https://dx.doi.org/10.17352/jgro
+ | 10 - 15 years old and every 28 days, a female’s period lasts 3-7
+days on average which means 468 periods over 39 years/2,340
+days of menstruating/over 7 years of her life [1].
+For such an important stage of a woman’s life, she should
+have access to everything she needs (information, materials,
+and resources) to manage herself during this period, regrettably,
+this is not the case. More than 1.2 billion women lack access
+to elementary amenities during their periods. Period poverty
+has been linked to problems that women experience during
+menstruation [2,3]. | 
+ |  | 014
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  | n public
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+Period poverty can be described as inadequate accessibility Methods
+to menstrual hygiene management, amenities, supplies, and
+information including but not limited to sanitary products, Study setting and design
+washing facilities, and waste management [4]. In addition,
+This study was conducted in four selected public secondary
+lack of access to menstrual products means that it can lead
+schools in Ede North, Osun state. The public secondary schools
+to poor menstrual hygiene, for instance, wearing pads or
+are CAC grammar school, Baptist high school, Timi Agbale
+tampons for too long to manage what they have, absorbing
+grammar school, and Mapo-arogun comprehensive high
+menstrual blood with newspapers or dirty clothes, and not
+school.
+washing or washing the vagina with dirty water. Bad menstrual
+hygiene practices are not limited to these. There are others
+This study adopted a descriptive cross-sectional study
+but these unhealthy practices can lead to things like fungal design to describe the factors infl uencing period poverty
+infections, bacterial infections, yeast infections, and Urinary among female adolescents in public secondary schools in Ede
+Tract Infections (UTIs). These complications can lead to things North, Osun state.
+like childlessness, other illness complications (UTIs can lead to
+Target population
+sepsis), and even death [4,5].
+According to the 2020 Global Education Monitoring (GEM) The study population comprised female adolescent students
+report [5], menstruation in developing countries such as Sub- attending public secondary schools in Ede North LGA, Osun
+state.
+Saharan Africa, are more likely to use make-shift pads which
+involve using materials like pieces of old clothes, cotton wool,
+Sample size determination
+paper or leaves to make a temporary absorbent for menstrual
+blood instead of using more regular menstruation items like The sample size for the factors infl uencing period poverty
+disposable or reusable pads, tampons, etc. was calculated using the Leslie Kish formula with the following
+assumptions 95% CI, 5% margin of error, 10% for attrition
+According to a 2014 UNESCO [5] research, in Sub-Saharan
+rate, and 25% for the estimated prevalence of Nigerian women
+Africa, for every ten females, one missed school because of their
+affected by period poverty in a page released by Rodriguez in
+menstrual cycle. According to some estimates, this can account 2021 [6], the calculated sample size was 317.
+for up to 20% of a school year. When girls start menstruating,
+Sampling technique
+many of them drop out of school. Should 20% of a year’s school
+days be missed by young women owing to a lack of facilities,
+Multistage sampling was adopted for selection. Four
+information, or sanitary products? [6]. Period poverty is a
+schools were selected by a simple random sampling technique
+global issue and affects Nigerians [7] but it is overlooked and
+by balloting. In the selected schools, questionnaires were
+understudied as realized during our research. This study will
+distributed to the schools proportionately according to the
+bring to light the challenges faced by adolescent school girls
+number of girls they have in the schools. A simple stratifi ed
+due to period poverty.
+method was used by giving the same arm the questionnaires to
+fi ll throughout the different classes. The arm was selected by
+This study will serve as a baseline for other studies on period
+balloting. Respondents were selected using random sampling
+poverty. Due to the fi ndings from our study, adolescent girls in
+techniques in the arm selected.
+secondary schools will get more attention concerning the issues
+they have with their periods which will lead to a reduction in Data collection
+the stigma of menstruation, subsidy in menstrual products,
+and information on how to handle periods hygienically. It is The data for this research was collected quantitatively with
+envisaged that fi ndings from the study will be a pointer to the use of carefully designed and structured questionnaires
+some adolescent reproductive health needs in Osun State, and written by the researchers in English Language to elicit
+will also provide the foundation for policymakers to make a information from the respondents of the questionnaires which
+rational decision on improving adolescent reproductive health aided the research. It contained 5 sections: Section A: socio
+demographic characteristics, Section B: assessment of the
+in Nigeria as we intend to publish this study. The fi ndings
+level of period poverty, Section C: personal factors that can
+from this study will also reduce the rate of Urinary Tract
+contribute to period poverty, Section D: school factors that can
+Infections and other infections caused by poor hygiene during
+contribute to period poverty and Section E: background factors
+menstruation as people would come to realize from the fi ndings
+that can contribute to period poverty. The instrument was
+of this study that this topic needs more attention and might
+subjected to face validity. The reliability test was conducted
+come to the rescue of these school children which will, in turn,
+using Cronbach’s alpha with an intra-class coeffi cient value of
+lead to good menstrual hygiene practices since they would
+0.73 making it reliable.
+have the right information and materials for menstruation. It
+is also possible that this study will contribute to a change of Variables
+policy like a subsidy on a particular brand of pads for people
+who cannot afford it. The study, therefore, assessed factors The factors infl uencing period poverty are the outcome of
+infl uencing period poverty among female adolescent students the different variables computed from items related to period
+in public secondary schools in Ede North, Osun State, Nigeria. poverty. The socio-demographic variables (age, tribe, religion,
+015
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+ | Methods
+Study setting and design
+This study was conducted in four selected public secondary
+schools in Ede North, Osun state. The public secondary schools
+are CAC grammar school, Baptist high school, Timi Agbale
+grammar school, and Mapo-arogun comprehensive high
+school.
+This study adopted a descriptive cross-sectional study
+design to describe the factors infl uencing period poverty
+among female adolescents in public secondary schools in Ede
+North, Osun state.
+Target population
+The study population comprised female adolescent students
+attending public secondary schools in Ede North LGA, Osun
+state.
+Sample size determination
+The sample size for the factors infl uencing period poverty
+was calculated using the Leslie Kish formula with the following
+assumptions 95% CI, 5% margin of error, 10% for attrition
+rate, and 25% for the estimated prevalence of Nigerian women
+affected by period poverty in a page released by Rodriguez in
+2021 [6], the calculated sample size was 317.
+Sampling technique
+Multistage sampling was adopted for selection. Four
+schools were selected by a simple random sampling technique
+by balloting. In the selected schools, questionnaires were
+distributed to the schools proportionately according to the
+number of girls they have in the schools. A simple stratifi ed
+method was used by giving the same arm the questionnaires to
+fi ll throughout the different classes. The arm was selected by
+balloting. Respondents were selected using random sampling
+techniques in the arm selected.
+Data collection
+The data for this research was collected quantitatively with
+the use of carefully designed and structured questionnaires
+written by the researchers in English Language to elicit
+information from the respondents of the questionnaires which
+aided the research. It contained 5 sections: Section A: socio
+demographic characteristics, Section B: assessment of the
+level of period poverty, Section C: personal factors that can
+contribute to period poverty, Section D: school factors that can
+contribute to period poverty and Section E: background factors
+that can contribute to period poverty. The instrument was
+subjected to face validity. The reliability test was conducted
+using Cronbach’s alpha with an intra-class coeffi cient value of
+0.73 making it reliable.
+Variables
+The factors infl uencing period poverty are the outcome of
+the different variables computed from items related to period
+poverty. The socio-demographic variables (age, tribe, religion, | 
+ |  | 015
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  | n public
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+school, class, father’s occupation and mother’s occupation), C.A.C., 21.8% were from B.H.S. and 14.7% were from Mapo-
+variables on the level of period poverty (how often they arogun. For father’s occupation, 25.3% were Traders, 27.6%
+use sanitary pads, how often they change their menstrual were civil servants, and 36.2% were self-employed, while
+absorbent, how often they are talked to on menstrual hygiene, 0.1% was Private fi rm employee. In the mother’s occupation,
+how often they have access to clean, running water, how often 71.2% were Traders, 12.8% were civil servants, 9.9% were self-
+they have privacy during their periods, how often they have employed, and 6.1% were Private fi rm employees (Table 1).
+access to quality disposable waste bin during menstruation
+and how often they have access to clean toilets and bathrooms
+Table 1: Frequency Distribution of Respondents by Demographic Characteristics
+during their periods), most used absorbents (sanitary pads,
+Items Frequency Percentage
+tampons, menstrual cups, tissue paper, cloth/pieces of cloth
+and nothing), personal factors (Sanitary products are not Age
+available, sanitary products are not affordable, keeping 10-11years 48 15.4
+to oneself regarding menstruation and having access to 12-13 years 66 21.2
+menstrual supplies), school factors (Lectured on menstrual
+14-15 years 78 25
+hygiene in school, access to clean running water in school, no
+16-17 years 72 23.1
+suitable waste bin for disposing sanitary products in school,
+school toilet being unclean and not private enough for girls 18-19 years 48 15.4
+menstruating) and background factors (Menstrual hygiene Total 312 100.0
+discussed or taught in the family, mother being educated and Tribe
+having a tradition that restricts whoever is menstruating in the
+Yoruba 284 91.1
+family to use or eat some things).
+Igbo 19 6.1
+Data analysis Hausa 7 2.2
+Others 2 0.6
+IBM (International Business Machines Corporation) SPSS
+(Statistical Package for the Social Sciences) version 25 software Total 312 100.0
+was used for the analysis of the data. Religion
+Christianity 145 46.5
+Data generated for the study were analyzed by descriptive
+Islam 167 53.5
+statistical techniques such as frequency counts and percentages
+using tables and charts to express derived results. Each correct Total 312 100.0
+response under categorical variables of two levels attracted one Class
+point, whereas any wrong answer or no response attracted no JSS 1 78 29.8
+mark. The hypothesis was tested using Chi-square at a 0.05
+JSS 2 62 25.3
+level of signifi cance.
+JSS 3 0 0
+Ethical consideration
+SSS 1 93 25.0
+SSS 2 79 19.9
+A letter of approval was gotten from the Department of
+Public health, Adeleke University, Ede Osun state. The purpose SSS 3 0 0
+and scope of the study were explained to the respondents Total 312 100.0
+before they fi lled out the questionnaire. Consent was sought School
+from the principals of the schools the study was carried out
+Timi Agbale 97 31.1
+and they were told to tell the students to inform their parents
+C.A.C 101 32.4
+about the study. Consent was also sought from the respondents
+before they fi lled out the questionnaire. It was also made clear B.H.S 68 21.8
+to the respondents that they were free to withdraw from the Mapo aogun 46 14.7
+study at any point. Father's occupation
+Results Trader 79 25.3
+Civil servant 86 27.6
+Socio-demographic characteristics of respondents
+Self-employed 113 36.2
+On age, 15.4% were 10-11 years old, 21.2% were 12-13 years Private fi rm employee 34 0.1
+old, 25% were 14-15 years old, 23.1% were 16-17years old, while Total 312 100.0
+only 15.4% were 18-19 years old with the mean age of 14.2 ± 3.8.
+Mother's occupation
+Of the tribe, majorities (91.1%) were Yoruba, 6.1% were Igbo,
+Trader 222 71.2
+2.2% were Hausa and others were 0.6%. For religion, below
+Civil servant 40 12.8
+half (46.5%) practice Christianity, while above half (53.5%)
+practice Islam. For class, 29.8% were from JSS1, 25.3% were Self-employed 31 9.9
+from JSS2, 25.0% were from SSS1, and 19.9% were from SSS2. Private fi rm employee 19 6.1
+On school, 31.1% were from Timi Agbale, 32.4% were from Total 312 100.0
+016
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+ | Table 1: Frequency Distribution of Respondents by Demographic Characteristics |  |  | 
+ | Items | Frequency | Percentage | 
+ | Age |  |  | 
+ | 10-11years | 48 | 15.4 | 
+ | 12-13 years | 66 | 21.2 | 
+ | 14-15 years | 78 | 25 | 
+ | 16-17 years | 72 | 23.1 | 
+ | 18-19 years | 48 | 15.4 | 
+ | Total | 312 | 100.0 | 
+ | Tribe |  |  | 
+ | Yoruba | 284 | 91.1 | 
+ | Igbo | 19 | 6.1 | 
+ | Hausa | 7 | 2.2 | 
+ | Others | 2 | 0.6 | 
+ | Total | 312 | 100.0 | 
+ | Religion |  |  | 
+ | Christianity | 145 | 46.5 | 
+ | Islam | 167 | 53.5 | 
+ | Total | 312 | 100.0 | 
+ | Class |  |  | 
+ | JSS 1 | 78 | 29.8 | 
+ | JSS 2 | 62 | 25.3 | 
+ | JSS 3 | 0 | 0 | 
+ | SSS 1 | 93 | 25.0 | 
+ | SSS 2 | 79 | 19.9 | 
+ | SSS 3 | 0 | 0 | 
+ | Total | 312 | 100.0 | 
+ | School |  |  | 
+ | Timi Agbale | 97 | 31.1 | 
+ | C.A.C | 101 | 32.4 | 
+ | B.H.S | 68 | 21.8 | 
+ | Mapo aogun | 46 | 14.7 | 
+ | Father's occupation |  |  | 
+ | Trader | 79 | 25.3 | 
+ | Civil servant | 86 | 27.6 | 
+ | Self-employed | 113 | 36.2 | 
+ | Private fi rm employee | 34 | 0.1 | 
+ | Total | 312 | 100.0 | 
+ | Mother's occupation |  |  | 
+ | Trader | 222 | 71.2 | 
+ | Civil servant | 40 | 12.8 | 
+ | Self-employed | 31 | 9.9 | 
+ | Private fi rm employee | 19 | 6.1 | 
+ | Total | 312 | 100.0 | 
+ |  |  |  | 016
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  |  |  | n public
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+Level of period poverty Furthermore, 213(68.3%) respondents agreed that sanitary
+products are not affordable for them, 65(20.9%) held that
+The result shows that 26 (8.3%) of the respondents
+the statement is partially true while 34(10.8%) refused that
+most times use sanitary pads as absorbents during monthly
+sanitary products are not affordable for them.
+menstruation, 32 (10.3%) use it sometimes, 151 (48.4%)
+rarely use it and 103 (33.0%) never. Also, 242 (77.6%) of the Also, 222(71.1%) agreed that they like keeping to themselves
+respondents change their absorbents most times during regarding menstruation, 66(21.2%) agreed partially while
+menstruation, 33 (10.6%) change it sometimes, 15 (4.8%) 24(7.7%) stated that the statement is false for them.
+rarely do that, and 22 (7.0%) never do that. More so, 47 (15.1%)
+More results revealed 101(32.4%) admitted that they have
+said adults talk to them about menstrual hygiene most times,
+access to menstrual supply, 138(44.3%) agreed partially while
+57 (18.3%) said it happens sometimes, 105 (33.7%) said it
+73(23.3%) refused that they do.
+happens rarely and 103 (33.0%) said it never happens. More
+results revealed that 67 (21.5%) most times have access to
+Figure 2 above presents personal factors infl uencing
+clean running water during monthly menstruation, 91 (29.2%)
+period poverty. Results revealed that the majority (72.4%) had
+have access to it sometimes, 118 (37.8%) rarely have access,
+personal factors that can infl uence period poverty, while 27.6%
+and 36 (11.5%) never. Also, 51 (16.3%) most times access
+had personal factors that might not infl uence period poverty.
+clean toilet and bathroom during monthly menstruation, 79
+(25.3%) sometimes, 107 (34.3%) rarely, and 75 (24.0%) never. School factors infl uencing period poverty
+82 (26.3%) most times have secured privacy during monthly
+menstruation, 117 (37.5%) sometimes, 67 (21.5%) rarely, while Table 4 below presents the frequency distribution of
+46 (14.7%) never. 12 (3.8%) have access to quality disposable respondents by school factors infl uencing period poverty.
+waste bins during monthly menstruation most times, 28
+Results revealed that 257(82.4%) held that school toilet is
+(9.0%) do sometimes, 16 (5.1%) rarely, and 256 (82.1%) never
+not private enough for girls menstruating, 16 (5.2%) partially
+(Table 2).
+agreed, and 39 (12.4%) declined.
+Most used absorbent
+More so, 52 (16.6%) held that they have access to clean
+Table 3 presents the Frequency distribution of respondents running water in school, a few 16 (5.1%) partially agreed, while
+by most used absorbents. Results revealed that for their most a higher percent 244 (78.3%) held a contrary view
+used absorbents, 46 (14.7%) frequently use sanitary pads, 0
+Also, 57.1% held that there is no privacy for girls
+(0%) use Tampons, 0 (0%) use Menstrual cup, 176 (62.8%)
+menstruating, a few (6.4%) were undecided and 36.5%
+frequently use cloth/rags, 64 (20.5%) use tissue paper, while
+declined.
+26 (16.7%) use nothing.
+More so, the majority 264(84.6%) held that there is
+Figure 1 above the present level of period poverty. Results
+no suitable waste bin for disposing of sanitary products in
+revealed that the majority 79.5% experienced intense period
+their school 31(9.9%) partially agreed, while 17(5.5%) held a
+poverty, 14.1% were rated average, and 6.4% experienced less
+contrary view.
+intense period poverty.
+Also, more than half – 197 (63.1%) agreed that they had
+Personal factors infl uencing period poverty
+been lectured on menstrual hygiene in their school, 4 (1.3%)
+Table 4 below presents the frequency distribution of partially agreed and 111 (35.6%) disagreed Table 5.
+respondents by personal factors infl uencing period poverty.
+Figure 3 above presents school factors infl uencing period
+Results revealed that 72 (23.1%) respondents attested that poverty. Results revealed that the majority (70.6%) gave
+sanitary pads are not available. 44 (14.1%) held that the claim responses that show the school having conditions that can
+is partially true while 196 (62.8%) refused the claim. contribute to period poverty. while 29.4% gave responses that
+Table 2: Level of period poverty.
+VARIABLES MT ST R N TOTAL
+How often do you use sanitary pads as absorbent during monthly menstruation 26 (8.3%) 32 (10.2%) 151 (48.3%) 103 (33.0%) 312 (100%)
+How often do you change your absorbent during menstruation 242 (77.6%) 33 (10.6%) 15 (4.8%) 22 (7.0%) 312 (100%)
+How often do adults talk to you about Menstrual hygiene 47 (15.1%) 57 (18.3%) 105 (33.7%) 103 (33.0%) 312 (100%)
+How often do you have access to clean running water during monthly menstruation 67 (21.5%) 91 (29.2%) 118 (37.8%) 36 (11.5%) 312 (100%)
+How often do you have access to clean toilet and bathroom during monthly menstruation 51 (16.3%) 79 (25.3%) 107 (34.3%) 75 (24.0%) 312 (100%)
+How often do you have your privacy secured during monthly menstruation 82 (26.3%) 117 (37.5%) 67 (21.5%) 46 (14.7%) 312 (100%)
+How often do you have access to a quality disposable waste bin during monthly
+12 (3.8%) 28 (9.0%) 16 (5.1%) 256 (82.1%) 312 (100%)
+menstruation
+*MT: Most Times; ST: Sometimes; R: Rarely; N: Never.
+017
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+Table 2: Level of period poverty. |  |  |  |  |  | 
+VARIABLES | MT | ST | R | N | TOTAL | 
+How often do you use sanitary pads as absorbent during monthly menstruation | 26 (8.3%) | 32 (10.2%) | 151 (48.3%) | 103 (33.0%) | 312 (100%) | 
+How often do you change your absorbent during menstruation | 242 (77.6%) | 33 (10.6%) | 15 (4.8%) | 22 (7.0%) | 312 (100%) | 
+How often do adults talk to you about Menstrual hygiene | 47 (15.1%) | 57 (18.3%) | 105 (33.7%) | 103 (33.0%) | 312 (100%) | 
+How often do you have access to clean running water during monthly menstruation | 67 (21.5%) | 91 (29.2%) | 118 (37.8%) | 36 (11.5%) | 312 (100%) | 
+How often do you have access to clean toilet and bathroom during monthly menstruation | 51 (16.3%) | 79 (25.3%) | 107 (34.3%) | 75 (24.0%) | 312 (100%) | 
+How often do you have your privacy secured during monthly menstruation | 82 (26.3%) | 117 (37.5%) | 67 (21.5%) | 46 (14.7%) | 312 (100%) | 
+How often do you have access to a quality disposable waste bin during monthly
+menstruation | 12 (3.8%) | 28 (9.0%) | 16 (5.1%) | 256 (82.1%) | 312 (100%) | 
+*MT: Most Times; ST: Sometimes; R: Rarely; N: Never. |  |  |  |  |  | 
+ |  |  |  |  |  | 017
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  |  |  |  |  | n public
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+Table 4: Frequency distribution of respondents by Personal factors infl uencing
+show the school having conditions that would not contribute to
+period poverty.
+period poverty.
+Variables T P F
+Background factors infl uencing period poverty Sanitary products are not available 72(23.1%) 44(14.1%) 196(62.8%)
+Sanitary products are not affordable for me 213(68.3%) 65(20.9%) 34(10.8%)
+Table 6 below presents the frequency distribution of
+I like keeping to myself regarding
+respondents by background factors infl uencing period poverty.
+menstruation, I don’t like discussing issues 222(71.1%) 66(21.2%) 24(7.7%)
+about menstruation with people (adults)
+Results revealed, that the majority 246 (78.8%) agreed that
+I have access to menstrual supplies (like
+101(32.4%) 138(44.3%) 73(23.3%)
+no one has ever discussed or taught them menstrual hygiene in tissues, laundry soaps, clean underwear, etc.)
+my family, while a few, 66 (21.2%) out rightly declined. * T: True; P: Partially true/false; F: False
+Also, a majority (71.5%) held that their Mother isn’t
+educated, while a few (28.5%) declined. PERSONAL FACTORS
+More results show that the majority (83.7%) affi rmed that,
+they have a tradition that restricts whoever menstruating in
+our family to use or eat some things and a few (16.3%) refuted.
+28%
+Figure 4 below presents background factors infl uencing
+period poverty. Results revealed that the majority (76.6%) had In(cid:327)uencing period poverty
+background factors that could infl uence period poverty, while
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282)
+23.4% had background factors that might not infl uence period
+poverty
+poverty.
+72%
+Table 3: Most used absorbent.
+Variables Frequency Percentage (%)
+Figure 2: Overall personal factors infl uencing/not infl uencing period poverty.
+Sanitary pads
+Yes 46 14.7%
+No 266 85.3% Table 5: Frequency distribution of respondents by School Factors.
+Tampons
+Variables T P F TOTAL
+Yes 0 0%
+No 312 100% I have been lectured on menstrual 197(63.1%) 4(1.3%) 111(35.6%) 312 (100%)
+hygiene in my school
+Menstrual cups
+Yes 0 0% I have access to clean running 52(16.6%) 16(5.1%) 244(78.3%) 312 (100%)
+No 312 100% water in my school
+Tissue paper There is no suitable waste bin for
+Yes 64 20.5% disposing of sanitary products in 264(84.6%) 31(9.9%) 17(5.5%) 312 (100%)
+No 248 79.5% my school
+Cloth/pieces of cloth The school toilet is unclean and 257(82.4%) 16(5.2%) 39(12.4%) 312 (100%)
+Yes 176 62.8% not suitable for use
+No 136 37.2% School toilet is not private
+226(72.5%) 58(18.6%) 28(8.9%) 312 (100%)
+Nothing enough for girls menstruating
+Yes 26 16.7% * T: True; P: Partially true/false; F: False
+No 286 83.3%
+Contributing factors to period poverty
+LEVEL OF PERIOD POVERTY
+Personal factors - There is a signifi cant association between
+personal factors and period poverty among female adolescents
+6% attending public secondary schools in Ede North Osun State [2
+= 9.853; DF = 2; p = 0.017].
+14%
+Less intense period poverty School factors - There is a signifi cant association between
+school factors and period poverty among female adolescents
+Averagely intense period
+poverty attending public secondary schools in Ede North Osun State [2
+Intense period poverty = 16.612; DF = 4; p = 0.002].
+80% Background factors - There is a signifi cant association
+between background factors and period poverty among female
+adolescents attending public secondary schools in Ede North
+Osun State [2 = 15.385; DF = 2; p = 0.001].
+Figure 1: Overall level of period poverty.
+018
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+Table 4: Frequency distribution of respondents by Personal factors infl uencing
+period poverty. |  |  | 
+Variables | T | P | F
+Sanitary products are not available | 72(23.1%) | 44(14.1%) | 196(62.8%)
+Sanitary products are not affordable for me | 213(68.3%) | 65(20.9%) | 34(10.8%)
+I like keeping to myself regarding
+menstruation, I don’t like discussing issues
+about menstruation with people (adults) | 222(71.1%) | 66(21.2%) | 24(7.7%)
+I have access to menstrual supplies (like
+tissues, laundry soaps, clean underwear, etc.) | 101(32.4%) | 138(44.3%) | 73(23.3%)
+* T: True; P: Partially true/false; F: False |  |  | 
+ |  | PERSONAL FACTORS
+28%
+In(cid:327)uencing period poverty
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282)
+poverty
+72% | 
+ | Figure 2: Overall personal factors infl uencing/not infl uencing period poverty. |  | 
+Table 3: Most used absorbent. |  | 
+Variables | Frequency | Percentage (%)
+Sanitary pads
+Yes
+No | 46
+266 | 14.7%
+85.3%
+Tampons
+Yes
+No | 0
+312 | 0%
+100%
+Menstrual cups
+Yes
+No | 0
+312 | 0%
+100%
+Tissue paper
+Yes
+No | 64
+248 | 20.5%
+79.5%
+Cloth/pieces of cloth
+Yes
+No | 176
+136 | 62.8%
+37.2%
+Nothing
+Yes
+No | 26
+286 | 16.7%
+83.3%
+Table 5: Frequency distribution of respondents by School Factors. |  |  |  | 
+Variables | T | P | F | TOTAL
+I have been lectured on menstrual
+hygiene in my school | 197(63.1%) | 4(1.3%) | 111(35.6%) | 312 (100%)
+I have access to clean running
+water in my school | 52(16.6%) | 16(5.1%) | 244(78.3%) | 312 (100%)
+There is no suitable waste bin for
+disposing of sanitary products in
+my school | 264(84.6%) | 31(9.9%) | 17(5.5%) | 312 (100%)
+The school toilet is unclean and
+not suitable for use | 257(82.4%) | 16(5.2%) | 39(12.4%) | 312 (100%)
+School toilet is not private
+enough for girls menstruating | 226(72.5%) | 58(18.6%) | 28(8.9%) | 312 (100%)
+* T: True; P: Partially true/false; F: False |  |  |  | 
+ | Contributing factors to period poverty
+Personal factors - There is a signifi cant association between
+personal factors and period poverty among female adolescents
+attending public secondary schools in Ede North Osun State [2
+= 9.853; DF = 2; p = 0.017].
+School factors - There is a signifi cant association between
+school factors and period poverty among female adolescents
+attending public secondary schools in Ede North Osun State [2
+= 16.612; DF = 4; p = 0.002].
+Background factors - There is a signifi cant association
+between background factors and period poverty among female
+adolescents attending public secondary schools in Ede North
+Osun State [2 = 15.385; DF = 2; p = 0.001]. | 
+ |  | 018
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  | n public
+ | LEVEL OF PERIOD POVERTY
+6%
+14%
+Less intense period poverty
+Averagely intense period
+poverty
+Intense period poverty
+80% | 
+ |  | 
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+SCHOOL FACTORS
+every month [9]. However, this was not in line with the just
+concluded study. The difference in the location/region could be
+responsible for the disparities in both studies.
+Lahme, Stern & Cooper [10] held that menstrual hygiene
+29% education is one of the indicators of period poverty and
+15.1% of the respondents agreed that adults talk to them
+In(cid:327)uencing period poverty
+about menstrual hygiene most time. Although 63.1% agreed
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282) that they had been lectured on menstrual hygiene in their
+poverty school, 71.1% agreed that they like keeping to themselves
+regarding menstruation and don’t like discussing issues about
+71%
+menstruation with people, so it is safe to say that if the issue
+is not brought up for conversation, opening up for most people
+according to just concluded the study, would be diffi cult which
+might require an adult to bring up the conversation and probe
+Figure 3: Overall school factors infl uencing/not infl uencing period poverty.
+to see if they have questions.
+Table 6: Frequency distribution of respondents by background factors infl uencing More results revealed that cloths/pieces of cloth are the
+period poverty. most used absorbent among other absorbents listed leading
+Variables Frequency Percentage with 62.8% similar to a study [11,12] which stated that 82.2%
+Menstrual hygiene was discussed or taught in my family of the population in the community use pieces of cloth as
+Yes an absorbent while the use of sanitary pad was 66.2%. This
+66 21.2%
+No result also fi nds reason with a study [13,14] that found that the
+246 78.8%
+Mother is educated majority 14.7% of adolescent girls across schools lack access to
+Yes 89 28.5% the sanitary pad as sanitary pads came in as the least absorbent
+No 223 71.5% to have.
+We have a tradition that restricts whoever menstruating
+in our family to use or eat some things Personal factors infl uencing period poverty
+261 83.7%
+Yes
+51 16.3%
+No Findings also revealed that the majority of the respondents
+have personal factors that are associated with period poverty.
+BACKGROUND FACTORS This study is evidence that a signifi cant part of the study
+population doesn’t and partially have access to menstrual
+supplies like tissue and cannot afford sanitary products such
+as pads, tampons, and menstrual cups as a majority - 68.3%
+23% said that they cannot afford sanitary pad fi nding corroborate
+with the study conducted in rural Kenya [15] who stated that
+In(cid:327)uencing period poverty the high price of the item, the country’s diffi cult economy, and
+society’s neglect of the girl child are all elements contributing
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282) to the problem of period poverty, according to the report.
+poverty
+School factors infl uencing period poverty
+77%
+As regards school factors, although above average 63.1%
+attested that they have been taught menstrual hygiene (a vital
+part of period poverty), fi ndings also revealed that school
+Figure 4: Overall background factors infl uencing/not infl uencing period poverty.
+facilities are non-satisfactory for girls during their period.
+The implication is that most of the available facilities across
+Discussion schools in the study area do not support menstrual hygiene.
+This is evident in that, the majority agreed that the school
+Level of period poverty environment isn’t private enough during their periods, there’s
+hardly access to clean running water, the school toilet is
+From the result of the just concluded study, the mean age
+unclean and not suitable for use and there is no suitable waste
+was 14.2 ± 3.8 years; this was not in tandem with the study bin for disposing of sanitary pads. Findings are in line with
+conducted in the United States which refl ected the mean age Mahajan [16] who found that lack of access to adequate WASH
+of 20.6 years [8]. (Water, Sanitation, and hygiene) facilities often results in a
+period of poverty.
+The study revealed that most respondents have an intense
+period of poverty. A study involving college-aged menstruating Background factors infl uencing period poverty
+individuals reported that 14.2% had experienced period
+poverty in the past year and an additional 10% experienced it Findings also revealed that most of the respondents have
+019
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+ |  | SCHOOL FACTORS
+29%
+In(cid:327)uencing period poverty
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282)
+poverty
+71% |  | 
+ | Figure 3: Overall school factors infl uencing/not infl uencing period poverty. |  |  | 
+ | every month [9]. However, this was not in line with the just
+concluded study. The difference in the location/region could be
+responsible for the disparities in both studies.
+Lahme, Stern & Cooper [10] held that menstrual hygiene
+education is one of the indicators of period poverty and
+15.1% of the respondents agreed that adults talk to them
+about menstrual hygiene most time. Although 63.1% agreed
+that they had been lectured on menstrual hygiene in their
+school, 71.1% agreed that they like keeping to themselves
+regarding menstruation and don’t like discussing issues about
+menstruation with people, so it is safe to say that if the issue
+is not brought up for conversation, opening up for most people
+according to just concluded the study, would be diffi cult which
+might require an adult to bring up the conversation and probe
+to see if they have questions.
+More results revealed that cloths/pieces of cloth are the
+most used absorbent among other absorbents listed leading
+with 62.8% similar to a study [11,12] which stated that 82.2%
+of the population in the community use pieces of cloth as
+an absorbent while the use of sanitary pad was 66.2%. This
+result also fi nds reason with a study [13,14] that found that the
+majority 14.7% of adolescent girls across schools lack access to
+the sanitary pad as sanitary pads came in as the least absorbent
+to have.
+Personal factors infl uencing period poverty
+Findings also revealed that the majority of the respondents
+have personal factors that are associated with period poverty.
+This study is evidence that a signifi cant part of the study
+population doesn’t and partially have access to menstrual
+supplies like tissue and cannot afford sanitary products such
+as pads, tampons, and menstrual cups as a majority - 68.3%
+said that they cannot afford sanitary pad fi nding corroborate
+with the study conducted in rural Kenya [15] who stated that
+the high price of the item, the country’s diffi cult economy, and
+society’s neglect of the girl child are all elements contributing
+to the problem of period poverty, according to the report.
+School factors infl uencing period poverty
+As regards school factors, although above average 63.1%
+attested that they have been taught menstrual hygiene (a vital
+part of period poverty), fi ndings also revealed that school
+facilities are non-satisfactory for girls during their period.
+The implication is that most of the available facilities across
+schools in the study area do not support menstrual hygiene.
+This is evident in that, the majority agreed that the school
+environment isn’t private enough during their periods, there’s
+hardly access to clean running water, the school toilet is
+unclean and not suitable for use and there is no suitable waste
+bin for disposing of sanitary pads. Findings are in line with
+Mahajan [16] who found that lack of access to adequate WASH
+(Water, Sanitation, and hygiene) facilities often results in a
+period of poverty.
+Background factors infl uencing period poverty
+Findings also revealed that most of the respondents have | 
+ |  | 019
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  | n public
+Table 6: Frequency distribution of respondents by background factors infl uencing
+period poverty. |  | 
+Variables | Frequency | Percentage
+Menstrual hygiene was discussed or taught in my family
+Yes
+No | 66
+246 | 21.2%
+78.8%
+Mother is educated
+Yes
+No | 89
+223 | 28.5%
+71.5%
+We have a tradition that restricts whoever menstruating
+in our family to use or eat some things
+Yes
+No | 261
+51 | 83.7%
+16.3%
+ |  | BACKGROUND FACTORS
+23%
+In(cid:327)uencing period poverty
+(cid:69)(cid:381)(cid:410)(cid:3)(cid:349)(cid:374)(cid:327)(cid:437)(cid:286)(cid:374)(cid:272)(cid:349)(cid:374)(cid:336)(cid:3)(cid:393)(cid:286)(cid:396)(cid:349)(cid:381)(cid:282)
+poverty
+77% |  | 
+ | Figure 4: Overall background factors infl uencing/not infl uencing period poverty. |  |  | 
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+background factors associated with period poverty. This was the data collectors and study participants, without them this
+evident in the study, most respondents affi rmed that no one in paper couldn’t have been in existence.
+their family has discussed or taught them menstrual hygiene in
+References
+their family. The implication is that most respondents learned
+about menstruation from outside the home. The probable
+1. Kennedy E. Menstruation. 2017.https://medlineplus.gov/menstruation.
+reason is that; most mothers are not educated as shown in html#:~:text=Menstruation%2C%20or%20period%2C%20is%20
+the fi ndings. This is supported by Lahme, Stern & Cooper normal,tissue%20from%20inside%20the%20uterus
+2018 [17] who found that girls suffer from poor menstrual
+2. Onyeji E. Period Poverty: How menstruation makes Nigerian girls miss school.
+hygiene, which originates from a lack of knowledge, culture,
+Premium Times. 2019. https://www.premiumtimesng.com/health/health-
+and tradition. Menstrual hygiene is closely linked to period news/331979-period-poverty-how-menstruation-makes-nigerian-girls-miss-
+poverty as period poverty includes a lack of knowledge of school.html
+good menstrual practices [18]. Findings are also in line with
+3. Alvarez A. Period poverty. 2019.https://www.amwa-doc.org/period-
+[19,20] who found that education, the rural-urban divide, and
+poverty/#respond
+infrastructural limitations of the family are major contributors
+to period poverty. 4. Aayushi G. Poor menstrual hygiene practices. Health shots. 2022. https://
+www.healthshots.com/intimate-health/menstruation/how-does-diabetes-
+Limitations affect-the-menstrual-cycle/
+5. UNESCO (2020). Global Education Monitoring Report Team. GEM REPORT.
+The JSS 3 and SSS 3 students were not available due to their
+Retrieved from https://en.unesco.org/gem-report/report/2014/teaching-and-
+exams and tutorials so we couldn’t get their responses. Also,
+learning-achieving-quality-all
+some government schools were used in Ede North, Osun state.
+This implies that the fi nding is limited to being generalized 6. Rodriuguez L. 4 Questions About Period Poverty: Answered: A guide to
+within government secondary schools. understanding more about the lack of access to menstrual hygiene. GLOBAL
+CITIZEN. 2021. https://www.globalcitizen.org/en/content/period-poverty-
+Conclusion mental-health-covid-19-solutions/
+7. Aniebue UU, Aniebue PN, Nwankwo TO. The impact of pre-menarcheal training
+In conclusion, period poverty is one of the paramount
+on menstrual practices and hygiene of Nigerian school girls. Pan Afr Med J.
+issues affecting adolescent females. Personal factors like 2009; Jun 29;2:9. PMID: 21532905; PMCID: PMC2984277.
+sanitary pads being accessible and affordable etc. contribute
+to the increase of period poverty including school factors like 8. Cardoso LF, Scolese AM, Hamidaddin A, Gupta J. Period poverty and mental
+health implications among college-aged women in the United States. BMC
+the school facilities not being period-friendly as period poverty
+Womens Health. 2021 Jan 6;21(1):14. doi: 10.1186/s12905-020-01149-5.
+is anything that does not allow a woman to handle her period
+PMID: 33407330; PMCID: PMC7788986.
+with dignity. Background factors which include socio-cultural
+norms the individual grew up with should allow adolescent 9. Budhathoki SS, Bhattachan M, Castro-Sánchez E, Sagtani RA, Rayamajhi
+RB, Rai P, Sharma G. Menstrual hygiene management among women and
+girls to see menstruation as a normal event. Period poverty
+adolescent girls in the aftermath of the earthquake in Nepal. BMC Womens
+is a contributing factor to things such as embarrassment,
+Health. 2018 Feb 2;18(1):33. doi: 10.1186/s12905-018-0527-y. PMID:
+loneliness, urinary tract infections, and depression including 29394899; PMCID: PMC5797351.
+missing school attendance, curbing factors (personal, school
+10. Lahme AM, Stern R, Cooper D. Factors impacting on menstrual hygiene
+and background factors) that infl uence (increase) the rate of
+and their implications for health promotion. Glob Health Promot. 2018
+period poverty would reduce these effects.
+Mar;25(1):54-62. doi: 10.1177/1757975916648301. Epub 2016 Jul 5. PMID:
+27380769..
+Declarations
+11. Upashe SP, Tekelab T, Mekonnen J. Assessment of knowledge and practice
+Data availability: The data collected and analyzed during of menstrual hygiene among high school girls in Western Ethiopia. BMC
+the current study are available from the corresponding author Womens Health. 2015 Oct 14;15:84. doi: 10.1186/s12905-015-0245-7. PMID:
+upon reasonable request. 26466992; PMCID: PMC4606849.
+12. Oduor C, Alexander K, Oruko K, Nyothach E, Mason L, Odhiambo F, Vulule J,
+Ethical approval: The study proposal was approved by the
+Laserson KF, Phillips-Howard PA. Schoolgirls’ experiences of changing and
+Institution (Adeleke University) Scientifi c and Research Ethical
+disposal of menstrual hygiene items and inferences for WASH in schools.
+Committee. Waterlines. 2015; 34:397– 411.
+Authors’ contributions 13. Bobel C. 2019. The Managed Body: Developing Girls and Menstrual Health in
+the Global South. ISBN 978-3-319-89414-0
+OO, EUA, OG, AAV, OOC, and ATF was responsible for study
+14. Shamima Y, Nirmalya M,Sarmila M, Ashfaque A. Baisakhi P. Menstrual hygiene
+conception, EUA, OG, AAV, OOC, and ATF were responsible
+among adolescent school students: An in-depth cross-sectional study in an
+for data gathering, analysis, and interpretation and OO was
+urban community of WestBengal, India. IOSR Journal of Dental and Medical
+responsible for manuscript drafting for publication. Sciences. 2013; 5(6): 22-26
+Acknowledgement 15. Phillips-Howard PA, Nyothach E, Ter Kuile FO, Omoto J, Wang D, Zeh C,
+Onyango C, Mason L, Alexander KT, Odhiambo FO, Eleveld A, Mohammed A,
+We would like to appreciate the students and teachers in van Eijk AM, Edwards RT, Vulule J, Faragher B, Laserson KF. Menstrual cups
+the schools we conducted our research. We greatly appreciate and sanitary pads to reduce school attrition, and sexually transmitted and
+020
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+ | the data collectors and study participants, without them this
+paper couldn’t have been in existence.
+References
+1. Kennedy E. Menstruation. 2017.https://medlineplus.gov/menstruation.
+html#:~:text=Menstruation%2C%20or%20period%2C%20is%20
+normal,tissue%20from%20inside%20the%20uterus
+2. Onyeji E. Period Poverty: How menstruation makes Nigerian girls miss school.
+Premium Times. 2019. https://www.premiumtimesng.com/health/health-
+news/331979-period-poverty-how-menstruation-makes-nigerian-girls-miss-
+school.html
+3. Alvarez A. Period poverty. 2019.https://www.amwa-doc.org/period-
+poverty/#respond
+4. Aayushi G. Poor menstrual hygiene practices. Health shots. 2022. https://
+www.healthshots.com/intimate-health/menstruation/how-does-diabetes-
+affect-the-menstrual-cycle/
+5. UNESCO (2020). Global Education Monitoring Report Team. GEM REPORT.
+Retrieved from https://en.unesco.org/gem-report/report/2014/teaching-and-
+learning-achieving-quality-all
+6. Rodriuguez L. 4 Questions About Period Poverty: Answered: A guide to
+understanding more about the lack of access to menstrual hygiene. GLOBAL
+CITIZEN. 2021. https://www.globalcitizen.org/en/content/period-poverty-
+mental-health-covid-19-solutions/
+7. Aniebue UU, Aniebue PN, Nwankwo TO. The impact of pre-menarcheal training
+on menstrual practices and hygiene of Nigerian school girls. Pan Afr Med J.
+2009; Jun 29;2:9. PMID: 21532905; PMCID: PMC2984277.
+8. Cardoso LF, Scolese AM, Hamidaddin A, Gupta J. Period poverty and mental
+health implications among college-aged women in the United States. BMC
+Womens Health. 2021 Jan 6;21(1):14. doi: 10.1186/s12905-020-01149-5.
+PMID: 33407330; PMCID: PMC7788986.
+9. Budhathoki SS, Bhattachan M, Castro-Sánchez E, Sagtani RA, Rayamajhi
+RB, Rai P, Sharma G. Menstrual hygiene management among women and
+adolescent girls in the aftermath of the earthquake in Nepal. BMC Womens
+Health. 2018 Feb 2;18(1):33. doi: 10.1186/s12905-018-0527-y. PMID:
+29394899; PMCID: PMC5797351.
+10. Lahme AM, Stern R, Cooper D. Factors impacting on menstrual hygiene
+and their implications for health promotion. Glob Health Promot. 2018
+Mar;25(1):54-62. doi: 10.1177/1757975916648301. Epub 2016 Jul 5. PMID:
+27380769..
+11. Upashe SP, Tekelab T, Mekonnen J. Assessment of knowledge and practice
+of menstrual hygiene among high school girls in Western Ethiopia. BMC
+Womens Health. 2015 Oct 14;15:84. doi: 10.1186/s12905-015-0245-7. PMID:
+26466992; PMCID: PMC4606849.
+12. Oduor C, Alexander K, Oruko K, Nyothach E, Mason L, Odhiambo F, Vulule J,
+Laserson KF, Phillips-Howard PA. Schoolgirls’ experiences of changing and
+disposal of menstrual hygiene items and inferences for WASH in schools.
+Waterlines. 2015; 34:397– 411.
+13. Bobel C. 2019. The Managed Body: Developing Girls and Menstrual Health in
+the Global South. ISBN 978-3-319-89414-0
+14. Shamima Y, Nirmalya M,Sarmila M, Ashfaque A. Baisakhi P. Menstrual hygiene
+among adolescent school students: An in-depth cross-sectional study in an
+urban community of WestBengal, India. IOSR Journal of Dental and Medical
+Sciences. 2013; 5(6): 22-26
+15. Phillips-Howard PA, Nyothach E, Ter Kuile FO, Omoto J, Wang D, Zeh C,
+Onyango C, Mason L, Alexander KT, Odhiambo FO, Eleveld A, Mohammed A,
+van Eijk AM, Edwards RT, Vulule J, Faragher B, Laserson KF. Menstrual cups
+and sanitary pads to reduce school attrition, and sexually transmitted and | 
+ |  | 020
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  | n public
+https://www.peertechzpublications.com/journals/journal-of-gynecological-research-and-obstetrics
+reproductive tract infections: a cluster randomised controlled feasibility study 18. Jarrah SS, Kamel AA. Attitudes and practices of school-aged girls towards
+in rural Western Kenya. BMJ Open. 2016 Nov 23;6(11):e013229. doi: 10.1136/ menstruation. Int J Nurs Pract. 2012 Jun;18(3):308-15. doi: 10.1111/j.1440-
+bmjopen-2016-013229. PMID: 27881530; PMCID: PMC5168542. 172X.2012.02032.x. PMID: 22621303.
+16. Mahajan T. Imperfect Information in Menstrual Health and the Role of 19. Pokhrel S, Mahantashetti N, Angolkar M, Devkota N. Impact of Health
+Informed Choice. Indian Journal of Gender Studies. 2019; 26(1-2):59-78. Education on Knowledge, Attitude and Practice Regarding Menstrual Hygiene
+doi:10.1177/0971521518811169 among Pre University Female Students of a College Located in Urban Area of
+Belgaum.IOSR Journal of Nursing and Health Science. 2014; 3: 38-44. https://
+17. Lahme AM, Stern R, Cooper D. Factors impacting on menstrual hygiene www.medicalnewstoday.com/articles/period-poverty
+and their implications for health promotion. Glob Health Promot. 2018
+Mar;25(1):54-62. doi: 10.1177/1757975916648301. Epub 2016 Jul 5. PMID: 20. Singh S, Maya P, Meenakshi S, Sen AP. Knowledge assessment regarding
+27380769. puberty and menstruation among secondary school girls of district Varanasi,
+Uttar Pradesh. Indian Journal of Pre Medicine. 2014; 37(1): 9-14(8).
+021
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109
+ |  | 
+ |  | 
+ |  | 021
+Citation: Oladunni O, Astril EU, Great O, Victoria AA, Chigozirim OO, et al. (2022) Factors influencing period poverty among female adolescent students in public
+secondary schools in EDE North, Osun State. J Gynecol Res Obstet 8(2): 014-021. DOI: https://dx.doi.org/10.17352/jgro.000109 |  |

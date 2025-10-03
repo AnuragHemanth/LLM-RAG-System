@@ -1,0 +1,1248 @@
+SOURCE: A Comprehensive review of adolescent gynecological problems.pdf
+EXTRACTION METHOD: langchain
+============================================================
+
+Received
+ 02/08/2024 
+Review began
+ 03/04/2024 
+Review ended
+ 03/09/2024 
+Published
+ 03/14/2024
+© Copyright 
+2024
+Waghmare et al. This is an open access
+article distributed under the terms of the
+Creative Commons Attribution License CC-
+BY 4.0., which permits unrestricted use,
+distribution, and reproduction in any
+medium, provided the original author and
+source are credited.
+DOI:
+ 10.7759/cureus.56200
+Navigating the Challenges: A Comprehensive
+Review of Adolescent Gynecological Problems
+Bhavana V. Waghmare 
+, 
+Shubhada Jajoo 
+1.
+ Obstetrics and Gynaecology, Jawaharlal Nehru Medical College, Datta Meghe Institute of Higher Education &
+Research, Wardha, IND
+Corresponding author: 
+Bhavana V. Waghmare, 
+waghmarebhavana@gmail.com
+Abstract
+This comprehensive review delves into the spectrum of adolescent gynecological problems, shedding light
+on the multifaceted challenges faced by individuals between the ages of 10 and 19. Covering normal
+developmental changes, common issues such as menstrual disorders, and the intricate interplay of
+psychosocial and cultural factors, the review provides a holistic understanding of adolescent gynecological
+health. Key findings underscore the importance of tailored education, destigmatizing reproductive health
+discussions, and recognizing the critical role of mental health in overall well-being. The conclusion issues a
+compelling call to action, urging healthcare providers to adopt patient-centered practices, educators to
+integrate comprehensive sexual education, and policymakers to advocate for inclusive policies. This review
+serves as a valuable resource, guiding collective efforts to enhance the well-being of adolescents as they
+navigate the challenges of gynecological health on their journey to adulthood.
+Categories:
+ Medical Education, Medical Simulation
+Keywords:
+ policy advocacy, healthcare access, reproductive education, psychosocial factors, menstrual disorders,
+adolescent gynecological health
+Introduction And Background
+Adolescent gynecological problems refer to health issues that specifically impact individuals between the
+ages of 10 and 19, during the pivotal stage of adolescence. These issues encompass a wide range of
+conditions affecting the female reproductive system, such as menstrual disorders, contraception, pelvic pain,
+and more. Understanding the unique nature of these problems is crucial for healthcare professionals,
+educators, and parents alike, as it enables the development of targeted interventions and support systems
+[1]
+. The significance of addressing adolescent gynecological health cannot be overstated. This period plays a
+pivotal role in laying the foundation for a woman's reproductive and overall well-being. Neglecting or
+dismissing the challenges that adolescents face in this realm can have lasting consequences on their health
+and quality of life. Comprehensive and sensitive care during this developmental stage not only addresses
+immediate concerns but also sets the stage for a lifetime of positive health outcomes 
+[2]
+.
+Moreover, addressing adolescent gynecological health is intricately tied to promoting overall health literacy
+and empowerment. By providing young individuals with the knowledge and resources to understand and
+manage their reproductive health, we contribute to the development of informed and confident adults
+capable of making sound decisions about their well-being 
+[2]
+. This review aims to encompass a broad
+spectrum of topics related to adolescent gynecological health. From exploring normal developmental
+changes during puberty to discussing common gynecological issues and reproductive anatomy, the scope of
+this review is comprehensive. Additionally, we will delve into psychosocial and cultural considerations,
+access to healthcare, preventive measures, and future directions in adolescent gynecological health. By
+delving into each facet of this multifaceted subject, we hope to provide a holistic understanding of the
+challenges faced by adolescents in the realm of gynecological health. Ultimately, this review aspires to serve
+as a valuable resource for healthcare professionals, educators, parents, and policymakers, fostering a
+collective effort to enhance the well-being of adolescents on their journey to adulthood.
+Review
+Common adolescent gynecological issues
+Menstrual Disorders
+Menstrual irregularities: Among adolescent girls, menstrual irregularities are prevalent and can stem from a
+variety of factors. Research indicates that irregular menstrual cycles are more common in younger teens
+than older ones, with a higher proportion of younger teens reporting extended menstrual flow 
+[3]
+. While
+irregular periods are often a normal aspect of teenage development, certain medications, excessive exercise,
+extreme fluctuations in body weight, or inadequate caloric intake can contribute to irregularities.
+Additionally, hormonal imbalances may also disrupt menstrual patterns 
+[4]
+. Dysfunctional uterine bleeding
+(DUB) stands out as one of the primary concerns among adolescent girls, characterized by irregular and
+1
+1
+ 
+Open Access Review Article
+Published via DMIHER Datta Meghe Medical
+College
+How to cite this article
+Waghmare B V, Jajoo S (March 14, 2024) Navigating the Challenges: A Comprehensive Review of Adolescent Gynecological Problems. Cureus
+16(3): e56200. 
+DOI 10.7759/cureus.56200
+heavy menstruation 
+[5]
+. Further menstrual disorders encompass dysmenorrhea, amenorrhea, polycystic
+ovary syndrome (PCOS), and hyperandrogenism 
+[3,6,7]
+. Healthcare providers must discern abnormal
+menstrual patterns during adolescence to facilitate early detection of underlying conditions and administer
+appropriate treatment 
+[6,7]
+.
+Dysmenorrhea: Dysmenorrhea, a term denoting painful menstrual periods, affects a significant portion of
+women, with over half experiencing discomfort lasting one to two days monthly 
+[8]
+. This condition can be
+categorized as primary or secondary. Primary dysmenorrhea involves cramping pain preceding or coinciding
+with menstruation, attributed to natural chemicals known as prostaglandins produced in the uterine lining.
+Prostaglandins induce contractions in the uterus muscles and blood vessels, peaking during the initial day
+of menstruation and subsiding as the uterine lining sheds 
+[8]
+. Secondary dysmenorrhea arises from
+conditions such as endometriosis, uterine fibroids, or pelvic inflammatory disease 
+[9]
+. Managing
+dysmenorrhea symptoms typically entails prostaglandin inhibitors like nonsteroidal anti-inflammatory
+drugs (NSAIDs), oral contraceptives, progesterone, dietary modifications, and vitamin supplements 
+[9]
+.
+Severe pain or interference with daily activities warrants consultation with a healthcare provider 
+[8,9]
+.
+Amenorrhea: The absence of menstruation, termed amenorrhea, raises concerns among adolescent girls.
+Healthcare providers must differentiate between normal and abnormal menstruation patterns and possess
+insight into adolescent girls' menstrual cycles. Evaluation for primary amenorrhea is warranted for
+adolescents yet to experience menarche, with particular attention to assessing breast development by age 13
+[6]
+. Various factors, including hormonal imbalances, eating disorders, excessive exercise, fluctuations in
+body weight, PCOS, and other medical conditions, can precipitate amenorrhea 
+[10]
+. Identifying and
+addressing the underlying causes of amenorrhea in adolescents is crucial for their overall health and well-
+being 
+[7]
+.
+Contraception and Sexual Health
+Birth control methods: Access to contraception stands as a critical pillar in the realm of sexual and
+reproductive healthcare for adolescents. Healthcare providers must possess a comprehensive understanding
+of contraception options and their efficacy, regularly assess adolescents' sexual histories, and offer
+confidential and consent-based contraceptive care. Adolescents should receive counseling on and have
+access to a wide array of contraceptive services, with an emphasis on discussing the most effective methods
+first. Moreover, adolescents require access to accurate information and the ability to choose the
+contraception method that is safe, effective, affordable, and acceptable to them 
+[11,12]
+. Several general
+methods of contraception exist, including barrier methods, hormonal methods, intrauterine devices (IUDs),
+and sterilization. Individuals must collaborate with their healthcare providers in selecting the most suitable
+method, considering factors such as overall health, age, frequency of sexual activity, and future childbearing
+desires 
+[13]
+. While hormonal contraceptives and IUDs boast high efficacy in preventing pregnancy, it is
+crucial to note that they do not offer protection against sexually transmitted diseases (STDs), including HIV.
+Hence, consistent and correct use of male latex condoms is recommended to mitigate the risk of STD
+transmission 
+[14]
+. When deliberating over the appropriate birth control method, individuals should weigh
+the advantages and disadvantages of each type. Notably, while certain hormonal birth control methods are
+highly effective in preventing pregnancy, they do not shield against STDs. Hence, incorporating condom use
+alongside other birth control methods is advised for comprehensive STD protection 
+[15]
+.
+Sexually Transmitted Infections (STIs)
+STIs encompass infections primarily transmitted through unprotected sexual contact, with some being
+transmissible during pregnancy, childbirth, and breastfeeding, or through infected blood or blood products.
+Left untreated, STIs can yield severe consequences, including neurological and cardiovascular
+complications, infertility, ectopic pregnancy, stillbirths, and heightened susceptibility to HIV. Symptoms of
+STIs commonly include vaginal or urethral discharge, genital ulcers, and lower abdominal discomfort. Given
+that many STIs are asymptomatic, individuals may harbor an infection unknowingly. Trichomoniasis,
+chlamydia, gonorrhea, and syphilis stand out among the most prevalent and treatable STIs. It is pivotal to
+recognize that STIs are highly contagious, with individuals capable of transmitting an infection
+unknowingly. Routine STI screenings and testing are recommended, particularly for sexually active
+individuals. Adoption of condoms or other STI prevention measures can significantly reduce the risk of
+infection 
+[16]
+. Annually, an estimated 374 million new infections of curable STIs, chlamydia, gonorrhea,
+syphilis, and trichomoniasis, occur worldwide. Furthermore, more than 30 different bacteria, viruses, and
+parasites can be transmitted through sexual contact, encompassing vaginal, anal, and oral intercourse.
+Certain STIs can also be transmitted from the mother to the child during pregnancy, childbirth, or
+breastfeeding. Seeking medical attention upon experiencing STI symptoms or suspecting exposure to an STI
+is crucial 
+[16]
+.
+Pelvic Pain
+Causes and evaluation: Pelvic pain represents a prevalent issue with a myriad of potential causes,
+categorized into acute and chronic classifications. Acute pelvic pain typically persists for less than one
+month, while chronic pelvic pain persists for three to six months or longer 
+[17,18]
+. Common culprits of acute
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+2
+ of 
+11
+pelvic pain include idiopathic pelvic pain, pelvic inflammatory disease, acute appendicitis, ovarian cysts,
+and endometriosis 
+[18,19]
+. Chronic pelvic pain may stem from factors such as irritable bowel syndrome,
+musculoskeletal pelvic floor pain, and painful bladder 
+[17]
+. The evaluation of pelvic pain necessitates a
+comprehensive history and physical examination. Patient history should encompass inquiries about
+triggering and relieving factors, the relationship between pain and menstrual cycles, urination, sexual
+activity, and bowel movements, as well as responses to prior treatments 
+[17]
+. While imaging and laboratory
+findings may aid in diagnosis, they often yield inconclusive results 
+[17]
+. Diagnostic laparoscopy may be
+warranted in certain cases to establish a diagnosis 
+[18]
+. Crucially, excluding confusable conditions such as
+neoplastic disease, infection, trauma, and spinal pathology is essential 
+[17]
+. A multidisciplinary approach
+can be beneficial in diagnosing and managing complex cases of pelvic pain, emphasizing early diagnosis and
+treatment to prevent complications and enhance the patient's quality of life 
+[18]
+.
+Management Strategies
+Management strategies for gynecological issues in adolescents vary depending on the specific condition. For
+adolescents with seizure disorders, anticonvulsant medication constitutes first-line treatment, with
+hormonal therapy serving as an adjunctive approach. Ongoing education for adolescents with seizure
+disorders is imperative, covering potential adverse pregnancy outcomes, contraceptive options, efficacy, and
+menstrual cycle education 
+[20]
+. In cases of gynecologic pathologies in the pediatric population, surgical
+planning is typically overseen by a multidisciplinary team involving pediatric gynecologic oncologists and
+urologists. Preoperative counseling is obligatory and should engage parents and patients, if appropriate for
+their age. Treatment may involve adnexal, uterine, and peritoneal procedures 
+[21]
+. For adolescents
+grappling with dysmenorrhea and endometriosis, therapeutic goals encompass symptom alleviation, disease
+progression suppression, and preservation of future fertility. Recommended treatment for endometriosis in
+adolescents entails conservative surgical therapy for both diagnosis and treatment, supplemented by
+ongoing suppressive medical therapy. NSAIDs constitute the cornerstone of pain management for
+adolescents with dysmenorrhea and endometriosis. Notably, adolescents with endometriosis should not
+undergo oophorectomy or hysterectomy 
+[22]
+.
+PCOS
+Definition and diagnosis: PCOS stands as a prevalent endocrine disorder impacting women of reproductive
+age. It manifests through a combination of signs and symptoms, including irregular menstrual cycles, excess
+androgen (male hormone) levels, and the presence of polycystic ovaries. The diagnosis of PCOS typically
+hinges on meeting at least two of the following criteria: irregular periods, indications of heightened
+androgen levels (such as excess body hair or acne), and the identification of polycystic ovaries through
+ultrasound imaging. It's imperative to rule out other conditions that could evoke similar symptoms, such as
+thyroid disorders. While the precise etiology of PCOS remains elusive, it is believed to involve a blend of
+genetic and environmental factors, encompassing insulin resistance and obesity 
+[23,24]
+. Diagnosing PCOS
+necessitates a comprehensive approach, incorporating a detailed medical history, physical examination, and
+potentially additional assessments like ovarian ultrasound and hormone level measurements. Healthcare
+providers must adopt a holistic perspective in the diagnosis and management of PCOS, given the condition's
+multifaceted and nuanced nature 
+[25]
+. Symptoms of PCOS can vary widely, encompassing irregular or absent
+menstrual cycles, excess body hair, acne, weight gain, and infertility. Early diagnosis and intervention,
+coupled with lifestyle adjustments like weight management, play pivotal roles in symptom management and
+mitigating the risk of long-term complications associated with PCOS 
+[23]
+.
+Treatment approaches: Treatment strategies for PCOS encompass lifestyle modifications and tailored
+medications aimed at addressing individual symptoms. Lifestyle adjustments, including maintaining a
+healthy weight, regular exercise, and a balanced diet, form the cornerstone of PCOS management. Even
+modest weight reduction can yield significant improvements and enhance medication efficacy. Dietary
+strategies such as carbohydrate moderation and opting for complex carbohydrates, alongside physical
+activity, aid in managing blood sugar levels and promoting ovulation 
+[23,26]
+. Medications assume a central
+role in symptom management for PCOS. Hormonal contraceptives are frequently prescribed to regulate
+menstrual cycles, diminish androgen levels, and alleviate acne. For individuals seeking conception,
+medications like clomifene may be recommended to induce ovulation, with metformin serving as an
+alternative if clomifene proves ineffective. Supplementary medications such as spironolactone and
+antiandrogens may be employed to tackle hirsutism and acne. Moreover, lifestyle modifications and weight
+loss are underscored due to their potential to enhance the endocrine profile and bolster ovulation and
+fertility prospects 
+[27,28]
+. The management of PCOS entails a multifaceted approach, blending lifestyle
+adjustments with targeted pharmacotherapy to address diverse symptoms and optimize the overall health
+and well-being of individuals affected by PCOS.
+Psychosocial and cultural considerations
+Addressing Stigma and Taboos
+Menstrual stigma remains a persistent issue affecting girls and women globally, with profound implications
+for personal, social, and economic well-being. Initiatives and policies to dismantle the silence surrounding
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+3
+ of 
+11
+menstruation and promote menstrual education should prioritize bodily autonomy and comprehensive
+menstrual health education 
+[29]
+. The stigmatization of vulnerable adolescents, coupled with social taboos
+and fear of repercussions, often deters individuals from seeking assistance and may lead to concealing
+injuries. Adolescents, particularly in low- and middle-income countries, may encounter shame and stigma
+when accessing sexual and reproductive health (SRH) services 
+[30,31]
+.
+Cultural norms and societal stigma surrounding STIs exacerbate concerns about confidentiality and
+community judgment, shaping provider behavior toward youth and contributing to feelings of stigma and
+shame. Addressing barriers to STI services may entail challenging cultural norms related to adolescent
+sexuality and enhancing clinic systems and provider attitudes 
+[31]
+. Interventions targeting genital and
+menstrual stigma hold particular promise in enabling young women to access preventative care. Combating
+internalized body stigma is crucial for fostering positive body image and self-esteem among adolescents
+[32]
+. In addressing stigma and taboos within adolescent gynecological care, collaborative efforts among
+healthcare providers, policymakers, and educators are imperative. This entails raising awareness, advocating
+for body positivity, and delivering comprehensive education on menstrual health, sexual health, and
+reproductive health 
+[29-32]
+.
+Cultural Influences on Adolescent Gynecological Health
+Cultural beliefs and values play a significant role in shaping adolescents' attitudes toward SRH, as well as
+their parents' willingness to discuss SRH topics with them and the types of services they seek. For instance,
+in certain pastoral communities in Uganda, cultural practices surrounding sexuality can have profound
+implications for the SRH outcomes of adolescent girls 
+[33]
+. Religious influences also exert considerable sway
+over adolescents' perspectives on premarital sex, the need for comprehensive sex education, and access to
+SRH services. In Ghana, religious norms promoting abstinence and condemning premarital sex can strongly
+influence the decision-making and behaviors related to adolescent SRH 
+[34]
+.
+Gender norms, too, hold sway over adolescent SRH, with societal expectations regarding motherhood or
+perceptions of adolescence as a transitional life stage shaping approaches to SRH care and education. These
+norms can significantly impact adolescents' perceptions of their SRH needs and the services they feel
+comfortable accessing 
+[34]
+. Healthcare providers must prioritize cultural competence, being attuned to the
+cultural factors that shape adolescents' SRH experiences. This awareness enables providers to understand
+their patients better and offer tailored services that address the unique needs of diverse populations 
+[35]
+.
+Efforts to address cultural barriers to SRH service access among adolescents require multifaceted
+approaches. This may involve addressing clinic systems, cultivating provider attitudes that are sensitive to
+cultural nuances, and challenging cultural taboos surrounding adolescent sexuality. By doing so, the uptake
+of SRH services can be enhanced, and experiences of shame and stigma can be mitigated 
+[31]
+.
+Mental Health Aspects
+Adolescent gynecological health is intricately intertwined with mental well-being, necessitating healthcare
+providers' awareness of the mental health dimensions inherent in adolescent gynecological care. Mental
+health disorders are relatively prevalent among adolescents and can hinder their capacity to comprehend
+and articulate their gynecological health requirements 
+[36,37]
+. Certain mental health conditions or their
+treatments may also disrupt the hypothalamic-pituitary-gonadal axis, thereby precipitating menstrual
+irregularities 
+[36,37]
+. Adolescents grappling with mental illness may engage in risky sexual behavior,
+potentially leading to unintended pregnancies or STIs 
+[36]
+. Managing pregnant adolescents with mental
+illness who require psychopharmacologic treatment poses a unique challenge, requiring careful
+consideration of the risks and benefits of medication usage 
+[36]
+.
+Healthcare providers must be cognizant of the obstetric and gynecologic implications of mental health
+disorders and their treatments. They should be equipped to promptly refer patients, coordinate care, and
+address gynecologic side effects stemming from psychiatric medications 
+[36,37]
+. Beyond mental health
+disorders, psychosocial and cultural factors also exert significant influence on adolescent gynecological
+health. These factors encompass societal beliefs, traditions, values, and practices that shape adolescents'
+perspectives on and approaches to SRH 
+[38]
+. Cultural competence among healthcare providers is essential,
+as they must be attuned to the cultural dynamics shaping adolescents' SRH needs 
+[38]
+. Healthcare providers
+must recognize the mental health dimensions inherent in adolescent gynecological care and understand the
+impact of psychosocial and cultural factors on adolescent SRH. They should be poised to offer timely
+referrals, coordinate care, and manage gynecologic side effects of psychiatric medications. Additionally,
+cultural competence is paramount, as providers must navigate and respect the cultural factors shaping
+adolescents' SRH needs 
+[36-39]
+.
+Access to healthcare
+Barriers to Healthcare for Adolescents
+Confidentiality and privacy are paramount concerns for adolescents when seeking healthcare, particularly
+for sensitive issues like SRH 
+[40,41]
+. Ensuring their medical information remains confidential and their
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+4
+ of 
+11
+privacy is respected can significantly impact their willingness to seek care and discuss their health concerns
+openly. Lack of awareness and knowledge poses another barrier for some adolescents who may not be fully
+aware of the available healthcare services or how to access them 
+[40,42]
+. Providing comprehensive
+information about healthcare resources and pathways to access care ensures adolescents can navigate the
+healthcare system effectively.
+Stigma and embarrassment often deter adolescents from seeking healthcare, especially for services related to
+SRH 
+[40]
+. Overcoming feelings of stigma and embarrassment requires creating supportive, non-judgmental,
+and sensitive environments to adolescents' unique needs and concerns. Financial barriers can also impede
+adolescents' access to healthcare services, particularly for those with limited financial resources 
+[43]
+.
+Addressing financial barriers may involve providing affordable or free healthcare options and ensuring that
+adolescents are aware of available financial assistance programs.
+Negative attitudes of healthcare providers can further compound barriers to adolescent care, impacting their
+willingness to seek help 
+[41]
+. Healthcare providers must adopt respectful, supportive, and youth-friendly
+attitudes to encourage adolescents to engage with healthcare services. Addressing these barriers requires a
+multifaceted approach that prioritizes confidentiality, provides comprehensive information, reduces stigma,
+addresses financial barriers, and fosters positive attitudes among healthcare providers 
+[43]
+. By implementing
+such strategies, healthcare systems can improve the accessibility and effectiveness of healthcare services for
+adolescents. Barriers to healthcare for adolescents are shown in Figure 
+1
+.
+FIGURE
+ 1: Barriers to healthcare for adolescents
+Importance of confidentiality
+Confidential care for adolescents is pivotal in encouraging access to healthcare services and fostering
+discussions about sensitive topics and behaviors 
+[44]
+. Adolescents who trust that their information will be
+kept confidential are more likely to seek medical assistance, knowing their privacy will be respected.
+Moreover, confidentiality serves as a cornerstone principle in healthcare interactions between providers and
+adolescent patients, promoting open communication and facilitating honest discussions about health
+concerns, particularly sensitive issues related to SRH 
+[45]
+. This open dialogue is essential for addressing
+adolescent health needs effectively.
+Confidentiality also safeguards adolescents' personal and private information disclosed to healthcare
+providers 
+[44]
+. This trust is fundamental for establishing a robust therapeutic relationship and delivering
+quality care tailored to each patient's individual needs. Additionally, confidentiality in adolescent healthcare
+acknowledges and addresses the concerns of mature minors, with some clinicians advocating for the
+assessment and documentation of their maturity in health records 
+[45]
+. This approach enables healthcare
+providers to meet the unique needs of mature minors while safeguarding their privacy.
+Furthermore, confidentiality aligns with federal laws aimed at protecting the privacy of minors 
+[46]
+.
+Healthcare providers must adhere to these laws and uphold confidentiality standards to ensure compliance
+and protect the rights of adolescent patients. Confidentiality is critical to adolescent healthcare, facilitating
+access to care, promoting open communication, safeguarding privacy, addressing mature minor concerns,
+and complying with federal laws 
+[44-47]
+. Prioritizing confidentiality ensures that adolescents receive the
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+5
+ of 
+11
+comprehensive and respectful care they deserve. The importance of confidentiality is shown in Figure 
+2
+.
+FIGURE
+ 2: Importance of confidentiality
+Role of School and Community Health Programs
+School and community health programs are instrumental in advancing the health and well-being of
+adolescents. One such initiative is school-based healthcare (SBHC) programs, which offer accessible sexual,
+reproductive, and mental healthcare services tailored to adolescents' needs 
+[48]
+. SBHCs not only deliver care
+directly to schools but also mitigate obstacles by minimizing transport costs and enhancing accessibility
+[49]
+. Furthermore, community health centers can function as SBHCs, delivering comprehensive primary care
+services to underserved children and youth 
+[50]
+.
+In addition to healthcare provision, school health services offer systems for identifying and addressing
+students' health and educational challenges and delivering comprehensive and pertinent health education
+[50]
+. These programs are pivotal in diminishing the prevalence of health risk behaviors among youth and
+fostering improved academic performance 
+[51]
+. Moreover, they contribute to fostering healthy, safe, and
+supportive school environments, implementing effective policies and initiatives to prevent HIV, STDs, and
+unintended pregnancies while also expanding youth access to sexual health services 
+[51]
+. Overall, school and
+community health programs are indispensable in championing the health and well-being of adolescents.
+These initiatives, through the provision of accessible healthcare services, reducing barriers to care, and
+establishing nurturing environments, are essential components of adolescent health promotion efforts.
+Preventive measures and health promotion
+Importance of Regular Check-Ups
+During check-ups, healthcare providers monitor adolescents' growth, development, and overall health,
+employing measurements such as weight, height, and body mass index (BMI) to ensure they progress as
+expected 
+[52]
+. These routine assessments enable the early identification of deviations from the norm,
+allowing for timely intervention if necessary. Moreover, check-ups serve as a platform for healthcare
+providers to conduct age-appropriate screenings and examinations, facilitating the detection of potential
+health issues 
+[52,53]
+. This comprehensive approach encompasses screening for conditions like high blood
+pressure, diabetes, and high cholesterol and indicators of mental health disorders such as depression,
+enhancing the likelihood of early intervention and management.
+Adolescents can also receive vaccinations and immunizations during check-ups, protecting them against
+serious illnesses 
+[54,55]
+. By staying up-to-date with their immunizations, adolescents maintain community
+health and safeguard their well-being. Additionally, check-ups allow healthcare providers to deliver health
+education, address concerns, and offer counseling on various topics, including nutrition, exercise, sexual
+health, substance abuse, and mental health 
+[52,53,55]
+. This educational component empowers adolescents to
+make informed decisions about their health and adopt healthy behaviors. Furthermore, check-ups play a
+crucial role in promoting self-care skills among adolescents, encouraging them to take ownership of their
+health and well-being 
+[53]
+. By instilling habits of self-care and responsibility during adolescence, healthcare
+providers lay the foundation for lifelong health management and disease prevention.
+Education on Healthy Lifestyles
+Encouraging healthy lifestyles among adolescents is paramount for their overall well-being. Adopting
+regular exercise, a balanced diet, sufficient rest, and effective stress management is crucial for disease
+prevention and fostering positive health outcomes 
+[56]
+. Evidence suggests educational programs promoting
+healthy lifestyles can ameliorate symptoms and mitigate adolescent cardiovascular risk factors 
+[57]
+. These
+initiatives typically underscore the significance of physical activity, nutritional balance, injury prevention,
+and stress reduction 
+[58]
+. Numerous endeavors, including initiatives like the Healthy Lifestyles program,
+furnish educational materials and engagement opportunities to empower students and families in making
+informed health decisions 
+[59]
+. Embracing a comprehensive approach to health, these programs equip
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+6
+ of 
+11
+individuals with the tools and skills to bolster confidence and embark on a journey toward a healthy, self-
+reliant, and fulfilling lifestyle 
+[60]
+. Education on healthy lifestyles is indispensable for adolescents and
+should prioritize instilling behaviors such as regular exercise, balanced nutrition, injury prevention, and
+stress management. Such endeavors wield significant influence over young individuals' long-term health
+and well-being.
+Immunizations and Screenings
+Immunizations and screenings constitute pivotal components of preventive healthcare for adolescents.
+Immunizations, commonly called vaccinations, play a critical role in safeguarding adolescents against
+infectious diseases. The US Centers for Disease Control and Prevention (CDC) advocates routine vaccination
+for children, adolescents, and adults as a preventive measure against vaccine-preventable diseases 
+[61]
+.
+Conversely, screening entails medical tests conducted to detect specific disorders before symptoms
+manifest, facilitating early detection when treatment may be more effective 
+[61]
+. Before administering
+vaccines, thorough screening of patients for contraindications and precautions is imperative to prevent
+adverse reactions 
+[62]
+. Screening tests and immunizations are recommended for adolescents to identify
+health conditions early and shield them from a spectrum of infectious diseases 
+[63,64]
+. Immunizations and
+screenings are indispensable for the health and well-being of adolescents, acting as pivotal measures to
+prevent infectious diseases and facilitate the early detection of potential health concerns 
+[63,64]
+.
+Future directions in adolescent gynecological health
+Research Needs and Gaps
+Research gaps in adolescent gynecological health have been identified across various domains, indicating
+areas for further investigation and attention. One such gap lies in the scarcity of data and research
+concerning the sexual and reproductive behaviors of adolescents in developing regions, as well as the
+associated health and economic ramifications. Additionally, there exists a notable disparity in the
+availability of SRH information, particularly for marginalized groups such as unmarried or never-married
+women in certain regions. Furthermore, there is a pressing need for more research delving into the societal
+factors that drive adolescents to desire pregnancy, alongside exploring the underlying reasons for the unmet
+need for contraception among young individuals 
+[65]
+. Moreover, it has been underscored that children and
+adolescents possess unique gynecological needs, often overlooked by pediatricians and adult OB/GYNs,
+indicating a significant gap in care that necessitates attention 
+[66]
+. These identified research gaps
+underscore the imperative for further investigation and focus on adolescent gynecological health. By
+addressing these gaps, healthcare providers and researchers can ensure the delivery of comprehensive and
+tailored care specifically designed to meet the needs of this population.
+Innovations in Healthcare Delivery
+Next-generation sequencing (NGS) technology has revolutionized the diagnosis of genetic diseases, offering
+faster and more accurate insights into patients' conditions. This advancement enables healthcare
+professionals to tailor personalized treatment plans, ultimately enhancing patient outcomes 
+[67]
+. Similarly,
+3D printing technology has opened new avenues in healthcare by allowing the creation of customized
+medical devices such as prosthetics, dental appliances, and surgical tools. These devices are precisely
+tailored to meet the unique needs of individual patients, improving treatment efficacy and patient
+satisfaction 
+[67]
+. Immunotherapy represents a groundbreaking approach to treating cancer and autoimmune
+diseases. By harnessing the patient's immune system to combat disease-causing cells, immunotherapy offers
+promising prospects for improved treatment outcomes and prolonged survival rates 
+[67]
+. Artificial
+intelligence (AI) is increasingly integrated into various healthcare processes, from diagnostics to treatment
+planning and patient monitoring. AI-driven solutions enhance accuracy and efficiency, improving patient
+care 
+[67]
+.
+Point-of-care diagnostics transform healthcare by enabling immediate testing and diagnosis of medical
+conditions. This capability facilitates prompt treatment decisions, improving patient outcomes 
+[67]
+. Virtual
+healthcare, including telemedicine and remote monitoring technologies, reshapes patient care delivery.
+These solutions enhance patient access and convenience while reducing the need for in-person visits 
+[67]
+.
+Value-based care (VBC) models incentivize healthcare providers to prioritize high-quality care and patient
+outcomes over the volume of services provided. This shift in focus fosters improved patient care experiences
+and reduces overall healthcare costs 
+[67]
+. Healthcare organizations are establishing innovation centers
+dedicated to creating new services, enhancing patient care, and reducing costs. These centers are hubs for
+fostering innovation and advancing healthcare delivery 
+[68]
+. Technology giants like Amazon, Apple, Google,
+IBM, and Microsoft are investing in healthcare innovations to disrupt traditional delivery models. Their
+efforts focus on data-driven care delivery and consumer-centric solutions to improve patient experiences
+and outcomes 
+[69]
+. Moreover, clinical trial data utilization advancements are informing more personalized
+and effective treatment approaches. These new data sources and tools aid clinical trial design, treatment
+decision-making, and ongoing patient care, ultimately enhancing treatment efficacy and patient outcomes
+[67]
+. By embracing and integrating these innovations into healthcare delivery models, healthcare providers
+can drive improvements in patient outcomes, cost reduction, and overall healthcare experiences.
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+7
+ of 
+11
+Advocacy for Improved Policies
+Promoting comprehensive sex education is crucial for ensuring that all youth have access to accurate
+information about SRH. Establishing national standards for comprehensive sex education in schools can
+help achieve this goal by providing medically accurate education on various topics, including anatomy,
+sexual development, gender identity, sexual behavior, STI prevention, and reproductive healthcare 
+[70]
+.
+Supporting adolescent access to evidence-based, medically accurate SRH services is essential for ensuring
+that young people receive timely and comprehensive care. This includes incentivizing the provision of
+clinical services such as STI screening and treatment, contraception, pregnancy testing and care, pregnancy
+options counseling, and abortion services in outpatient clinics 
+[70]
+.
+Encouraging the FDA to review oral contraceptives for over-the-counter use can help improve access to
+contraception for individuals of all ages. By allowing oral contraceptives to be available over the counter,
+individuals would have easier access to emergency contraception, regardless of age or insurance coverage,
+and without cost-sharing 
+[70]
+. Reducing access disparities is paramount in ensuring equitable access to SRH
+services. Advocating for policies that expand available services and providers for underserved populations
+and reduce discriminatory barriers can help address disparities in access to care for marginalized
+communities 
+[71]
+. Opposing political interference in healthcare is essential for safeguarding physicians'
+ability to provide evidence-based, compassionate care to their patients. Advocating against legislation that
+undermines physicians' autonomy, regulates or criminalizes abortion care providers, and imposes
+unjustified restrictions on access to care is crucial for protecting patients' rights and ensuring access to
+factual, individualized care and counseling 
+[71]
+.
+Conclusions
+Our exploration of adolescent gynecological problems has illuminated the intricate facets of this critical
+aspect of young individuals' health. From the nuanced changes during puberty to the complexities of
+menstrual disorders, psychosocial considerations, and cultural influences, it is evident that a holistic
+approach is essential. Recapitulating our key findings underscores the pressing need for tailored education,
+the destigmatization of reproductive health discussions, and an acknowledgment of the pivotal role played
+by mental health in overall well-being. As we wrap up this review, a resounding call to action emerges.
+Healthcare providers must adopt patient-centered practices, educators should integrate comprehensive
+sexual education into curricula, and policymakers need to advocate for inclusive policies that prioritize
+adolescent gynecological health. Together, we can dismantle barriers, foster understanding, and pave the
+way for a future where adolescents navigate the challenges of gynecological health with informed confidence
+and resilient well-being.
+Additional Information
+Author Contributions
+All authors have reviewed the final version to be published and agreed to be accountable for all aspects of the
+work.
+Concept and design:
+  
+Bhavana V. Waghmare, Shubhada Jajoo
+Acquisition, analysis, or interpretation of data:
+  
+Bhavana V. Waghmare, Shubhada Jajoo
+Drafting of the manuscript:
+  
+Bhavana V. Waghmare, Shubhada Jajoo
+Critical review of the manuscript for important intellectual content:
+  
+Bhavana V. Waghmare, Shubhada
+Jajoo
+Disclosures
+Conflicts of interest:
+ In compliance with the ICMJE uniform disclosure form, all authors declare the
+following: 
+Payment/services info:
+ All authors have declared that no financial support was received from
+any organization for the submitted work. 
+Financial relationships:
+ All authors have declared that they have
+no financial relationships at present or within the previous three years with any organizations that might
+have an interest in the submitted work. 
+Other relationships:
+ All authors have declared that there are no
+other relationships or activities that could appear to have influenced the submitted work.
+Acknowledgements
+I want to express my deep appreciation for the integral role of artificial intelligence (AI) like Grammarly,
+Paperpal, and ChatGPT in completing this research paper. The ChatGPT language model (OpenAI, San
+Francisco, California) was employed to assist in the formulation of key arguments, structuring the content,
+and refining the language of our manuscript. It provided valuable insights and suggestions throughout the
+writing process, enhancing the overall coherence and clarity of the article. It was also utilized to assist in
+editing and rephrasing the work to ensure coherence and clarity in conveying the findings.
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+8
+ of 
+11
+References
+1
+. 
+Rathod AD, Chavan RP, Pajai SP, Bhagat V, Thool P: 
+Gynecological problems of adolescent girls attending
+outpatient department at tertiary care center with evaluation of cases of puberty menorrhagia requiring
+hospitalization
+. J Obstet Gynaecol India. 2016, 66:400-6. 
+10.1007/s13224-015-0770-1
+2
+. 
+Quint EH: 
+Menstrual and reproductive issues in adolescents with physical and developmental disabilities
+.
+Obstet Gynecol. 2014, 124:367-75. 
+10.1097/AOG.0000000000000387
+3
+. 
+Marques P, Madeira T, Gama A: 
+Menstrual cycle among adolescents: girls' awareness and influence of age at
+menarche and overweight
+. Rev Paul Pediatr. 2022, 40:e2020494. 
+10.1590/1984-0462/2022/40/2020494
+4
+. 
+Irregular periods
+. (2024). Accessed: January 13, 2024: 
+https://kidshealth.org/en/teens/irregular-
+periods.html
+.
+5
+. 
+Menstrual irregularities
+. (2024). Accessed: January 13, 2024:
+https://www.childrenshospital.org/conditions/menstrual-irregularities
+.
+6
+. 
+Menstruation in girls and adolescents: Using the menstrual cycle as a vital sign
+. (2015). Accessed: January
+13, 2024: 
+https://www.acog.org/clinical/clinical-guidance/committee-
+opinion/articles/2015/12/menstruation-in-girls-and-adolesce...
+.
+7
+. 
+Sacks D: 
+Common menstrual concerns of adolescents
+. Paediatr Child Health. 1998, 3:231-4.
+10.1093/pch/3.4.231
+8
+. 
+Dysmenorrhea: Painful periods
+. (2024). Accessed: January 13, 2024: 
+https://www.acog.org/womens-
+health/faqs/dysmenorrhea-painful-periods
+.
+9
+. 
+Dysmenorrhea
+. (2019). Accessed: January 13, 2024: 
+https://www.hopkinsmedicine.org/health/conditions-
+and-diseases/dysmenorrhea
+.
+10
+. 
+Menstruation disorders in adolescents
+. (2023). Accessed: May 31, 2023:
+https://emedicine.medscape.com/article/953945-overview
+.
+11
+. 
+Salam RA, Faqqah A, Sajjad N, Lassi ZS, Das JK, Kaufman M, Bhutta ZA: 
+Improving adolescent sexual and
+reproductive health: a systematic review of potential interventions
+. J Adolesc Health. 2016, 59:S11-28.
+12
+. 
+The importance of access to contraception
+. (2024). Accessed: January 13, 2024:
+https://www.aap.org/en/patient-care/adolescent-sexual-health/equitable-access-to-sexual-and-
+reproductive-health-care-...
+.
+13
+. 
+Contraception and birth control
+. (2023). Accessed: January 13, 2024:
+https://www.nichd.nih.gov/health/topics/factsheets/contraception
+.
+14
+. 
+Contraception
+. (2023). Accessed: January 13, 2024:
+https://www.cdc.gov/reproductivehealth/contraception/index.htm
+.
+15
+. 
+Choose the right birth control
+. (2023). Accessed: January 13, 2024:
+https://health.gov/myhealthfinder/healthy-living/sexual-health/choose-right-birth-control
+.
+16
+. 
+Sexually transmitted infections (STIs)
+. (2017). Accessed: January 13, 2024:
+https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/
+.
+17
+. 
+Dydyk AM, Gupta N: 
+Chronic pelvic pain
+. StatPearls. StatPearls Publishing, Treasure Island (FL); 2023.
+18
+. 
+Frasca DJ, Jarrio CE, Perdue J: 
+Evaluation of acute pelvic pain in women
+. Am Fam Physician. 2023, 108:175-
+80.
+19
+. 
+Bhavsar AK, Gelner EJ, Shorma T: 
+Common questions about the evaluation of acute pelvic pain
+. Am Fam
+Physician. 2016, 93:41-8.
+20
+. 
+Gynecologic management of adolescents and young women with seizure disorders
+. (2020). Accessed:
+January 13, 2024: 
+https://www.acog.org/clinical/clinical-guidance/committee-
+opinion/articles/2020/05/gynecologic-management-of-adolesce...
+.
+21
+. 
+Pelizzo G, Nakib G, Calcaterra V: 
+Pediatric and adolescent gynecology: treatment perspectives in minimally
+invasive surgery
+. Pediatr Rep. 2019, 11:8029. 
+10.4081/pr.2019.8029
+22
+. 
+Dysmenorrhea and endometriosis in the adolescent
+. (2018). Accessed: January 13, 2024:
+https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/12/dysmenorrhea-and-
+endometriosis-in-...
+.
+23
+. 
+Polycystic ovary syndrome (PCOS)
+. (2024). Accessed: January 13, 2024:
+https://www.mayoclinic.org/diseases-conditions/pcos/symptoms-causes/syc-20353439
+.
+24
+. 
+Escobar-Morreale HF: 
+Polycystic ovary syndrome: definition, aetiology, diagnosis and treatment
+. Nat Rev
+Endocrinol. 2018, 14:270-84. 
+10.1038/nrendo.2018.24
+25
+. 
+Sheehan MT: 
+Polycystic ovarian syndrome: diagnosis and management
+. Clin Med Res. 2004, 2:13-27.
+10.3121/cmr.2.1.13
+26
+. 
+PCOS treatment
+. (2022). Accessed: January 13, 2024: 
+https://www.webmd.com/women/treatment-pcos
+.
+27
+. 
+Treatment: Polycystic ovary syndrome
+. (2017). Accessed: January 13, 2024:
+https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/treatment/
+.
+28
+. 
+Badawy A, Elnashar A: 
+Treatment options for polycystic ovary syndrome
+. Int J Womens Health. 2011, 3:25-
+35. 
+10.2147/IJWH.S11304
+29
+. 
+Olson MM, Alhelou N, Kavattur PS, Rountree L, Winkler IT: 
+The persistent power of stigma: a critical review
+of policy initiatives to break the menstrual silence and advance menstrual literacy
+. PLOS Glob Public Health.
+2022, 2:e0000070. 
+10.1371/journal.pgph.0000070
+30
+. 
+Janighorban M, Boroumandfar Z, Pourkazemi R, Mostafavi F: 
+Barriers to vulnerable adolescent girls' access
+to sexual and reproductive health
+. BMC Public Health. 2022, 22:2212. 
+10.1186/s12889-022-14687-4
+31
+. 
+Newton-Levinson A, Leichliter JS, Chandra-Mouli V: 
+Sexually transmitted infection services for adolescents
+and youth in low- and middle-income countries: perceived and experienced barriers to accessing care
+. J
+Adolesc Health. 2016, 59:7-16. 
+10.1016/j.jadohealth.2016.03.014
+32
+. 
+Holland KJ, Silver KE, Cipriano AE, Brock RL: 
+Internalized body stigma as a barrier to accessing preventative
+healthcare for young women
+. Body Image. 2020, 35:217-24. 
+10.1016/j.bodyim.2020.09.005
+33
+. 
+Achen S, Atekyereza P, Rwabukwali CB: 
+The role of culture in influencing sexual and reproductive health of
+pastoral adolescent girls in Karamoja sub-region in Uganda
+. Pastoralism. 2021, 11:25. 
+10.1186/s13570-020-
+00188-9
+34
+. 
+Challa S, Manu A, Morhe E, et al.: 
+Multiple levels of social influence on adolescent sexual and reproductive
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+9
+ of 
+11
+health decision-making and behaviors in Ghana
+. Women Health. 2018, 58:434-50.
+10.1080/03630242.2017.1306607
+35
+. 
+Importance of social determinants of health and cultural awareness in the delivery of reproductive health
+care
+. (2018). Accessed: January 13, 2024: 
+https://www.acog.org/clinical/clinical-guidance/committee-
+opinion/articles/2018/01/importance-of-social-determinants-...
+.
+36
+. 
+Committee opinion no. 705: mental health disorders in adolescents
+. Obstet Gynecol. 2017, 130:e32-41.
+10.1097/AOG.0000000000002160
+37
+. 
+Mental health disorders in adolescents
+. (2017). Accessed: January 13, 2024:
+https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/07/mental-health-
+disorders-in-adolesc...
+.
+38
+. 
+Psychosocial and cultural factors related to health education for family planning
+. Health Educ Monogr.
+1973, 1:49-63. 
+10.1177/109019817300103405
+39
+. 
+Bryant C, Kleinstäuber M, Judd F: 
+Aspects of mental health care in the gynecological setting
+. Womens
+Health (Lond). 2014, 10:237-54. 
+10.2217/whe.14.16
+40
+. 
+Decker MJ, Atyam TV, Zárate CG, Bayer AM, Bautista C, Saphir M: 
+Adolescents' perceived barriers to
+accessing sexual and reproductive health services in California: a cross-sectional survey
+. BMC Health Serv
+Res. 2021, 21:1263. 
+10.1186/s12913-021-07278-3
+41
+. 
+Ghafari M, Shamsuddin K, Amiri M: 
+Barriers to utilization of health services: perception of postsecondary
+school Malaysian urban youth
+. Int J Prev Med. 2014, 5:805-6.
+42
+. 
+MyVoice study identifies barriers young people face in accessing adequate and respectful health care
+.
+(2020). Accessed: January 13, 2024: 
+https://medicine.umich.edu/dept/family-
+medicine/news/archive/202008/myvoice-study-identifies-barriers-young-people-fa...
+.
+43
+. 
+Garney W, Wilson K, Ajayi KV, et al.: 
+Social-ecological barriers to access to healthcare for adolescents: a
+scoping review
+. Int J Environ Res Public Health. 2021, 18:4138. 
+10.3390/ijerph18084138
+44
+. 
+Confidentiality in adolescent health care
+. (2020). Accessed: January 13, 2024:
+https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/04/confidentiality-in-
+adolescent-heal...
+.
+45
+. 
+Wadman R, Thul D, Elliott AS, Kennedy AP, Mitchell I, Pinzon JL: 
+Adolescent confidentiality: understanding
+and practices of health care providers
+. Paediatr Child Health. 2014, 19:e11-4. 
+10.1093/pch/19.2.e011
+46
+. 
+Pathak PR, Chou A: 
+Confidential care for adolescents in the U.S. health care system
+. J Patient Cent Res Rev.
+2019, 6:46-50. 
+10.17294/2330-0698.1656
+47
+. 
+Adolescent health care, confidentiality
+. (2024). Accessed: January 13, 2024:
+https://www.aafp.org/about/policies/all/adolescent-confidentiality.html
+.
+48
+. 
+Mason-Jones AJ, Crisp C, Momberg M, Koech J, De Koker P, Mathews C: 
+A systematic review of the role of
+school-based healthcare in adolescent sexual, reproductive, and mental health
+. Syst Rev. 2012, 1:49.
+10.1186/2046-4053-1-49
+49
+. 
+School-based health centers program description
+. (2024). Accessed: January 13, 2024:
+https://www.health.ny.gov/facilities/school_based_health_centers/skprogram.htm
+.
+50
+. 
+Schools & health: our nation's investment
+. Allensworth D, Lawson E, Nicholson L, Wyche J (ed): National
+Academies Press, Washington (DC); 1997. 
+10.17226/5153
+51
+. 
+Why schools?
+. (2021). Accessed: January 13, 2024:
+https://www.cdc.gov/healthyyouth/about/why_schools.htm
+.
+52
+. 
+4 reasons well child checkups are still important for older kids
+. (2022). Accessed: January 13, 2024:
+https://www.forthealthcare.com/4-reasons-well-child-checkups-are-still-important-for-older-kids-2/
+.
+53
+. 
+Adventist Health
+. (2024). Accessed: January 13, 2024: 
+https://adventisthealth.org/
+.
+54
+. 
+Make the most of your teen’s visit to the doctor (ages 15 to 17)
+. (2023). Accessed: January 13, 2024:
+https://health.gov/myhealthfinder/doctor-visits/regular-checkups/make-most-your-teens-visit-doctor-
+ages-15-17-years
+.
+55
+. 
+Well-child visit: 14 years
+. (2024). Accessed: January 13, 2024: 
+https://kidshealth.org/en/parents/checkup-
+14yrs.html
+.
+56
+. 
+Tamanal JM, Kim CH: 
+Promoting healthy lifestyle in high school students: determination of the lifestyle
+status through the healthy lifestyle screen (HLS) assessment
+. J Lifestyle Med. 2020, 10:30-43.
+10.15280/jlm.2020.10.1.30
+57
+. 
+Chaves G, Britez N, Munzinger J, et al.: 
+Education to a healthy lifestyle improves symptoms and
+cardiovascular risk factors - AsuRiesgo study
+. Arq Bras Cardiol. 2015, 104:347-55. 
+10.5935/abc.20150021
+58
+. 
+Healthy lifestyles, healthy outlook
+. (2024). Accessed: January 13, 2024:
+https://www.ucsfhealth.org/education/healthy-lifestyles-healthy-outlook
+.
+59
+. 
+Healthy lifestyles - Programs
+. (2023). Accessed: January 13, 2024:
+https://www.pta.org/home/programs/Healthy-Lifestyles
+.
+60
+. 
+Healthy lifestyles
+. (2023). Accessed: January 13, 2024: 
+https://www.ohsu.edu/oregon-office-on-disability-
+and-health/healthy-lifestyles
+.
+61
+. 
+Catch up on well-child visits and recommended vaccinations
+. (2023). Accessed: January 13, 2024:
+https://www.cdc.gov/vaccines/parents/visit/vaccination-during-COVID-19.html
+.
+62
+. 
+Screen for contraindications and precautions
+. (2023). Accessed: January 13, 2024:
+https://www.cdc.gov/vaccines/hcp/admin/screening.html
+.
+63
+. 
+Get recommended screening tests and immunizations for women
+. (2024). Accessed: January 13, 2024:
+https://www.prevention.va.gov/Healthy_Living/Get_Recommended_Screening_Tests_and_Immunizations_for_Women.asp
+64
+. 
+Immunization recommendations and screening requirements for California colleges & universities
+. (2023).
+Accessed: January 13, 2024:
+https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/School/college.aspx
+.
+65
+. 
+Darroch JE, Singh S, Woog V, Bankole A, Ashford LS: 
+Research gaps in adolescent sexual and reproductive
+health
+. Ball H (ed): Guttmacher Institute, New York (NY); 2016.
+https://www.guttmacher.org/sites/default/files/report_pdf/research-gaps-in-sexual-and-reproductive-
+health.pdf
+.
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+10
+ of 
+11
+66
+. 
+Bridging the gap
+. (2023). Accessed: January 13, 2024: 
+https://obgyn.stanford.edu/in-the-news/magazine-
+2023/bridging_the_gappediatricadolescentgynecology.html
+.
+67
+. 
+Top 10 health care innovations
+. (2023). Accessed: January 13, 2024:
+https://www2.deloitte.com/us/en/pages/life-sciences-and-health-care/articles/top-10-health-care-
+innovations.html
+.
+68
+. 
+Bhattacharyya O, Shapiro J, Schneider EC: 
+Innovation centers in health care delivery systems: structures for
+success
+. J Med Internet Res. 2022, 24:e33961. 
+10.2196/33961
+69
+. 
+Technology innovations could upend today’s healthcare delivery model
+. (2023). Accessed: January 13, 2024:
+https://www.huronconsultinggroup.com/insights/technology-innovations-upend-healthcare-delivery-
+model
+.
+70
+. 
+Policy priorities for promoting youth access to sexual and reproductive health services
+. (2023). Accessed:
+January 13, 2024: 
+https://www.aap.org/en/patient-care/adolescent-sexual-health/equitable-access-to-
+sexual-and-reproductive-health-care-...
+.
+71
+. 
+Policy priorities
+. (2024). Accessed: January 13, 2024: 
+https://www.acog.org/advocacy/policy-priorities
+.
+ 
+Published via DMIHER Datta Meghe Medical
+College
+2024 Waghmare et al. Cureus 16(3): e56200. DOI 10.7759/cureus.56200
+11
+ of 
+11
